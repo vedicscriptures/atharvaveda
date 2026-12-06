@@ -1,0 +1,21 @@
+{
+  "id": "shaunaka",
+  "name": "शौनकसंहिता",
+  "title": "Atharvaveda Samhita, Shaunaka recension",
+  "language": "sa",
+  "script": "Devanagari",
+  "kanda_count": 20,
+  "sukta_count": 731,
+  "mantra_count": 5933,
+  "source": {
+    "title": "शौनकसंहिता (सस्वरा)",
+    "attribution": "Sanskrit Wikisource contributors",
+    "revision_id": 339066,
+    "url": "https://sa.wikisource.org/w/index.php?oldid=339066",
+    "catalog_url": "https://sa.wikisource.org/w/index.php?oldid=323811",
+    "kanda_11_numbering_url": "https://sa.wikisource.org/w/index.php?oldid=125018",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "changes": "Segmented into kandas, suktas and mantras. The API numbers mantras in reading order within each sukta. Printed terminal numbers are stored separately. Headings, ancillary numbering, typesetting labels and the corrigenda notice are omitted from the text. Source wording, accents and punctuation before the terminal number are retained."
+  }
+}
