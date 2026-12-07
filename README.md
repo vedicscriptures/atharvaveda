@@ -24,11 +24,11 @@ The [Kaggle dataset](https://www.kaggle.com/datasets/ptprashanttripathi/atharvav
 
 ## Source and license
 
-Every numbered mantra in this collection has an `iast` transliteration of its accented Sanskrit. All 1,744 mantras in kandas 1–6 also have `translations.hi` and `translations.en`. Each field gives the named translator’s reading of the corresponding mantra.
+Every numbered mantra in this collection has an `iast` transliteration of its accented Sanskrit. All 2,941 mantras in kandas 1–10 also have `translations.hi` and `translations.en`. Each field gives the named translator’s reading of the corresponding mantra.
 
-**Hindi.** Kshemkarandas Trivedi, *Atharvaveda Bhashyam*, kanda 1 (1912), printed pp. 1–177, kanda 2 (1913), printed pp. 179–381, and the scans of kandas 3–6 linked below. The sixth kanda is available in a separate [scan of the 1916 volume](https://archive.org/details/in.ernet.dli.2015.345680). The text follows the printed *bhāṣārtha*, including its parenthesized word glosses, alternative interpretations and abbreviated repetitions. Spacing, spelling and punctuation have been normalized. The Ved Portal transcription attributed to Trivedi was collated against the printed edition. [Trivedi scan](https://archive.org/details/AtharvaVedaBhashyamTrivediKshemakarandas) · [Ved Portal transcription](https://www.xn--j2b3a4c.com/atharvaveda/1/2/0/1)
+**Hindi.** Kshemkarandas Trivedi, *Atharvaveda Bhashyam*, kanda 1 (1912), printed pp. 1–177, kanda 2 (1913), printed pp. 179–381, and the scans of kandas 3–10 linked below. The sixth kanda is available in a separate [scan of the 1916 volume](https://archive.org/details/in.ernet.dli.2015.345680). The text follows the printed *bhāṣārtha*, including its parenthesized word glosses, alternative interpretations and abbreviated repetitions. Spacing, spelling and punctuation have been normalized. The Ved Portal transcription attributed to Trivedi was collated against the printed edition. [Trivedi scan](https://archive.org/details/AtharvaVedaBhashyamTrivediKshemakarandas) · [Ved Portal transcription](https://www.xn--j2b3a4c.com/atharvaveda/1/2/0/1)
 
-**English.** William Dwight Whitney, *Atharva-Veda Saṃhitā*, edited by Charles Rockwell Lanman (1905), volume I, printed pp. 1–387 for Books I–VI. The field contains the numbered translation, including editorial brackets, expressions of uncertainty and shortened refrains. Paragraphs of critical notes are excluded. The English Wikisource transcription was collated against the scan. In 1.2.3 the print reads “(? ṛbhú)”. [Whitney–Lanman scan](https://archive.org/details/atharvavedasamhi01whituoft) · [Wikisource Book I](https://en.wikisource.org/wiki/Atharva-Veda_Samhita/Book_I)
+**English.** William Dwight Whitney, *Atharva-Veda Saṃhitā*, edited by Charles Rockwell Lanman (1905), volumes I–II, printed pp. 1–609 for Books I–X. The field contains the numbered translation, including editorial brackets, expressions of uncertainty and shortened refrains. Paragraphs of critical notes are excluded. The English Wikisource transcription was collated against the scan. In 1.2.3 the print reads “(? ṛbhú)”. [Volume I](https://archive.org/details/atharvavedasamhi01whituoft) · [Volume II](https://archive.org/details/atharvavedasamhi02whituoft) · [Wikisource Book I](https://en.wikisource.org/wiki/Atharva-Veda_Samhita/Book_I)
 
 Both historical translations are in the public domain. English Wikisource contributors are credited for their digital transcription under [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/).
 
@@ -396,6 +396,190 @@ These 142 suktas contain 454 mantras. The Hindi column counts PDF pages, includi
 | [140](https://vedicscriptures.github.io/atharvaveda/shaunaka/6/140/) | 3 | 352–354 | [385–386](https://en.wikisource.org/w/index.php?oldid=4610133) |
 | [141](https://vedicscriptures.github.io/atharvaveda/shaunaka/6/141/) | 3 | 355–356 | [386–387](https://en.wikisource.org/w/index.php?oldid=4610134) |
 | [142](https://vedicscriptures.github.io/atharvaveda/shaunaka/6/142/) | 3 | 357–358 | [387](https://en.wikisource.org/w/index.php?oldid=4610135) |
+
+## Translation pages for kanda 7
+
+These 118 suktas contain 286 mantras. The Hindi column counts PDF pages, including front matter, in [Trivedi’s 1916 scan](https://archive.org/download/AtharvaVedaBhashyamTrivediKshemakarandas/%22Atharva%20veda%20bhashyam%20kANDa%207.%20%20Trivedi%2C%20kshemakaran%20das.%201916.%20sanskrit.%20Vaidik%20sahitya.%20262%20pgs.%22.pdf). [Ved Portal](https://www.xn--j2b3a4c.com/atharvaveda/7/1/0/1) transcribes his Hindi gloss. The English column gives printed pages and links to each hymn revision in [Whitney–Lanman, Book VII](https://en.wikisource.org/wiki/Atharva-Veda_Samhita/Book_VII).
+
+For 7.109 the English text follows the [2013 Wikisource revision](https://en.wikisource.org/w/index.php?oldid=4544194), checked against printed pp. 464–465. At 7.80.1 both translators include the opening words about the full moon that are absent from the dataset’s Sanskrit transcription. English verse references in parentheses use the alternative numbering printed with the hymns.
+
+| Sukta | Mantras | Trivedi, PDF pages | Whitney–Lanman, printed pages |
+| --- | ---: | ---: | ---: |
+| [1](https://vedicscriptures.github.io/atharvaveda/shaunaka/7/1/) | 2 | 10–12 | [389–390](https://en.wikisource.org/w/index.php?oldid=4412593) |
+| [2](https://vedicscriptures.github.io/atharvaveda/shaunaka/7/2/) | 1 | 13 | [390](https://en.wikisource.org/w/index.php?oldid=4412594) |
+| [3](https://vedicscriptures.github.io/atharvaveda/shaunaka/7/3/) | 1 | 14 | [390](https://en.wikisource.org/w/index.php?oldid=4412595) |
+| [4](https://vedicscriptures.github.io/atharvaveda/shaunaka/7/4/) | 1 | 15 | [391](https://en.wikisource.org/w/index.php?oldid=4412596) |
+| [5](https://vedicscriptures.github.io/atharvaveda/shaunaka/7/5/) | 5 | 16–20 | [391–392](https://en.wikisource.org/w/index.php?oldid=4412598) |
+| [6](https://vedicscriptures.github.io/atharvaveda/shaunaka/7/6/) | 4 | 21–24 | [392–394](https://en.wikisource.org/w/index.php?oldid=4412601) |
+| [7](https://vedicscriptures.github.io/atharvaveda/shaunaka/7/7/) | 1 | 25–26 | [394](https://en.wikisource.org/w/index.php?oldid=4412602) |
+| [8](https://vedicscriptures.github.io/atharvaveda/shaunaka/7/8/) | 1 | 26–27 | [394](https://en.wikisource.org/w/index.php?oldid=4412603) |
+| [9](https://vedicscriptures.github.io/atharvaveda/shaunaka/7/9/) | 4 | 27–30 | [395](https://en.wikisource.org/w/index.php?oldid=4414868) |
+| [10](https://vedicscriptures.github.io/atharvaveda/shaunaka/7/10/) | 1 | 30–31 | [395–396](https://en.wikisource.org/w/index.php?oldid=4416017) |
+| [11](https://vedicscriptures.github.io/atharvaveda/shaunaka/7/11/) | 1 | 32 | [396](https://en.wikisource.org/w/index.php?oldid=4417404) |
+| [12](https://vedicscriptures.github.io/atharvaveda/shaunaka/7/12/) | 4 | 33–35 | [396–397](https://en.wikisource.org/w/index.php?oldid=4417403) |
+| [13](https://vedicscriptures.github.io/atharvaveda/shaunaka/7/13/) | 2 | 35–36 | [397](https://en.wikisource.org/w/index.php?oldid=4417405) |
+| [14](https://vedicscriptures.github.io/atharvaveda/shaunaka/7/14/) | 4 | 37–40 | [397–399](https://en.wikisource.org/w/index.php?oldid=4420997) |
+| [15](https://vedicscriptures.github.io/atharvaveda/shaunaka/7/15/) | 1 | 41 | [399](https://en.wikisource.org/w/index.php?oldid=4420999) |
+| [16](https://vedicscriptures.github.io/atharvaveda/shaunaka/7/16/) | 1 | 42 | [399](https://en.wikisource.org/w/index.php?oldid=4421001) |
+| [17](https://vedicscriptures.github.io/atharvaveda/shaunaka/7/17/) | 4 | 43–45 | [399–400](https://en.wikisource.org/w/index.php?oldid=4425785) |
+| [18](https://vedicscriptures.github.io/atharvaveda/shaunaka/7/18/) | 2 | 46–47 | [400–401](https://en.wikisource.org/w/index.php?oldid=4425786) |
+| [19](https://vedicscriptures.github.io/atharvaveda/shaunaka/7/19/) | 1 | 48 | [401](https://en.wikisource.org/w/index.php?oldid=4425787) |
+| [20](https://vedicscriptures.github.io/atharvaveda/shaunaka/7/20/) | 6 | 49–53 | [402–403](https://en.wikisource.org/w/index.php?oldid=4434109) |
+| [21](https://vedicscriptures.github.io/atharvaveda/shaunaka/7/21/) | 1 | 54 | [403](https://en.wikisource.org/w/index.php?oldid=4434111) |
+| [22](https://vedicscriptures.github.io/atharvaveda/shaunaka/7/22/) | 2 | 55–56 | [403–404](https://en.wikisource.org/w/index.php?oldid=4434113) |
+| [23](https://vedicscriptures.github.io/atharvaveda/shaunaka/7/23/) | 1 | 57 | [404](https://en.wikisource.org/w/index.php?oldid=4434115) |
+| [24](https://vedicscriptures.github.io/atharvaveda/shaunaka/7/24/) | 1 | 57–58 | [404](https://en.wikisource.org/w/index.php?oldid=4434118) |
+| [25](https://vedicscriptures.github.io/atharvaveda/shaunaka/7/25/) | 2 | 58–60 | [404–405](https://en.wikisource.org/w/index.php?oldid=4438419) |
+| [26](https://vedicscriptures.github.io/atharvaveda/shaunaka/7/26/) | 8 | 60–66 | [405–407](https://en.wikisource.org/w/index.php?oldid=4438421) |
+| [27](https://vedicscriptures.github.io/atharvaveda/shaunaka/7/27/) | 1 | 67–68 | [407](https://en.wikisource.org/w/index.php?oldid=4438424) |
+| [28](https://vedicscriptures.github.io/atharvaveda/shaunaka/7/28/) | 1 | 68–69 | [407–408](https://en.wikisource.org/w/index.php?oldid=4439292) |
+| [29](https://vedicscriptures.github.io/atharvaveda/shaunaka/7/29/) | 2 | 69–71 | [408–409](https://en.wikisource.org/w/index.php?oldid=4441046) |
+| [30](https://vedicscriptures.github.io/atharvaveda/shaunaka/7/30/) | 1 | 71–72 | [409](https://en.wikisource.org/w/index.php?oldid=4441047) |
+| [31](https://vedicscriptures.github.io/atharvaveda/shaunaka/7/31/) | 1 | 72–73 | [409](https://en.wikisource.org/w/index.php?oldid=4441048) |
+| [32](https://vedicscriptures.github.io/atharvaveda/shaunaka/7/32/) | 1 | 73–74 | [409–410](https://en.wikisource.org/w/index.php?oldid=4443132) |
+| [33](https://vedicscriptures.github.io/atharvaveda/shaunaka/7/33/) | 1 | 74 | [410](https://en.wikisource.org/w/index.php?oldid=4443136) |
+| [34](https://vedicscriptures.github.io/atharvaveda/shaunaka/7/34/) | 1 | 75 | [410](https://en.wikisource.org/w/index.php?oldid=4444288) |
+| [35](https://vedicscriptures.github.io/atharvaveda/shaunaka/7/35/) | 3 | 76–78 | [411](https://en.wikisource.org/w/index.php?oldid=4444317) |
+| [36](https://vedicscriptures.github.io/atharvaveda/shaunaka/7/36/) | 1 | 79 | [411–412](https://en.wikisource.org/w/index.php?oldid=4445861) |
+| [37](https://vedicscriptures.github.io/atharvaveda/shaunaka/7/37/) | 1 | 79 | [412](https://en.wikisource.org/w/index.php?oldid=4445862) |
+| [38](https://vedicscriptures.github.io/atharvaveda/shaunaka/7/38/) | 5 | 80–83 | [412–413](https://en.wikisource.org/w/index.php?oldid=4447626) |
+| [39](https://vedicscriptures.github.io/atharvaveda/shaunaka/7/39/) | 1 | 84 | [414](https://en.wikisource.org/w/index.php?oldid=4449775) |
+| [40](https://vedicscriptures.github.io/atharvaveda/shaunaka/7/40/) | 2 | 85–86 | [414](https://en.wikisource.org/w/index.php?oldid=4449776) |
+| [41](https://vedicscriptures.github.io/atharvaveda/shaunaka/7/41/) | 2 | 87–88 | [415](https://en.wikisource.org/w/index.php?oldid=4451134) |
+| [42](https://vedicscriptures.github.io/atharvaveda/shaunaka/7/42/) | 2 | 89–90 | [415](https://en.wikisource.org/w/index.php?oldid=4451135) |
+| [43](https://vedicscriptures.github.io/atharvaveda/shaunaka/7/43/) | 1 | 91 | [416](https://en.wikisource.org/w/index.php?oldid=4453391) |
+| [44](https://vedicscriptures.github.io/atharvaveda/shaunaka/7/44/) | 1 | 92 | [416](https://en.wikisource.org/w/index.php?oldid=4454702) |
+| [45](https://vedicscriptures.github.io/atharvaveda/shaunaka/7/45/) | 2 | 93–94 | [416–417](https://en.wikisource.org/w/index.php?oldid=4454705) |
+| [46](https://vedicscriptures.github.io/atharvaveda/shaunaka/7/46/) | 3 | 94–96 | [417–418](https://en.wikisource.org/w/index.php?oldid=4455049) |
+| [47](https://vedicscriptures.github.io/atharvaveda/shaunaka/7/47/) | 2 | 97–98 | [418](https://en.wikisource.org/w/index.php?oldid=4459070) |
+| [48](https://vedicscriptures.github.io/atharvaveda/shaunaka/7/48/) | 2 | 99–100 | [418–419](https://en.wikisource.org/w/index.php?oldid=4459073) |
+| [49](https://vedicscriptures.github.io/atharvaveda/shaunaka/7/49/) | 2 | 101–103 | [419](https://en.wikisource.org/w/index.php?oldid=4459074) |
+| [50](https://vedicscriptures.github.io/atharvaveda/shaunaka/7/50/) | 9 | 103–109 | [419–421](https://en.wikisource.org/w/index.php?oldid=4464876) |
+| [51](https://vedicscriptures.github.io/atharvaveda/shaunaka/7/51/) | 1 | 110 | [421–422](https://en.wikisource.org/w/index.php?oldid=4466381) |
+| [52](https://vedicscriptures.github.io/atharvaveda/shaunaka/7/52/) | 2 | 111–112 | [422](https://en.wikisource.org/w/index.php?oldid=4466382) |
+| [53](https://vedicscriptures.github.io/atharvaveda/shaunaka/7/53/) | 7 | 113–117 | [423–424](https://en.wikisource.org/w/index.php?oldid=4470859) |
+| [54](https://vedicscriptures.github.io/atharvaveda/shaunaka/7/54/) | 2 | 118–119 | [424–425](https://en.wikisource.org/w/index.php?oldid=4472815) |
+| [55](https://vedicscriptures.github.io/atharvaveda/shaunaka/7/55/) | 1 | 120 | [425](https://en.wikisource.org/w/index.php?oldid=4472817) |
+| [56](https://vedicscriptures.github.io/atharvaveda/shaunaka/7/56/) | 8 | 121–125 | [425–427](https://en.wikisource.org/w/index.php?oldid=4474820) |
+| [57](https://vedicscriptures.github.io/atharvaveda/shaunaka/7/57/) | 2 | 126–128 | [427](https://en.wikisource.org/w/index.php?oldid=4474821) |
+| [58](https://vedicscriptures.github.io/atharvaveda/shaunaka/7/58/) | 2 | 128–129 | [427–428](https://en.wikisource.org/w/index.php?oldid=4476782) |
+| [59](https://vedicscriptures.github.io/atharvaveda/shaunaka/7/59/) | 1 | 130 | [428](https://en.wikisource.org/w/index.php?oldid=4476785) |
+| [60](https://vedicscriptures.github.io/atharvaveda/shaunaka/7/60/) | 7 | 131–135 | [428–430](https://en.wikisource.org/w/index.php?oldid=4481857) |
+| [61](https://vedicscriptures.github.io/atharvaveda/shaunaka/7/61/) | 2 | 135–136 | [430](https://en.wikisource.org/w/index.php?oldid=4481861) |
+| [62](https://vedicscriptures.github.io/atharvaveda/shaunaka/7/62/) | 1 | 137 | [430–431](https://en.wikisource.org/w/index.php?oldid=4483856) |
+| [63](https://vedicscriptures.github.io/atharvaveda/shaunaka/7/63/) | 1 | 138 | [431](https://en.wikisource.org/w/index.php?oldid=4483857) |
+| [64](https://vedicscriptures.github.io/atharvaveda/shaunaka/7/64/) | 2 | 139–140 | [431–432](https://en.wikisource.org/w/index.php?oldid=4485246) |
+| [65](https://vedicscriptures.github.io/atharvaveda/shaunaka/7/65/) | 3 | 140–142 | [432](https://en.wikisource.org/w/index.php?oldid=4485248) |
+| [66](https://vedicscriptures.github.io/atharvaveda/shaunaka/7/66/) | 1 | 142–143 | [432–433](https://en.wikisource.org/w/index.php?oldid=4487168) |
+| [67](https://vedicscriptures.github.io/atharvaveda/shaunaka/7/67/) | 1 | 143 | [433](https://en.wikisource.org/w/index.php?oldid=4487169) |
+| [68](https://vedicscriptures.github.io/atharvaveda/shaunaka/7/68/) | 3 | 144–146 | [433–434](https://en.wikisource.org/w/index.php?oldid=4490659) |
+| [69](https://vedicscriptures.github.io/atharvaveda/shaunaka/7/69/) | 1 | 146–147 | [434](https://en.wikisource.org/w/index.php?oldid=4490660) |
+| [70](https://vedicscriptures.github.io/atharvaveda/shaunaka/7/70/) | 5 | 147–150 | [434–435](https://en.wikisource.org/w/index.php?oldid=4492583) |
+| [71](https://vedicscriptures.github.io/atharvaveda/shaunaka/7/71/) | 1 | 151 | [435–436](https://en.wikisource.org/w/index.php?oldid=4493848) |
+| [72](https://vedicscriptures.github.io/atharvaveda/shaunaka/7/72/) | 3 | 151–154 | [436](https://en.wikisource.org/w/index.php?oldid=4493849) |
+| [73](https://vedicscriptures.github.io/atharvaveda/shaunaka/7/73/) | 11 | 155–164 | [436–439](https://en.wikisource.org/w/index.php?oldid=4498829) |
+| [74](https://vedicscriptures.github.io/atharvaveda/shaunaka/7/74/) | 4 | 165–167 | [439–440](https://en.wikisource.org/w/index.php?oldid=4499704) |
+| [75](https://vedicscriptures.github.io/atharvaveda/shaunaka/7/75/) | 2 | 168–169 | [440–441](https://en.wikisource.org/w/index.php?oldid=4500913) |
+| [76](https://vedicscriptures.github.io/atharvaveda/shaunaka/7/76/) | 6 | 170–173 | [441–443](https://en.wikisource.org/w/index.php?oldid=4503728) |
+| [77](https://vedicscriptures.github.io/atharvaveda/shaunaka/7/77/) | 3 | 174–176 | [443](https://en.wikisource.org/w/index.php?oldid=4503731) |
+| [78](https://vedicscriptures.github.io/atharvaveda/shaunaka/7/78/) | 2 | 176–177 | [444](https://en.wikisource.org/w/index.php?oldid=4505669) |
+| [79](https://vedicscriptures.github.io/atharvaveda/shaunaka/7/79/) | 4 | 178–181 | [444–445](https://en.wikisource.org/w/index.php?oldid=4506613) |
+| [80](https://vedicscriptures.github.io/atharvaveda/shaunaka/7/80/) | 4 | 182–185 | [445–446](https://en.wikisource.org/w/index.php?oldid=4507869) |
+| [81](https://vedicscriptures.github.io/atharvaveda/shaunaka/7/81/) | 6 | 185–190 | [446–448](https://en.wikisource.org/w/index.php?oldid=4514132) |
+| [82](https://vedicscriptures.github.io/atharvaveda/shaunaka/7/82/) | 6 | 191–195 | [448–449](https://en.wikisource.org/w/index.php?oldid=4515109) |
+| [83](https://vedicscriptures.github.io/atharvaveda/shaunaka/7/83/) | 4 | 196–199 | [449–451](https://en.wikisource.org/w/index.php?oldid=4517711) |
+| [84](https://vedicscriptures.github.io/atharvaveda/shaunaka/7/84/) | 3 | 199–201 | [451](https://en.wikisource.org/w/index.php?oldid=4517712) |
+| [85](https://vedicscriptures.github.io/atharvaveda/shaunaka/7/85/) | 1 | 202–203 | [452](https://en.wikisource.org/w/index.php?oldid=4519564) |
+| [86](https://vedicscriptures.github.io/atharvaveda/shaunaka/7/86/) | 1 | 203–204 | [452](https://en.wikisource.org/w/index.php?oldid=4519565) |
+| [87](https://vedicscriptures.github.io/atharvaveda/shaunaka/7/87/) | 1 | 204–205 | [452–453](https://en.wikisource.org/w/index.php?oldid=4520401) |
+| [88](https://vedicscriptures.github.io/atharvaveda/shaunaka/7/88/) | 1 | 205 | [453](https://en.wikisource.org/w/index.php?oldid=4520402) |
+| [89](https://vedicscriptures.github.io/atharvaveda/shaunaka/7/89/) | 4 | 206–208 | [453–454](https://en.wikisource.org/w/index.php?oldid=4521477) |
+| [90](https://vedicscriptures.github.io/atharvaveda/shaunaka/7/90/) | 3 | 209–211 | [454–455](https://en.wikisource.org/w/index.php?oldid=4523749) |
+| [91](https://vedicscriptures.github.io/atharvaveda/shaunaka/7/91/) | 1 | 212 | [455](https://en.wikisource.org/w/index.php?oldid=4523754) |
+| [92](https://vedicscriptures.github.io/atharvaveda/shaunaka/7/92/) | 1 | 213 | [456](https://en.wikisource.org/w/index.php?oldid=4527627) |
+| [93](https://vedicscriptures.github.io/atharvaveda/shaunaka/7/93/) | 1 | 214 | [456](https://en.wikisource.org/w/index.php?oldid=4527628) |
+| [94](https://vedicscriptures.github.io/atharvaveda/shaunaka/7/94/) | 1 | 214 | [456](https://en.wikisource.org/w/index.php?oldid=4527629) |
+| [95](https://vedicscriptures.github.io/atharvaveda/shaunaka/7/95/) | 3 | 215–217 | [457](https://en.wikisource.org/w/index.php?oldid=4528927) |
+| [96](https://vedicscriptures.github.io/atharvaveda/shaunaka/7/96/) | 1 | 217 | [457–458](https://en.wikisource.org/w/index.php?oldid=4533521) |
+| [97](https://vedicscriptures.github.io/atharvaveda/shaunaka/7/97/) | 8 | 218–224 | [458–460](https://en.wikisource.org/w/index.php?oldid=4533523) |
+| [98](https://vedicscriptures.github.io/atharvaveda/shaunaka/7/98/) | 1 | 224–225 | [460](https://en.wikisource.org/w/index.php?oldid=4533525) |
+| [99](https://vedicscriptures.github.io/atharvaveda/shaunaka/7/99/) | 1 | 225–226 | [460–461](https://en.wikisource.org/w/index.php?oldid=4536035) |
+| [100](https://vedicscriptures.github.io/atharvaveda/shaunaka/7/100/) | 1 | 226 | [461](https://en.wikisource.org/w/index.php?oldid=4536036) |
+| [101](https://vedicscriptures.github.io/atharvaveda/shaunaka/7/101/) | 1 | 227 | [461](https://en.wikisource.org/w/index.php?oldid=4536037) |
+| [102](https://vedicscriptures.github.io/atharvaveda/shaunaka/7/102/) | 1 | 228 | [461–462](https://en.wikisource.org/w/index.php?oldid=4537503) |
+| [103](https://vedicscriptures.github.io/atharvaveda/shaunaka/7/103/) | 1 | 229 | [462](https://en.wikisource.org/w/index.php?oldid=4537505) |
+| [104](https://vedicscriptures.github.io/atharvaveda/shaunaka/7/104/) | 1 | 230 | [462](https://en.wikisource.org/w/index.php?oldid=4537506) |
+| [105](https://vedicscriptures.github.io/atharvaveda/shaunaka/7/105/) | 1 | 230–231 | [462–463](https://en.wikisource.org/w/index.php?oldid=4539574) |
+| [106](https://vedicscriptures.github.io/atharvaveda/shaunaka/7/106/) | 1 | 231–232 | [463](https://en.wikisource.org/w/index.php?oldid=4539575) |
+| [107](https://vedicscriptures.github.io/atharvaveda/shaunaka/7/107/) | 1 | 232 | [463](https://en.wikisource.org/w/index.php?oldid=4539577) |
+| [108](https://vedicscriptures.github.io/atharvaveda/shaunaka/7/108/) | 2 | 233–234 | [463–464](https://en.wikisource.org/w/index.php?oldid=4541465) |
+| [109](https://vedicscriptures.github.io/atharvaveda/shaunaka/7/109/) | 7 | 235–240 | [464–465](https://en.wikisource.org/w/index.php?oldid=4544194) |
+| [110](https://vedicscriptures.github.io/atharvaveda/shaunaka/7/110/) | 3 | 241–242 | [466](https://en.wikisource.org/w/index.php?oldid=4548725) |
+| [111](https://vedicscriptures.github.io/atharvaveda/shaunaka/7/111/) | 1 | 243 | [467](https://en.wikisource.org/w/index.php?oldid=4549729) |
+| [112](https://vedicscriptures.github.io/atharvaveda/shaunaka/7/112/) | 2 | 244 | [467](https://en.wikisource.org/w/index.php?oldid=4549730) |
+| [113](https://vedicscriptures.github.io/atharvaveda/shaunaka/7/113/) | 2 | 245–246 | [467–468](https://en.wikisource.org/w/index.php?oldid=4549732) |
+| [114](https://vedicscriptures.github.io/atharvaveda/shaunaka/7/114/) | 2 | 246–247 | [468](https://en.wikisource.org/w/index.php?oldid=4549733) |
+| [115](https://vedicscriptures.github.io/atharvaveda/shaunaka/7/115/) | 4 | 248–250 | [468–469](https://en.wikisource.org/w/index.php?oldid=4551222) |
+| [116](https://vedicscriptures.github.io/atharvaveda/shaunaka/7/116/) | 2 | 251–252 | [469–470](https://en.wikisource.org/w/index.php?oldid=4552751) |
+| [117](https://vedicscriptures.github.io/atharvaveda/shaunaka/7/117/) | 1 | 252–253 | [470](https://en.wikisource.org/w/index.php?oldid=4552753) |
+| [118](https://vedicscriptures.github.io/atharvaveda/shaunaka/7/118/) | 1 | 254 | [470](https://en.wikisource.org/w/index.php?oldid=7491364) |
+
+## Translation pages for kanda 8
+
+These 10 suktas contain 259 mantras. The Hindi column counts PDF pages, including front matter, in [Trivedi’s 1916 scan](https://archive.org/download/AtharvaVedaBhashyamTrivediKshemakarandas/%22Atharva%20veda%20bhashyam%20kANDa%208.%20%20Trivedi%2C%20kshemakaran%20das.%201916.%20sanskrit.%20Vaidik%20sahitya.%20223%20pgs.%22.pdf). [Ved Portal](https://www.xn--j2b3a4c.com/atharvaveda/8/1/0/1) transcribes his Hindi gloss. The English column gives printed pages and links to each hymn revision in [Whitney–Lanman, Book VIII](https://en.wikisource.org/wiki/Atharva-Veda_Samhita/Book_VIII).
+
+Trivedi prints a joint Hindi gloss for each of the pairs 8.6.1–2, 8.7.18–19, 8.10.14–15 and 8.10.16–17. Each pair retains its joint gloss. Sukta 8.10 maps 67 numbered Hindi units in six *paryāyas* to 33 API mantras by their Sanskrit wording. The source numbers are kept inside the glosses. For 8.4.7–9, see the complete [second-volume scan, PDF pp. 942–944](https://shaivamfiles.fra1.cdn.digitaloceanspaces.com/sanskrit/ssk-veda-atharva-veda-hindi-bhashya-kshemkarana-das-trivedi-2.pdf#page=942), which includes printed pp. 1840–1841 missing from the individual kanda scan.
+
+| Sukta | Mantras | Trivedi, PDF pages | Whitney–Lanman, printed pages |
+| --- | ---: | ---: | ---: |
+| [1](https://vedicscriptures.github.io/atharvaveda/shaunaka/8/1/) | 21 | 6–22 | [472–475](https://en.wikisource.org/w/index.php?oldid=4812033) |
+| [2](https://vedicscriptures.github.io/atharvaveda/shaunaka/8/2/) | 28 | 23–45 | [475–481](https://en.wikisource.org/w/index.php?oldid=4818560) |
+| [3](https://vedicscriptures.github.io/atharvaveda/shaunaka/8/3/) | 26 | 46–66 | [481–486](https://en.wikisource.org/w/index.php?oldid=4833945) |
+| [4](https://vedicscriptures.github.io/atharvaveda/shaunaka/8/4/) | 25 | 67–86 | [486–490](https://en.wikisource.org/w/index.php?oldid=4846100) |
+| [5](https://vedicscriptures.github.io/atharvaveda/shaunaka/8/5/) | 22 | 87–102 | [490–493](https://en.wikisource.org/w/index.php?oldid=4849647) |
+| [6](https://vedicscriptures.github.io/atharvaveda/shaunaka/8/6/) | 26 | 103–123 | [493–498](https://en.wikisource.org/w/index.php?oldid=4857746) |
+| [7](https://vedicscriptures.github.io/atharvaveda/shaunaka/8/7/) | 28 | 124–142 | [498–502](https://en.wikisource.org/w/index.php?oldid=4865787) |
+| [8](https://vedicscriptures.github.io/atharvaveda/shaunaka/8/8/) | 24 | 143–159 | [502–507](https://en.wikisource.org/w/index.php?oldid=6378208) |
+| [9](https://vedicscriptures.github.io/atharvaveda/shaunaka/8/9/) | 26 | 160–184 | [507–511](https://en.wikisource.org/w/index.php?oldid=6399608) |
+| [10](https://vedicscriptures.github.io/atharvaveda/shaunaka/8/10/) | 33 | 185–215 | [511–516](https://en.wikisource.org/w/index.php?oldid=6410145) |
+
+## Translation pages for kanda 9
+
+These 10 suktas contain 302 mantras. The Hindi column counts PDF pages, including front matter, in [Trivedi’s 1917 scan](https://archive.org/download/AtharvaVedaBhashyamTrivediKshemakarandas/%22Atharva%20veda%20bhashyam%20kANDa%209.%20%20Trivedi%2C%20kshemakarandas.%201917.%20sanskrit.%20Veda.%20233%20pgs.%22.pdf). [Ved Portal](https://www.xn--j2b3a4c.com/atharvaveda/9/1/0/1) transcribes his Hindi gloss. The English column gives printed pages and links to each hymn revision in [Whitney–Lanman, Book IX](https://en.wikisource.org/wiki/Atharva-Veda_Samhita/Book_IX).
+
+Sukta 9.6 maps 73 Hindi units in six *paryāyas* to 62 API mantras. Trivedi’s joint glosses are retained at 9.6.16–17, 21–22, 51–52 and 60–61, and at 9.7.20–21. The translations at 9.6.56–59 follow the readings of their respective editions. For 9.6.43–54 the English was checked against [printed pp. 544–545 in a second scan](https://archive.org/details/in.ernet.dli.2015.279646/page/n78/mode/2up). The main scan repeats pp. 542–543 there. The Hindi of 9.3.25 ends before the note about the *Saṃskāravidhi*.
+
+| Sukta | Mantras | Trivedi, PDF pages | Whitney–Lanman, printed pages |
+| --- | ---: | ---: | ---: |
+| [1](https://vedicscriptures.github.io/atharvaveda/shaunaka/9/1/) | 24 | 7–24 | [517–521](https://en.wikisource.org/w/index.php?oldid=6502704) |
+| [2](https://vedicscriptures.github.io/atharvaveda/shaunaka/9/2/) | 25 | 25–42 | [521–525](https://en.wikisource.org/w/index.php?oldid=6508111) |
+| [3](https://vedicscriptures.github.io/atharvaveda/shaunaka/9/3/) | 31 | 43–62 | [525–529](https://en.wikisource.org/w/index.php?oldid=6604252) |
+| [4](https://vedicscriptures.github.io/atharvaveda/shaunaka/9/4/) | 24 | 63–81 | [529–532](https://en.wikisource.org/w/index.php?oldid=6612024) |
+| [5](https://vedicscriptures.github.io/atharvaveda/shaunaka/9/5/) | 38 | 82–113 | [533–538](https://en.wikisource.org/w/index.php?oldid=6612025) |
+| [6](https://vedicscriptures.github.io/atharvaveda/shaunaka/9/6/) | 62 | 114–147 | [539–546](https://en.wikisource.org/w/index.php?oldid=6638812) |
+| [7](https://vedicscriptures.github.io/atharvaveda/shaunaka/9/7/) | 26 | 148–159 | [547–549](https://en.wikisource.org/w/index.php?oldid=6643902) |
+| [8](https://vedicscriptures.github.io/atharvaveda/shaunaka/9/8/) | 22 | 160–169 | [549–552](https://en.wikisource.org/w/index.php?oldid=6650952) |
+| [9](https://vedicscriptures.github.io/atharvaveda/shaunaka/9/9/) | 22 | 170–195 | [552–556](https://en.wikisource.org/w/index.php?oldid=6661672) |
+| [10](https://vedicscriptures.github.io/atharvaveda/shaunaka/9/10/) | 28 | 196–224 | [556–561](https://en.wikisource.org/w/index.php?oldid=6677602) |
+
+## Translation pages for kanda 10
+
+These 10 suktas contain 350 mantras. The Hindi column counts PDF pages, including front matter, in [Trivedi’s 1917 scan](https://archive.org/download/AtharvaVedaBhashyamTrivediKshemakarandas/%22Atharva%20veda%20bhashyam%20kANDa%2010.%20%20Trivedi%2C%20kshemakarandas.%201917.%20sanskrit.%20Veda.%20247%20pgs.%22.pdf). [Ved Portal](https://www.xn--j2b3a4c.com/atharvaveda/10/1/0/1) transcribes his Hindi gloss. The English column gives printed pages and links to each hymn revision in [Whitney–Lanman, Book X](https://en.wikisource.org/wiki/Atharva-Veda_Samhita/Book_X).
+
+For 10.1.18–19 the digital Hindi transcription presents two consecutively numbered translations together. The API separates them at Trivedi’s printed end of verse 18.
+
+| Sukta | Mantras | Trivedi, PDF pages | Whitney–Lanman, printed pages |
+| --- | ---: | ---: | ---: |
+| [1](https://vedicscriptures.github.io/atharvaveda/shaunaka/10/1/) | 32 | 6–27 | [562–567](https://en.wikisource.org/w/index.php?oldid=6689859) |
+| [2](https://vedicscriptures.github.io/atharvaveda/shaunaka/10/2/) | 33 | 28–51 | [567–572](https://en.wikisource.org/w/index.php?oldid=6722703) |
+| [3](https://vedicscriptures.github.io/atharvaveda/shaunaka/10/3/) | 25 | 52–66 | [572–575](https://en.wikisource.org/w/index.php?oldid=6724937) |
+| [4](https://vedicscriptures.github.io/atharvaveda/shaunaka/10/4/) | 26 | 67–84 | [575–579](https://en.wikisource.org/w/index.php?oldid=6740030) |
+| [5](https://vedicscriptures.github.io/atharvaveda/shaunaka/10/5/) | 50 | 84–111 | [579–585](https://en.wikisource.org/w/index.php?oldid=6744507) |
+| [6](https://vedicscriptures.github.io/atharvaveda/shaunaka/10/6/) | 35 | 112–133 | [585–589](https://en.wikisource.org/w/index.php?oldid=6749686) |
+| [7](https://vedicscriptures.github.io/atharvaveda/shaunaka/10/7/) | 44 | 134–165 | [589–595](https://en.wikisource.org/w/index.php?oldid=6756344) |
+| [8](https://vedicscriptures.github.io/atharvaveda/shaunaka/10/8/) | 44 | 166–199 | [595–601](https://en.wikisource.org/w/index.php?oldid=6774189) |
+| [9](https://vedicscriptures.github.io/atharvaveda/shaunaka/10/9/) | 27 | 200–216 | [602–605](https://en.wikisource.org/w/index.php?oldid=6776764) |
+| [10](https://vedicscriptures.github.io/atharvaveda/shaunaka/10/10/) | 34 | 217–239 | [605–609](https://en.wikisource.org/w/index.php?oldid=6779724) |
 
 ## Numbering
 
