@@ -24,11 +24,11 @@ The [Kaggle dataset](https://www.kaggle.com/datasets/ptprashanttripathi/atharvav
 
 ## Source and license
 
-Every numbered mantra in this collection has an `iast` transliteration of its accented Sanskrit. All 2,941 mantras in kandas 1–10 also have `translations.hi` and `translations.en`. Each field gives the named translator’s reading of the corresponding mantra.
+Every numbered mantra in this collection has an `iast` transliteration of its accented Sanskrit. All 4,208 mantras in kandas 1–16 also have `translations.hi` and `translations.en`. Each field gives the named translator’s reading of the corresponding mantra.
 
-**Hindi.** Kshemkarandas Trivedi, *Atharvaveda Bhashyam*, kanda 1 (1912), printed pp. 1–177, kanda 2 (1913), printed pp. 179–381, and the scans of kandas 3–10 linked below. The sixth kanda is available in a separate [scan of the 1916 volume](https://archive.org/details/in.ernet.dli.2015.345680). The text follows the printed *bhāṣārtha*, including its parenthesized word glosses, alternative interpretations and abbreviated repetitions. Spacing, spelling and punctuation have been normalized. The Ved Portal transcription attributed to Trivedi was collated against the printed edition. [Trivedi scan](https://archive.org/details/AtharvaVedaBhashyamTrivediKshemakarandas) · [Ved Portal transcription](https://www.xn--j2b3a4c.com/atharvaveda/1/2/0/1)
+**Hindi.** Kshemkarandas Trivedi, *Atharvaveda Bhashyam*, kanda 1 (1912), printed pp. 1–177, kanda 2 (1913), printed pp. 179–381, and the scans of kandas 3–16 linked below. The sixth kanda is available in a separate [scan of the 1916 volume](https://archive.org/details/in.ernet.dli.2015.345680). The text follows the printed *bhāṣārtha*, including its parenthesized word glosses, alternative interpretations and abbreviated repetitions. Spacing, spelling and punctuation have been normalized. The Ved Portal transcription attributed to Trivedi was collated against the printed edition. [Trivedi scan](https://archive.org/details/AtharvaVedaBhashyamTrivediKshemakarandas) · [Ved Portal transcription](https://www.xn--j2b3a4c.com/atharvaveda/1/2/0/1)
 
-**English.** William Dwight Whitney, *Atharva-Veda Saṃhitā*, edited by Charles Rockwell Lanman (1905), volumes I–II, printed pp. 1–609 for Books I–X. The field contains the numbered translation, including editorial brackets, expressions of uncertainty and shortened refrains. Paragraphs of critical notes are excluded. The English Wikisource transcription was collated against the scan. In 1.2.3 the print reads “(? ṛbhú)”. [Volume I](https://archive.org/details/atharvavedasamhi01whituoft) · [Volume II](https://archive.org/details/atharvavedasamhi02whituoft) · [Wikisource Book I](https://en.wikisource.org/wiki/Atharva-Veda_Samhita/Book_I)
+**English.** William Dwight Whitney, *Atharva-Veda Saṃhitā*, edited by Charles Rockwell Lanman (1905), volumes I–II, printed pp. 1–804 for Books I–XVI. The field contains the numbered translation, including editorial brackets, expressions of uncertainty and shortened refrains. Paragraphs of critical notes are excluded. The English Wikisource transcription was collated against the scan. In 1.2.3 the print reads “(? ṛbhú)”. [Volume I](https://archive.org/details/atharvavedasamhi01whituoft) · [Volume II](https://archive.org/details/atharvavedasamhi02whituoft) · [Wikisource Book I](https://en.wikisource.org/wiki/Atharva-Veda_Samhita/Book_I)
 
 Both historical translations are in the public domain. English Wikisource contributors are credited for their digital transcription under [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/).
 
@@ -580,6 +580,108 @@ For 10.1.18–19 the digital Hindi transcription presents two consecutively numb
 | [8](https://vedicscriptures.github.io/atharvaveda/shaunaka/10/8/) | 44 | 166–199 | [595–601](https://en.wikisource.org/w/index.php?oldid=6774189) |
 | [9](https://vedicscriptures.github.io/atharvaveda/shaunaka/10/9/) | 27 | 200–216 | [602–605](https://en.wikisource.org/w/index.php?oldid=6776764) |
 | [10](https://vedicscriptures.github.io/atharvaveda/shaunaka/10/10/) | 34 | 217–239 | [605–609](https://en.wikisource.org/w/index.php?oldid=6779724) |
+
+## Translation pages for kanda 11
+
+These 10 suktas contain 313 mantras. The Hindi page numbers refer to [Trivedi’s 1917 scan](https://archive.org/download/in.ernet.dli.2015.344199/2015.344199.Atharvaveda-Bhashyam.pdf), including front matter. [Ved Portal](https://www.xn--j2b3a4c.com/atharvaveda/11/1/0/1) transcribes his Hindi gloss. The English column gives printed pages and links to individual revisions of [Whitney–Lanman, Book XI](https://en.wikisource.org/wiki/Atharva-Veda_Samhita/Book_XI).
+
+Trivedi gives a joint gloss for 11.3.23–24. Both records retain it. His reading at 11.3.23 and Whitney’s differ from the API’s Sanskrit incipit. The Hindi of 11.2.18 is transcribed from the word gloss on [printed p. 2486, PDF p. 53 in a second copy](https://archive.org/details/in.ernet.dli.2015.483206/page/n52/mode/1up).
+
+| Sukta | Mantras | Trivedi, PDF pages | Whitney–Lanman, printed pages |
+| --- | ---: | ---: | ---: |
+| [1](https://vedicscriptures.github.io/atharvaveda/shaunaka/11/1/) | 37 | 4–37 | [612–619](https://en.wikisource.org/w/index.php?oldid=6789288) |
+| [2](https://vedicscriptures.github.io/atharvaveda/shaunaka/11/2/) | 31 | 38–61 | [620–625](https://en.wikisource.org/w/index.php?oldid=6797623) |
+| [3](https://vedicscriptures.github.io/atharvaveda/shaunaka/11/3/) | 56 | 62–103 | [625–632](https://en.wikisource.org/w/index.php?oldid=6809384) |
+| [4](https://vedicscriptures.github.io/atharvaveda/shaunaka/11/4/) | 26 | 104–121 | [632–635](https://en.wikisource.org/w/index.php?oldid=6815604) |
+| [5](https://vedicscriptures.github.io/atharvaveda/shaunaka/11/5/) | 26 | 122–143 | [636–640](https://en.wikisource.org/w/index.php?oldid=6822634) |
+| [6](https://vedicscriptures.github.io/atharvaveda/shaunaka/11/6/) | 23 | 144–158 | [640–643](https://en.wikisource.org/w/index.php?oldid=6823714) |
+| [7](https://vedicscriptures.github.io/atharvaveda/shaunaka/11/7/) | 27 | 158–177 | [643–647](https://en.wikisource.org/w/index.php?oldid=6827140) |
+| [8](https://vedicscriptures.github.io/atharvaveda/shaunaka/11/8/) | 34 | 178–203 | [647–651](https://en.wikisource.org/w/index.php?oldid=6832554) |
+| [9](https://vedicscriptures.github.io/atharvaveda/shaunaka/11/9/) | 26 | 204–224 | [651–655](https://en.wikisource.org/w/index.php?oldid=6835800) |
+| [10](https://vedicscriptures.github.io/atharvaveda/shaunaka/11/10/) | 27 | 224–243 | [655–659](https://en.wikisource.org/w/index.php?oldid=6838772) |
+
+## Translation pages for kanda 12
+
+These 5 suktas contain 304 mantras. The Hindi page numbers refer to [Trivedi’s 1918 scan](https://archive.org/download/in.ernet.dli.2015.483207/2015.483207.Atharvved-Bhashyam.pdf), including front matter. [Ved Portal](https://www.xn--j2b3a4c.com/atharvaveda/12/1/0/1) transcribes his Hindi gloss. The English column gives printed pages and links to individual revisions of [Whitney–Lanman, Book XII](https://en.wikisource.org/wiki/Atharva-Veda_Samhita/Book_XII).
+
+At 12.5.1 the Hindi ends with the translation before the Sanskrit grammatical notes. Whitney’s notes following 12.4.53 are excluded.
+
+| Sukta | Mantras | Trivedi, PDF pages | Whitney–Lanman, printed pages |
+| --- | ---: | ---: | ---: |
+| [1](https://vedicscriptures.github.io/atharvaveda/shaunaka/12/1/) | 63 | 5–56 | [660–672](https://en.wikisource.org/w/index.php?oldid=6912107) |
+| [2](https://vedicscriptures.github.io/atharvaveda/shaunaka/12/2/) | 55 | 57–99 | [672–682](https://en.wikisource.org/w/index.php?oldid=6862972) |
+| [3](https://vedicscriptures.github.io/atharvaveda/shaunaka/12/3/) | 60 | 100–151 | [682–693](https://en.wikisource.org/w/index.php?oldid=6882155) |
+| [4](https://vedicscriptures.github.io/atharvaveda/shaunaka/12/4/) | 53 | 152–189 | [693–701](https://en.wikisource.org/w/index.php?oldid=6894987) |
+| [5](https://vedicscriptures.github.io/atharvaveda/shaunaka/12/5/) | 73 | 190–221 | [701–707](https://en.wikisource.org/w/index.php?oldid=6899954) |
+
+## Translation pages for kanda 13
+
+These 4 suktas contain 188 mantras. The Hindi page numbers refer to [Trivedi’s 1918 scan](https://archive.org/download/in.ernet.dli.2015.344205/2015.344205.Atharved-Bhashyam.pdf), including front matter. [Ved Portal](https://www.xn--j2b3a4c.com/atharvaveda/13/1/0/1) transcribes his Hindi gloss. The English column gives printed pages and links to individual revisions of [Whitney–Lanman, Book XIII](https://en.wikisource.org/wiki/Atharva-Veda_Samhita/Book_XIII).
+
+In 13.4, Trivedi gives joint glosses for verses 41–42, 48–49 and 55–56. Both records in each pair carry the shared gloss. For verse 49 the joint translation was taken from the printed text of verses 48–49. At 13.4.15 the translation ends before the separate commentary on verses 14–15.
+
+| Sukta | Mantras | Trivedi, PDF pages | Whitney–Lanman, printed pages |
+| --- | ---: | ---: | ---: |
+| [1](https://vedicscriptures.github.io/atharvaveda/shaunaka/13/1/) | 60 | 5–51 | [709–719](https://en.wikisource.org/w/index.php?oldid=6912108) |
+| [2](https://vedicscriptures.github.io/atharvaveda/shaunaka/13/2/) | 46 | 52–89 | [719–727](https://en.wikisource.org/w/index.php?oldid=6918046) |
+| [3](https://vedicscriptures.github.io/atharvaveda/shaunaka/13/3/) | 26 | 90–111 | [727–731](https://en.wikisource.org/w/index.php?oldid=6920677) |
+| [4](https://vedicscriptures.github.io/atharvaveda/shaunaka/13/4/) | 56 | 112–134 | [732–737](https://en.wikisource.org/w/index.php?oldid=6926740) |
+
+## Translation pages for kanda 14
+
+These 2 suktas contain 139 mantras. The Hindi page numbers refer to [Trivedi’s 1918 scan](https://archive.org/download/in.ernet.dli.2015.344206/2015.344206.Atharved-Bhashyam.pdf), including front matter. [Ved Portal](https://www.xn--j2b3a4c.com/atharvaveda/14/1/0/1) transcribes his Hindi gloss. The English column gives printed pages and links to individual revisions of [Whitney–Lanman, Book XIV](https://en.wikisource.org/wiki/Atharva-Veda_Samhita/Book_XIV).
+
+Trivedi gives two interpretations at 14.2.3 and 14.2.4. Both are retained.
+
+| Sukta | Mantras | Trivedi, PDF pages | Whitney–Lanman, printed pages |
+| --- | ---: | ---: | ---: |
+| [1](https://vedicscriptures.github.io/atharvaveda/shaunaka/14/1/) | 64 | 4–55 | [740–753](https://en.wikisource.org/w/index.php?oldid=7014110) |
+| [2](https://vedicscriptures.github.io/atharvaveda/shaunaka/14/2/) | 75 | 56–113 | [753–768](https://en.wikisource.org/w/index.php?oldid=7036488) |
+
+## Translation pages for kanda 15
+
+These 18 suktas contain 220 mantras. The Hindi page numbers refer to [Trivedi’s 1918 scan](https://archive.org/download/in.ernet.dli.2015.344204/2015.344204.Atharved-Bhashyam.pdf), including front matter. [Ved Portal](https://www.xn--j2b3a4c.com/atharvaveda/15/1/0/1) transcribes his Hindi gloss. The English column gives printed pages and links to individual revisions of [Whitney–Lanman, Book XV](https://en.wikisource.org/wiki/Atharva-Veda_Samhita/Book_XV).
+
+The API’s numbered passages follow the shorter Sanskrit divisions. Whitney’s internal numbers identify the passages within his longer paragraphs in sections 2, 4–6 and 13–14. In 15.2 and 15.5, clauses crossing a printed division have been moved to the corresponding Sanskrit passage. The bracketed Hindi refrain at 15.2.4, 12, 18 and 24 supplies the API’s repeated “who knows thus” from the parallel passage. Trivedi’s Hindi gloss for 15.5.5 comes from PDF p. 38. At 15.13.14 and 15.14.9 the English opening words follow printed p. 788.
+
+| Sukta | Mantras | Trivedi, PDF pages | Whitney–Lanman, printed pages |
+| --- | ---: | ---: | ---: |
+| [1](https://vedicscriptures.github.io/atharvaveda/shaunaka/15/1/) | 8 | 4–8 | [773](https://en.wikisource.org/w/index.php?oldid=7048410) |
+| [2](https://vedicscriptures.github.io/atharvaveda/shaunaka/15/2/) | 28 | 9–24 | [773–776](https://en.wikisource.org/w/index.php?oldid=7049957) |
+| [3](https://vedicscriptures.github.io/atharvaveda/shaunaka/15/3/) | 11 | 25–29 | [776–777](https://en.wikisource.org/w/index.php?oldid=7049958) |
+| [4](https://vedicscriptures.github.io/atharvaveda/shaunaka/15/4/) | 18 | 30–36 | [777–778](https://en.wikisource.org/w/index.php?oldid=7051511) |
+| [5](https://vedicscriptures.github.io/atharvaveda/shaunaka/15/5/) | 16 | 37–42 | [778–780](https://en.wikisource.org/w/index.php?oldid=7052614) |
+| [6](https://vedicscriptures.github.io/atharvaveda/shaunaka/15/6/) | 26 | 43–53 | [780–781](https://en.wikisource.org/w/index.php?oldid=7052615) |
+| [7](https://vedicscriptures.github.io/atharvaveda/shaunaka/15/7/) | 5 | 53–56 | [781–782](https://en.wikisource.org/w/index.php?oldid=7064874) |
+| [8](https://vedicscriptures.github.io/atharvaveda/shaunaka/15/8/) | 3 | 57–58 | [782](https://en.wikisource.org/w/index.php?oldid=7064873) |
+| [9](https://vedicscriptures.github.io/atharvaveda/shaunaka/15/9/) | 3 | 58–59 | [783](https://en.wikisource.org/w/index.php?oldid=7064876) |
+| [10](https://vedicscriptures.github.io/atharvaveda/shaunaka/15/10/) | 11 | 60–64 | [783–784](https://en.wikisource.org/w/index.php?oldid=7065973) |
+| [11](https://vedicscriptures.github.io/atharvaveda/shaunaka/15/11/) | 11 | 65–67 | [784–785](https://en.wikisource.org/w/index.php?oldid=7065974) |
+| [12](https://vedicscriptures.github.io/atharvaveda/shaunaka/15/12/) | 11 | 68–71 | [785–786](https://en.wikisource.org/w/index.php?oldid=7067172) |
+| [13](https://vedicscriptures.github.io/atharvaveda/shaunaka/15/13/) | 14 | 72–76 | [786–788](https://en.wikisource.org/w/index.php?oldid=7068230) |
+| [14](https://vedicscriptures.github.io/atharvaveda/shaunaka/15/14/) | 24 | 77–86 | [788–789](https://en.wikisource.org/w/index.php?oldid=7068231) |
+| [15](https://vedicscriptures.github.io/atharvaveda/shaunaka/15/15/) | 9 | 86–90 | [789–790](https://en.wikisource.org/w/index.php?oldid=7069010) |
+| [16](https://vedicscriptures.github.io/atharvaveda/shaunaka/15/16/) | 7 | 91–93 | [790](https://en.wikisource.org/w/index.php?oldid=7069012) |
+| [17](https://vedicscriptures.github.io/atharvaveda/shaunaka/15/17/) | 10 | 94–98 | [791](https://en.wikisource.org/w/index.php?oldid=7069013) |
+| [18](https://vedicscriptures.github.io/atharvaveda/shaunaka/15/18/) | 5 | 99–101 | [791](https://en.wikisource.org/w/index.php?oldid=7069015) |
+
+## Translation pages for kanda 16
+
+These 9 suktas contain 103 mantras. The Hindi page numbers refer to [Trivedi’s 1918 scan](https://archive.org/download/in.ernet.dli.2015.344208/2015.344208.Atharved-Bhashyam.pdf), including front matter. [Ved Portal](https://www.xn--j2b3a4c.com/atharvaveda/16/1/0/1) transcribes his Hindi gloss. The English column gives printed pages and links to individual revisions of [Whitney–Lanman, Book XVI](https://en.wikisource.org/wiki/Atharva-Veda_Samhita/Book_XVI).
+
+Whitney’s internal verse numbers are used in sections 5 and 8. At 16.8.32 the API repeats the Sanskrit of 16.8.3, *sa grāhyāḥ pāśān mā moci*, with different accentuation. Both translations therefore follow the wording of 16.8.3. Trivedi and Whitney print a different reading at 16.8.32, referring to the fetter of death. At 16.6.9 Trivedi explicitly supplies the verb from 16.6.7.
+
+| Sukta | Mantras | Trivedi, PDF pages | Whitney–Lanman, printed pages |
+| --- | ---: | ---: | ---: |
+| [1](https://vedicscriptures.github.io/atharvaveda/shaunaka/16/1/) | 13 | 4–9 | [794–795](https://en.wikisource.org/w/index.php?oldid=7079059) |
+| [2](https://vedicscriptures.github.io/atharvaveda/shaunaka/16/2/) | 6 | 10–12 | [795–796](https://en.wikisource.org/w/index.php?oldid=7079060) |
+| [3](https://vedicscriptures.github.io/atharvaveda/shaunaka/16/3/) | 6 | 12–15 | [796–797](https://en.wikisource.org/w/index.php?oldid=7080273) |
+| [4](https://vedicscriptures.github.io/atharvaveda/shaunaka/16/4/) | 7 | 16–19 | [797](https://en.wikisource.org/w/index.php?oldid=7080275) |
+| [5](https://vedicscriptures.github.io/atharvaveda/shaunaka/16/5/) | 10 | 20–23 | [798](https://en.wikisource.org/w/index.php?oldid=7080276) |
+| [6](https://vedicscriptures.github.io/atharvaveda/shaunaka/16/6/) | 11 | 23–28 | [798–800](https://en.wikisource.org/w/index.php?oldid=7081091) |
+| [7](https://vedicscriptures.github.io/atharvaveda/shaunaka/16/7/) | 13 | 29–34 | [800–801](https://en.wikisource.org/w/index.php?oldid=7085699) |
+| [8](https://vedicscriptures.github.io/atharvaveda/shaunaka/16/8/) | 33 | 35–44 | [801–803](https://en.wikisource.org/w/index.php?oldid=7086621) |
+| [9](https://vedicscriptures.github.io/atharvaveda/shaunaka/16/9/) | 4 | 44–46 | [803–804](https://en.wikisource.org/w/index.php?oldid=7086622) |
 
 ## Numbering
 
