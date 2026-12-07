@@ -9,42 +9,50 @@
         {
           "number": 1,
           "printed_number": 1,
-          "text": "व्रात्य॑ आसी॒दीय॑मान ए॒व स प्र॒जाप॑तिं॒ समै॑रयत् ।।"
+          "text": "व्रात्य॑ आसी॒दीय॑मान ए॒व स प्र॒जाप॑तिं॒ समै॑रयत् ।।",
+          "iast": "vrātya̭ āsī̱dīya̭māna e̱va sa pra̱jāpa̭ti̱ṃ samai̭rayat ||"
         },
         {
           "number": 2,
           "printed_number": 2,
-          "text": "स प्र॒जाप॑तिः सु॒वर्ण॑मा॒त्मन्न॑पश्य॒त्तत्प्राज॑नयत् ।।"
+          "text": "स प्र॒जाप॑तिः सु॒वर्ण॑मा॒त्मन्न॑पश्य॒त्तत्प्राज॑नयत् ।।",
+          "iast": "sa pra̱jāpa̭tiḥ su̱varṇa̭mā̱tmanna̭paśya̱ttatprāja̭nayat ||"
         },
         {
           "number": 3,
           "printed_number": 3,
-          "text": "तदेक॑मभव॒त्तल्ल॒लाम॑मभव॒त्तन्म॒हद॑भव॒त्तज्ज्ये॒ष्ठम॑भव॒त्तद्।\nब्रह्मा॑भव॒त्तत्तपो॑ ऽभव॒त्तत्स॒त्यम॑भव॒त्तेन॒ प्राजा॑यत ।।"
+          "text": "तदेक॑मभव॒त्तल्ल॒लाम॑मभव॒त्तन्म॒हद॑भव॒त्तज्ज्ये॒ष्ठम॑भव॒त्तद्।\nब्रह्मा॑भव॒त्तत्तपो॑ ऽभव॒त्तत्स॒त्यम॑भव॒त्तेन॒ प्राजा॑यत ।।",
+          "iast": "tadeka̭mabhava̱ttalla̱lāma̭mabhava̱ttanma̱hada̭bhava̱ttajjye̱ṣṭhama̭bhava̱ttad|\nbrahmā̭bhava̱ttattapo̭ 'bhava̱ttatsa̱tyama̭bhava̱ttena̱ prājā̭yata ||"
         },
         {
           "number": 4,
           "printed_number": 4,
-          "text": "सो ऽव॑र्धत॒ स म॒हान॑भव॒त्स म॑हादे॒वो ऽभ॑वत् ।।"
+          "text": "सो ऽव॑र्धत॒ स म॒हान॑भव॒त्स म॑हादे॒वो ऽभ॑वत् ।।",
+          "iast": "so 'va̭rdhata̱ sa ma̱hāna̭bhava̱tsa ma̭hāde̱vo 'bha̭vat ||"
         },
         {
           "number": 5,
           "printed_number": 5,
-          "text": "स दे॒वाना॑मी॒शां पर्यै॒त्स ईशा॑नो ऽभवत् ।।"
+          "text": "स दे॒वाना॑मी॒शां पर्यै॒त्स ईशा॑नो ऽभवत् ।।",
+          "iast": "sa de̱vānā̭mī̱śāṃ paryai̱tsa īśā̭no 'bhavat ||"
         },
         {
           "number": 6,
           "printed_number": 6,
-          "text": "स ए॑कव्रा॒त्यो भ॑व॒त्स धनु॒राद॑त्त॒ तदे॒वेन्द्र॑ध॒नुः ।।"
+          "text": "स ए॑कव्रा॒त्यो भ॑व॒त्स धनु॒राद॑त्त॒ तदे॒वेन्द्र॑ध॒नुः ।।",
+          "iast": "sa ḙkavrā̱tyo bha̭va̱tsa dhanu̱rāda̭tta̱ tade̱vendra̭dha̱nuḥ ||"
         },
         {
           "number": 7,
           "printed_number": 7,
-          "text": "नील॑मस्यो॒दरं॒ लोहि॑तं पृ॒ष्ठम् ।।"
+          "text": "नील॑मस्यो॒दरं॒ लोहि॑तं पृ॒ष्ठम् ।।",
+          "iast": "nīla̭masyo̱dara̱ṃ lohi̭taṃ pṛ̱ṣṭham ||"
         },
         {
           "number": 8,
           "printed_number": 8,
-          "text": "नीले॑नै॒वाप्रि॑यं॒ भ्रातृ॑व्यं॒ प्रोर्णो॑ति॒ लोहि॑तेन द्वि॒षन्तं॑ विध्य॒तीति॑ ब्रह्मवा॒दिनो॑ वदन्ति ।।"
+          "text": "नीले॑नै॒वाप्रि॑यं॒ भ्रातृ॑व्यं॒ प्रोर्णो॑ति॒ लोहि॑तेन द्वि॒षन्तं॑ विध्य॒तीति॑ ब्रह्मवा॒दिनो॑ वदन्ति ।।",
+          "iast": "nīlḙnai̱vāpri̭ya̱ṃ bhrātṛ̭vya̱ṃ prorṇo̭ti̱ lohi̭tena dvi̱ṣanta̭ṃ vidhya̱tīti̭ brahmavā̱dino̭ vadanti ||"
         }
       ]
     },
@@ -55,169 +63,197 @@
           "number": 1,
           "printed_number": 1,
           "text": "स उद॑तिष्ठ॒त्स प्राचीं॒ दिश॒मनु॒ व्य॑चलत् ।।",
-          "source_section": 1
+          "source_section": 1,
+          "iast": "sa uda̭tiṣṭha̱tsa prācī̱ṃ diśa̱manu̱ vya̭calat ||"
         },
         {
           "number": 2,
           "printed_number": 2,
           "text": "तं बृ॒हच्च॑ रथंत॒रं चा॑दि॒त्याश्च॒ विश्वे॑ च दे॒वा अ॑नु॒व्य॑चलन् ।।",
-          "source_section": 1
+          "source_section": 1,
+          "iast": "taṃ bṛ̱hacca̭ rathaṃta̱raṃ cā̭di̱tyāśca̱ viśvḙ ca de̱vā a̭nu̱vya̭calan ||"
         },
         {
           "number": 3,
           "printed_number": 3,
           "text": "बृ॑ह॒ते च॒ वै स र॑थंत॒राय॑ चादि॒त्येभ्य॑श्च॒ विश्वे॑भ्यश्च दे॒वेभ्य॒ आ वृ॑श्चते॒ य ए॒वं वि॒द्वांसं॒ व्रात्य॑मुप॒वद॑ति ।।",
-          "source_section": 1
+          "source_section": 1,
+          "iast": "bṛ̭ha̱te ca̱ vai sa ra̭thaṃta̱rāya̭ cādi̱tyebhya̭śca̱ viśvḙbhyaśca de̱vebhya̱ ā vṛ̭ścate̱ ya e̱vaṃ vi̱dvāṃsa̱ṃ vrātya̭mupa̱vada̭ti ||"
         },
         {
           "number": 4,
           "printed_number": 4,
           "text": "बृ॑ह॒तश्च॒ वै स र॑थंत॒रस्य॑ चादि॒त्यानां॑ च॒ विश्वे॑षां च दे॒वानां॑ प्रि॒यं धाम॑ भवति॒ य ए॒वं वेद॑ ।।",
-          "source_section": 1
+          "source_section": 1,
+          "iast": "bṛ̭ha̱taśca̱ vai sa ra̭thaṃta̱rasya̭ cādi̱tyānā̭ṃ ca̱ viśvḙṣāṃ ca de̱vānā̭ṃ pri̱yaṃ dhāma̭ bhavati̱ ya e̱vaṃ veda̭ ||"
         },
         {
           "number": 5,
           "printed_number": 5,
           "text": "तस्य॒ प्राच्यां॑ दि॒शि श्र॒द्धा पुं॑श्च॒ली मि॒त्रो मा॑ग॒धो वि॒ज्ञानं॒ वसो ऽह॑रु॒ष्णीषं॒ रात्री॒ केशा॒ हरि॑तौ प्रव॒र्तौ क॑ल्म॒लिर्म॒णिः ।।",
-          "source_section": 1
+          "source_section": 1,
+          "iast": "tasya̱ prācyā̭ṃ di̱śi śra̱ddhā pṷṃśca̱lī mi̱tro mā̭ga̱dho vi̱jñāna̱ṃ vaso 'ha̭ru̱ṣṇīṣa̱ṃ rātrī̱ keśā̱ hari̭tau prava̱rtau ka̭lma̱lirma̱ṇiḥ ||"
         },
         {
           "number": 6,
           "printed_number": 6,
           "text": "भू॒तं च॑ भवि॒ष्यच्च॑ परिष्क॒न्दौ मनो॑ विप॒थम् ।।",
-          "source_section": 1
+          "source_section": 1,
+          "iast": "bhū̱taṃ ca̭ bhavi̱ṣyacca̭ pariṣka̱ndau mano̭ vipa̱tham ||"
         },
         {
           "number": 7,
           "printed_number": 7,
           "text": "मा॑त॒रिश्वा॑ च॒ पव॑मानश्च विपथवा॒हौ वातः॒ सार॑थी रे॒ष्मा प्र॑तो॒दः की॒र्तिश्च॒ यश॑श्च पुरःस॒रौ ।।",
-          "source_section": 1
+          "source_section": 1,
+          "iast": "mā̭ta̱riśvā̭ ca̱ pava̭mānaśca vipathavā̱hau vāta̱ḥ sāra̭thī re̱ṣmā pra̭to̱daḥ kī̱rtiśca̱ yaśa̭śca puraḥsa̱rau ||"
         },
         {
           "number": 8,
           "printed_number": 8,
           "text": "अैनं॑ की॒र्तिर्ग॑छ॒त्या यशो॑ गछति॒ य ए॒वं वेद॑ ।।",
-          "source_section": 1
+          "source_section": 1,
+          "iast": "aaina̭ṃ kī̱rtirga̭cha̱tyā yaśo̭ gachati̱ ya e̱vaṃ veda̭ ||"
         },
         {
           "number": 9,
           "printed_number": 9,
           "text": "स उद॑तिष्ठ॒त्स दक्षि॑णां॒ दिश॒मनु॒ व्य॑चलत् ।।",
-          "source_section": 2
+          "source_section": 2,
+          "iast": "sa uda̭tiṣṭha̱tsa dakṣi̭ṇā̱ṃ diśa̱manu̱ vya̭calat ||"
         },
         {
           "number": 10,
           "printed_number": 10,
           "text": "तं य॑ज्ञाय॒ज्ञियं॑ च॒ वै स वा॑मदे॒व्यं च॑ य॒ज्ञश्च॒ यज॑मानश्च प॒शव॑श्चानु॒व्य॑चलन् ।।",
-          "source_section": 2
+          "source_section": 2,
+          "iast": "taṃ ya̭jñāya̱jñiya̭ṃ ca̱ vai sa vā̭made̱vyaṃ ca̭ ya̱jñaśca̱ yaja̭mānaśca pa̱śava̭ścānu̱vya̭calan ||"
         },
         {
           "number": 11,
           "printed_number": 11,
           "text": "य॑ज्ञाय॒ज्ञिया॑य च॒ वै स वा॑मदे॒व्याय॑ च य॒ज्ञाय॑ च॒ यज॑मानाय च प॒शुभ्य॒श्चा वृ॑श्चते॒ य ए॒वं वि॒द्वांसं॒ व्रात्य॑मुप॒वद॑ति ।।",
-          "source_section": 2
+          "source_section": 2,
+          "iast": "ya̭jñāya̱jñiyā̭ya ca̱ vai sa vā̭made̱vyāya̭ ca ya̱jñāya̭ ca̱ yaja̭mānāya ca pa̱śubhya̱ścā vṛ̭ścate̱ ya e̱vaṃ vi̱dvāṃsa̱ṃ vrātya̭mupa̱vada̭ti ||"
         },
         {
           "number": 12,
           "printed_number": 12,
           "text": "य॑ज्ञाय॒ज्ञिय॑स्य च॒ वै स वा॑मदे॒व्यस्य॑ च य॒ज्ञस्य॑ च॒ यज॑मानस्य च पशू॒नां च॑ प्रि॒यं धाम॑ भवति॒ य ए॒वं वेद॑ ।।",
-          "source_section": 2
+          "source_section": 2,
+          "iast": "ya̭jñāya̱jñiya̭sya ca̱ vai sa vā̭made̱vyasya̭ ca ya̱jñasya̭ ca̱ yaja̭mānasya ca paśū̱nāṃ ca̭ pri̱yaṃ dhāma̭ bhavati̱ ya e̱vaṃ veda̭ ||"
         },
         {
           "number": 13,
           "printed_number": 13,
           "text": "तस्य॒ दक्षि॑णायां दि॒श्यु॒षाः पुं॑श्च॒ली मन्त्रो॑ माग॒धो वि॒ज्ञानं॒ वासो ऽह॑रु॒ष्णीषं॒ रात्री॒ केशा॒ हरि॑तौ प्रव॒र्तौ क॑ल्म॒लिर्म॒णिः ।।",
-          "source_section": 2
+          "source_section": 2,
+          "iast": "tasya̱ dakṣi̭ṇāyāṃ di̱śyu̱ṣāḥ pṷṃśca̱lī mantro̭ māga̱dho vi̱jñāna̱ṃ vāso 'ha̭ru̱ṣṇīṣa̱ṃ rātrī̱ keśā̱ hari̭tau prava̱rtau ka̭lma̱lirma̱ṇiḥ ||"
         },
         {
           "number": 14,
           "printed_number": 14,
           "text": "अ॑मावा॒स्या॑ च पौर्णमा॒सी च॑ परिष्क॒न्दौ मनो॑ विप॒थम्।\nमा॑त॒रिश्वा॑ च॒ पव॑मानश्च विपथवा॒हौ वा॒तः सार॑थी रे॒ष्मा प्र॑तो॒दः की॒र्तिश्च॒ यश॑श्च पुरःस॒रौ।\nअैनं॑ की॒र्तिर्ग॑छ॒त्या यशो॑ गछति॒ य ए॒वं वेद॑ ।।",
-          "source_section": 2
+          "source_section": 2,
+          "iast": "a̭māvā̱syā̭ ca paurṇamā̱sī ca̭ pariṣka̱ndau mano̭ vipa̱tham|\nmā̭ta̱riśvā̭ ca̱ pava̭mānaśca vipathavā̱hau vā̱taḥ sāra̭thī re̱ṣmā pra̭to̱daḥ kī̱rtiśca̱ yaśa̭śca puraḥsa̱rau|\naaina̭ṃ kī̱rtirga̭cha̱tyā yaśo̭ gachati̱ ya e̱vaṃ veda̭ ||"
         },
         {
           "number": 15,
           "printed_number": 15,
           "text": "स उद॑तिष्ठ॒त्स प्र॒तीचीं॒ दिश॒मनु॒ व्य॑चलत् ।।",
-          "source_section": 3
+          "source_section": 3,
+          "iast": "sa uda̭tiṣṭha̱tsa pra̱tīcī̱ṃ diśa̱manu̱ vya̭calat ||"
         },
         {
           "number": 16,
           "printed_number": 16,
           "text": "तं वै॑रू॒पं च॑ वैरा॒जं चाप॑श्च॒ वरु॑णश्च॒ राजा॑नु॒व्य॑चलन् ।।",
-          "source_section": 3
+          "source_section": 3,
+          "iast": "taṃ vai̭rū̱paṃ ca̭ vairā̱jaṃ cāpa̭śca̱ varṷṇaśca̱ rājā̭nu̱vya̭calan ||"
         },
         {
           "number": 17,
           "printed_number": 17,
           "text": "वै॑रू॒पाय॑ च॒ वै स वै॑रा॒जाय॑ चा॒द्भ्यश्च॒ वरु॑णाय च॒ राज्ञ॒ आ वृ॑श्चते॒ य ए॒वं वि॒द्वांसं॒ व्रात्य॑मुप॒वद॑ति ।।",
-          "source_section": 3
+          "source_section": 3,
+          "iast": "vai̭rū̱pāya̭ ca̱ vai sa vai̭rā̱jāya̭ cā̱dbhyaśca̱ varṷṇāya ca̱ rājña̱ ā vṛ̭ścate̱ ya e̱vaṃ vi̱dvāṃsa̱ṃ vrātya̭mupa̱vada̭ti ||"
         },
         {
           "number": 18,
           "printed_number": 18,
           "text": "वै॑रू॒पस्य॑ च॒ वै स वै॑रा॒जस्य॑ चा॒पां च॒ वरु॑णस्य च॒ राज्ञः॑ प्रि॒यं धाम॑ भवति॒ य ए॒वं वेद॑ ।।",
-          "source_section": 3
+          "source_section": 3,
+          "iast": "vai̭rū̱pasya̭ ca̱ vai sa vai̭rā̱jasya̭ cā̱pāṃ ca̱ varṷṇasya ca̱ rājña̭ḥ pri̱yaṃ dhāma̭ bhavati̱ ya e̱vaṃ veda̭ ||"
         },
         {
           "number": 19,
           "printed_number": 19,
           "text": "तस्य॑ प्र॒तीच्यां॑ दि॒शीरा पुं॑श्च॒ली हसो॑ माग॒धो वि॒ज्ञानं॒ वासो ऽह॑रु॒ष्णीषं॒ रात्री॒ केशा॒ हरि॑तौ प्रव॒र्तौ क॑ल्म॒लिर्म॒णिः ।।",
-          "source_section": 3
+          "source_section": 3,
+          "iast": "tasya̭ pra̱tīcyā̭ṃ di̱śīrā pṷṃśca̱lī haso̭ māga̱dho vi̱jñāna̱ṃ vāso 'ha̭ru̱ṣṇīṣa̱ṃ rātrī̱ keśā̱ hari̭tau prava̱rtau ka̭lma̱lirma̱ṇiḥ ||"
         },
         {
           "number": 20,
           "printed_number": 20,
           "text": "अह॑श्च॒ रात्री॑ च परिष्क॒न्दौ मनो॑ विप॒थम्।\nमा॑त॒रिश्वा॑ च॒ पव॑मानश्च विपथवा॒हौ वा॒तः सार॑थी रे॒ष्मा प्र॑तो॒दः की॒र्तिश्च॒ यश॑श्च पुरःस॒रौ।\nअैनं॑ की॒र्तिर्ग॑छ॒त्या यशो॑ गछति॒ य ए॒वं वेद॑ ।।",
-          "source_section": 3
+          "source_section": 3,
+          "iast": "aha̭śca̱ rātrī̭ ca pariṣka̱ndau mano̭ vipa̱tham|\nmā̭ta̱riśvā̭ ca̱ pava̭mānaśca vipathavā̱hau vā̱taḥ sāra̭thī re̱ṣmā pra̭to̱daḥ kī̱rtiśca̱ yaśa̭śca puraḥsa̱rau|\naaina̭ṃ kī̱rtirga̭cha̱tyā yaśo̭ gachati̱ ya e̱vaṃ veda̭ ||"
         },
         {
           "number": 21,
           "printed_number": 21,
           "text": "स उद॑तिष्ठ॒त्स उदी॑चीं॒ दिश॒मनु॒ व्य॑चलत् ।।",
-          "source_section": 4
+          "source_section": 4,
+          "iast": "sa uda̭tiṣṭha̱tsa udī̭cī̱ṃ diśa̱manu̱ vya̭calat ||"
         },
         {
           "number": 22,
           "printed_number": 22,
           "text": "तं श्यै॒तम्च॑ नौध॒सं च॑ सप्त॒र्षय॑श्च॒ सोम॑श्च॒ राजा॑नु॒व्य॑चलन् ।।",
-          "source_section": 4
+          "source_section": 4,
+          "iast": "taṃ śyai̱tamca̭ naudha̱saṃ ca̭ sapta̱rṣaya̭śca̱ soma̭śca̱ rājā̭nu̱vya̭calan ||"
         },
         {
           "number": 23,
           "printed_number": 23,
           "text": "श्यै॒ताय॑ च॒ वै स नौ॑ध॒साय॑ च सप्त॒र्षिभ्य॑श्च॒ सोमा॑य च॒ राज्ञ॒ आ वृ॑श्चते॒ य ए॒वं वि॒द्वांसं॒ व्रात्य॑मुप॒वद॑ति ।।",
-          "source_section": 4
+          "source_section": 4,
+          "iast": "śyai̱tāya̭ ca̱ vai sa naṷdha̱sāya̭ ca sapta̱rṣibhya̭śca̱ somā̭ya ca̱ rājña̱ ā vṛ̭ścate̱ ya e̱vaṃ vi̱dvāṃsa̱ṃ vrātya̭mupa̱vada̭ti ||"
         },
         {
           "number": 24,
           "printed_number": 24,
           "text": "श्यै॒तस्य॑ च॒ वै स नौ॑ध॒सस्य॑ च सप्तर्षी॒णां च॒ सोम॑स्य च॒ राज्ञः॑ प्रि॒यं धाम॑ भवति॒ य ए॒वं वेद॑ ।।",
-          "source_section": 4
+          "source_section": 4,
+          "iast": "śyai̱tasya̭ ca̱ vai sa naṷdha̱sasya̭ ca saptarṣī̱ṇāṃ ca̱ soma̭sya ca̱ rājña̭ḥ pri̱yaṃ dhāma̭ bhavati̱ ya e̱vaṃ veda̭ ||"
         },
         {
           "number": 25,
           "printed_number": 25,
           "text": "तस्योदी॑च्यां दि॒शि वि॒द्युत्पुं॑श्च॒ली स्त॑नयि॒त्नुर्मा॑ग॒धो वि॒ज्ञानं॒ वासो ऽह॑रु॒ष्णीषं॒ रात्री॒ केशा॒ हरि॑तौ प्रव॒र्तौ क॑ल्म॒लिर्म॒णिः ।।",
-          "source_section": 4
+          "source_section": 4,
+          "iast": "tasyodī̭cyāṃ di̱śi vi̱dyutpṷṃśca̱lī sta̭nayi̱tnurmā̭ga̱dho vi̱jñāna̱ṃ vāso 'ha̭ru̱ṣṇīṣa̱ṃ rātrī̱ keśā̱ hari̭tau prava̱rtau ka̭lma̱lirma̱ṇiḥ ||"
         },
         {
           "number": 26,
           "printed_number": 26,
           "text": "श्रु॒तं च॒ विश्रु॑तं च परिष्क॒न्दौ मनो॑ विप॒थम् ।।",
-          "source_section": 4
+          "source_section": 4,
+          "iast": "śru̱taṃ ca̱ viśrṷtaṃ ca pariṣka̱ndau mano̭ vipa̱tham ||"
         },
         {
           "number": 27,
           "printed_number": 27,
           "text": "मा॑त॒रिश्वा॑ च॒ पव॑मानश्च विपथवा॒हौ वातः॒ सार॑थी रे॒ष्मा प्र॑तो॒दः।\nकी॒र्तिश्च॒ यश॑श्च पुरःस॒रौ ।।",
-          "source_section": 4
+          "source_section": 4,
+          "iast": "mā̭ta̱riśvā̭ ca̱ pava̭mānaśca vipathavā̱hau vāta̱ḥ sāra̭thī re̱ṣmā pra̭to̱daḥ|\nkī̱rtiśca̱ yaśa̭śca puraḥsa̱rau ||"
         },
         {
           "number": 28,
           "printed_number": 28,
           "text": "अैनं॑ की॒र्तिर्ग॑छ॒त्या यशो॑ गछति॒ य ए॒वं वेद॑ ।।",
-          "source_section": 4
+          "source_section": 4,
+          "iast": "aaina̭ṃ kī̱rtirga̭cha̱tyā yaśo̭ gachati̱ ya e̱vaṃ veda̭ ||"
         }
       ]
     },
@@ -227,57 +263,68 @@
         {
           "number": 1,
           "printed_number": 1,
-          "text": "स सं॑वत्स॒रमू॒र्ध्वो ऽति॑ष्ठ॒त्तं दे॒वा अ॑ब्रुव॒न्व्रात्य॒ किं नु ति॑ष्ठ॒सीति॑ ।।"
+          "text": "स सं॑वत्स॒रमू॒र्ध्वो ऽति॑ष्ठ॒त्तं दे॒वा अ॑ब्रुव॒न्व्रात्य॒ किं नु ति॑ष्ठ॒सीति॑ ।।",
+          "iast": "sa sa̭ṃvatsa̱ramū̱rdhvo 'ti̭ṣṭha̱ttaṃ de̱vā a̭bruva̱nvrātya̱ kiṃ nu ti̭ṣṭha̱sīti̭ ||"
         },
         {
           "number": 2,
           "printed_number": 2,
-          "text": "सो ऽब्र॑वीदास॒न्दीं मे॒ सं भ॑र॒न्त्विति॑ ।।"
+          "text": "सो ऽब्र॑वीदास॒न्दीं मे॒ सं भ॑र॒न्त्विति॑ ।।",
+          "iast": "so 'bra̭vīdāsa̱ndīṃ me̱ saṃ bha̭ra̱ntviti̭ ||"
         },
         {
           "number": 3,
           "printed_number": 3,
-          "text": "तस्मै॒ व्रात्या॑यास॒न्दीं सम॑भरन् ।।"
+          "text": "तस्मै॒ व्रात्या॑यास॒न्दीं सम॑भरन् ।।",
+          "iast": "tasmai̱ vrātyā̭yāsa̱ndīṃ sama̭bharan ||"
         },
         {
           "number": 4,
           "printed_number": 4,
-          "text": "तस्या॑ ग्री॒ष्मश्च॑ वस॒न्तश्च॒ द्वौ पादा॒वास्तां॑ श॒रच्च॑ व॒र्षाश्च॒ द्वौ ।।"
+          "text": "तस्या॑ ग्री॒ष्मश्च॑ वस॒न्तश्च॒ द्वौ पादा॒वास्तां॑ श॒रच्च॑ व॒र्षाश्च॒ द्वौ ।।",
+          "iast": "tasyā̭ grī̱ṣmaśca̭ vasa̱ntaśca̱ dvau pādā̱vāstā̭ṃ śa̱racca̭ va̱rṣāśca̱ dvau ||"
         },
         {
           "number": 5,
           "printed_number": 5,
-          "text": "बृ॒हच्च॑ रथंत॒रं चा॑नू॒च्ये॑३ आस्तां॑ यज्ञाय॒ज्ञियं॑ च वामदे॒व्यं च॑ तिर॒श्च्ये॑ ।।"
+          "text": "बृ॒हच्च॑ रथंत॒रं चा॑नू॒च्ये॑३ आस्तां॑ यज्ञाय॒ज्ञियं॑ च वामदे॒व्यं च॑ तिर॒श्च्ये॑ ।।",
+          "iast": "bṛ̱hacca̭ rathaṃta̱raṃ cā̭nū̱cyḙ3 āstā̭ṃ yajñāya̱jñiya̭ṃ ca vāmade̱vyaṃ ca̭ tira̱ścyḙ ||"
         },
         {
           "number": 6,
           "printed_number": 6,
-          "text": "ऋचः॒ प्राञ्च॒स्तन्त॑वो॒ यजूं॑षि ति॒र्यञ्चः॑ ।।"
+          "text": "ऋचः॒ प्राञ्च॒स्तन्त॑वो॒ यजूं॑षि ति॒र्यञ्चः॑ ।।",
+          "iast": "ṛca̱ḥ prāñca̱stanta̭vo̱ yajṷ̄ṃṣi ti̱ryañca̭ḥ ||"
         },
         {
           "number": 7,
           "printed_number": 7,
-          "text": "वेद॑ आ॒स्तर॑णं॒ ब्रह्मो॑प॒बर्ह॑णम् ।।"
+          "text": "वेद॑ आ॒स्तर॑णं॒ ब्रह्मो॑प॒बर्ह॑णम् ।।",
+          "iast": "veda̭ ā̱stara̭ṇa̱ṃ brahmo̭pa̱barha̭ṇam ||"
         },
         {
           "number": 8,
           "printed_number": 8,
-          "text": "सामा॑सा॒द उ॑द्गी॒थो ऽप॑श्र॒यः ।।"
+          "text": "सामा॑सा॒द उ॑द्गी॒थो ऽप॑श्र॒यः ।।",
+          "iast": "sāmā̭sā̱da ṷdgī̱tho 'pa̭śra̱yaḥ ||"
         },
         {
           "number": 9,
           "printed_number": 9,
-          "text": "तामा॑स॒न्दीं व्रात्य॒ आरो॑हत् ।।"
+          "text": "तामा॑स॒न्दीं व्रात्य॒ आरो॑हत् ।।",
+          "iast": "tāmā̭sa̱ndīṃ vrātya̱ āro̭hat ||"
         },
         {
           "number": 10,
           "printed_number": 10,
-          "text": "तस्य॑ देवज॒नाः प॑रिष्क॒न्दा आस॑न्त्संक॒ल्पाः प्र॑हा॒य्या॑३ विश्वा॑नि भू॒तान्यु॑प॒सदः॑ ।।"
+          "text": "तस्य॑ देवज॒नाः प॑रिष्क॒न्दा आस॑न्त्संक॒ल्पाः प्र॑हा॒य्या॑३ विश्वा॑नि भू॒तान्यु॑प॒सदः॑ ।।",
+          "iast": "tasya̭ devaja̱nāḥ pa̭riṣka̱ndā āsa̭ntsaṃka̱lpāḥ pra̭hā̱yyā̭3 viśvā̭ni bhū̱tānyṷpa̱sada̭ḥ ||"
         },
         {
           "number": 11,
           "printed_number": 11,
-          "text": "विश्वा॑न्ये॒वास्य॑ भू॒तान्यु॑प॒सदो॑ भवन्ति॒ य ए॒वं वेद॑ ।।"
+          "text": "विश्वा॑न्ये॒वास्य॑ भू॒तान्यु॑प॒सदो॑ भवन्ति॒ य ए॒वं वेद॑ ।।",
+          "iast": "viśvā̭nye̱vāsya̭ bhū̱tānyṷpa̱sado̭ bhavanti̱ ya e̱vaṃ veda̭ ||"
         }
       ]
     },
@@ -288,109 +335,127 @@
           "number": 1,
           "printed_number": 1,
           "text": "तस्मै॒ प्राच्या॑ दि॒शः ।।",
-          "source_section": 1
+          "source_section": 1,
+          "iast": "tasmai̱ prācyā̭ di̱śaḥ ||"
         },
         {
           "number": 2,
           "printed_number": 2,
           "text": "वा॑स॒न्तौ मासौ॑ गो॒प्तारा॒वकु॑र्वन्बृ॒हच्च॑ रथंत॒रं चा॑नुष्ठा॒तारौ॑ ।।",
-          "source_section": 1
+          "source_section": 1,
+          "iast": "vā̭sa̱ntau māsaṷ go̱ptārā̱vakṷrvanbṛ̱hacca̭ rathaṃta̱raṃ cā̭nuṣṭhā̱tāraṷ ||"
         },
         {
           "number": 3,
           "printed_number": 3,
           "text": "वा॑स॒न्तावे॑नं॒ मासौ॒ प्राच्या॑ दि॒शो गो॑पायतो बृ॒हच्च॑ रथंत॒रं चानु॑ तिष्ठतो॒ य ए॒वं वेद॑ ।।",
-          "source_section": 1
+          "source_section": 1,
+          "iast": "vā̭sa̱ntāvḙna̱ṃ māsau̱ prācyā̭ di̱śo go̭pāyato bṛ̱hacca̭ rathaṃta̱raṃ cānṷ tiṣṭhato̱ ya e̱vaṃ veda̭ ||"
         },
         {
           "number": 4,
           "printed_number": 4,
           "text": "तस्मै॒ दक्षि॑णाया दि॒शः ।।",
-          "source_section": 2
+          "source_section": 2,
+          "iast": "tasmai̱ dakṣi̭ṇāyā di̱śaḥ ||"
         },
         {
           "number": 5,
           "printed_number": 5,
           "text": "ग्रैष्मौ॒ मासौ॑ गो॒प्तारा॒वकु॑र्वन्यज्ञाय॒ज्ञियं॑ च वामदे॒व्यं चा॑नुष्ठा॒तारौ॑ ।।",
-          "source_section": 2
+          "source_section": 2,
+          "iast": "graiṣmau̱ māsaṷ go̱ptārā̱vakṷrvanyajñāya̱jñiya̭ṃ ca vāmade̱vyaṃ cā̭nuṣṭhā̱tāraṷ ||"
         },
         {
           "number": 6,
           "printed_number": 6,
           "text": "ग्रैष्मा॑वेनं॒ मासौ॒ दक्षि॑णाया दि॒शो गो॑पायतो यज्ञाय॒ज्ञियं॑ च वामदे॒व्यं चानु॑ तिष्ठतो॒ य ए॒वं वेद॑ ।।",
-          "source_section": 2
+          "source_section": 2,
+          "iast": "graiṣmā̭vena̱ṃ māsau̱ dakṣi̭ṇāyā di̱śo go̭pāyato yajñāya̱jñiya̭ṃ ca vāmade̱vyaṃ cānṷ tiṣṭhato̱ ya e̱vaṃ veda̭ ||"
         },
         {
           "number": 7,
           "printed_number": 7,
           "text": "तस्मै॑ प्र॒तीच्या॑ दि॒शः ।।",
-          "source_section": 3
+          "source_section": 3,
+          "iast": "tasmai̭ pra̱tīcyā̭ di̱śaḥ ||"
         },
         {
           "number": 8,
           "printed_number": 8,
           "text": "वार्षि॑कौ॒ मासौ॑ गो॒प्तारा॒वकु॑र्वन्वैरू॒पं च॑ वैरा॒जं चा॑नुष्ठा॒तारौ॑ ।।",
-          "source_section": 3
+          "source_section": 3,
+          "iast": "vārṣi̭kau̱ māsaṷ go̱ptārā̱vakṷrvanvairū̱paṃ ca̭ vairā̱jaṃ cā̭nuṣṭhā̱tāraṷ ||"
         },
         {
           "number": 9,
           "printed_number": 9,
           "text": "वार्षि॑कावेनं॒ मासौ॑ प्र॒तीच्या॑ दि॒शो गो॑पायतो वैरू॒पं च॑ वैरा॒जं चानु॑ तिष्ठतो॒ य ए॒वं वेद॑ ।।",
-          "source_section": 3
+          "source_section": 3,
+          "iast": "vārṣi̭kāvena̱ṃ māsaṷ pra̱tīcyā̭ di̱śo go̭pāyato vairū̱paṃ ca̭ vairā̱jaṃ cānṷ tiṣṭhato̱ ya e̱vaṃ veda̭ ||"
         },
         {
           "number": 10,
           "printed_number": 10,
           "text": "तस्मा॒ उदी॑च्या दि॒शः ।।",
-          "source_section": 4
+          "source_section": 4,
+          "iast": "tasmā̱ udī̭cyā di̱śaḥ ||"
         },
         {
           "number": 11,
           "printed_number": 11,
           "text": "शा॑र॒दौ मासौ॑ गो॒प्तारा॒वकु॑र्वं छ्यै॒तं च॑ नौध॒सं चा॑नुष्ठा॒तारौ॑ ।।",
-          "source_section": 4
+          "source_section": 4,
+          "iast": "śā̭ra̱dau māsaṷ go̱ptārā̱vakṷrvaṃ chyai̱taṃ ca̭ naudha̱saṃ cā̭nuṣṭhā̱tāraṷ ||"
         },
         {
           "number": 12,
           "printed_number": 12,
           "text": "शा॑र॒दावे॑नं॒ मासा॒वुदी॑च्या दि॒शो गो॑पायतः श्यै॒तं च॑ नौध॒सं चानु॑ तिष्ठतो॒ य ए॒वं वेद॑ ।।",
-          "source_section": 4
+          "source_section": 4,
+          "iast": "śā̭ra̱dāvḙna̱ṃ māsā̱vudī̭cyā di̱śo go̭pāyataḥ śyai̱taṃ ca̭ naudha̱saṃ cānṷ tiṣṭhato̱ ya e̱vaṃ veda̭ ||"
         },
         {
           "number": 13,
           "printed_number": 13,
           "text": "तस्मै॑ ध्रु॒वाया॑ दि॒शः ।।",
-          "source_section": 5
+          "source_section": 5,
+          "iast": "tasmai̭ dhru̱vāyā̭ di̱śaḥ ||"
         },
         {
           "number": 14,
           "printed_number": 14,
           "text": "है॑म॒नौ मासौ॑ गो॒प्तारा॒वकु॑र्व॒न्भूमिं॑ चा॒ग्निं चा॑नुष्ठा॒तारौ॑ ।।",
-          "source_section": 5
+          "source_section": 5,
+          "iast": "hai̭ma̱nau māsaṷ go̱ptārā̱vakṷrva̱nbhūmi̭ṃ cā̱gniṃ cā̭nuṣṭhā̱tāraṷ ||"
         },
         {
           "number": 15,
           "printed_number": 15,
           "text": "है॑म॒नावे॑नं॒ मासौ॑ ध्रु॒वाया॑ दि॒शो गो॑पायतो॒ भूमि॑श्चा॒ग्निश्चानु॑ तिष्ठतो॒ य ए॒वं वेद॑ ।।",
-          "source_section": 5
+          "source_section": 5,
+          "iast": "hai̭ma̱nāvḙna̱ṃ māsaṷ dhru̱vāyā̭ di̱śo go̭pāyato̱ bhūmi̭ścā̱gniścānṷ tiṣṭhato̱ ya e̱vaṃ veda̭ ||"
         },
         {
           "number": 16,
           "printed_number": 16,
           "text": "तस्मा॑ ऊ॒र्ध्वाया॑ दि॒शः ।।",
-          "source_section": 6
+          "source_section": 6,
+          "iast": "tasmā̭ ū̱rdhvāyā̭ di̱śaḥ ||"
         },
         {
           "number": 17,
           "printed_number": 17,
           "text": "शै॑शि॒रौ मासौ॑ गो॒प्तारा॒वकु॑र्व॒न्दिवं॑ चादि॒त्यं चा॑नुष्ठा॒तारौ॑ ।।",
-          "source_section": 6
+          "source_section": 6,
+          "iast": "śai̭śi̱rau māsaṷ go̱ptārā̱vakṷrva̱ndiva̭ṃ cādi̱tyaṃ cā̭nuṣṭhā̱tāraṷ ||"
         },
         {
           "number": 18,
           "printed_number": 18,
           "text": "शै॑शि॒रावे॑नं॒ मासा॑वू॒र्ध्वाया॑ दि॒शो गो॑पायतो॒ द्यौश्चा॑दि॒त्यश्चानु॑ तिष्ठतो॒ य ए॒वं वेद॑ ।।",
-          "source_section": 6
+          "source_section": 6,
+          "iast": "śai̭śi̱rāvḙna̱ṃ māsā̭vū̱rdhvāyā̭ di̱śo go̭pāyato̱ dyauścā̭di̱tyaścānṷ tiṣṭhato̱ ya e̱vaṃ veda̭ ||"
         }
       ]
     },
@@ -401,97 +466,113 @@
           "number": 1,
           "printed_number": 1,
           "text": "तस्मै॒ प्राच्या॑ दि॒शो अ॑न्तर्दे॒शाद्भ॒वमि॑ष्वा॒सम॑नुष्ठा॒तार॑मकुर्वन् ।।",
-          "source_section": 1
+          "source_section": 1,
+          "iast": "tasmai̱ prācyā̭ di̱śo a̭ntarde̱śādbha̱vami̭ṣvā̱sama̭nuṣṭhā̱tāra̭makurvan ||"
         },
         {
           "number": 2,
           "printed_number": 2,
           "text": "भव॑ एनमिष्वा॒सः प्राच्या॑ दि॒शो अ॑न्तर्दे॒शाद॑नुष्ठा॒तानु॑ तिष्ठति ।।",
-          "source_section": 1
+          "source_section": 1,
+          "iast": "bhava̭ enamiṣvā̱saḥ prācyā̭ di̱śo a̭ntarde̱śāda̭nuṣṭhā̱tānṷ tiṣṭhati ||"
         },
         {
           "number": 3,
           "printed_number": 3,
           "text": "नैनं॑ श॒र्वो न भ॒वो नेशा॑नो॒ नास्य॑ प॒शून्न स॑मा॒नान्हि॑नस्ति॒ य ए॒वं वेद॑ ।।",
-          "source_section": 1
+          "source_section": 1,
+          "iast": "naina̭ṃ śa̱rvo na bha̱vo neśā̭no̱ nāsya̭ pa̱śūnna sa̭mā̱nānhi̭nasti̱ ya e̱vaṃ veda̭ ||"
         },
         {
           "number": 4,
           "printed_number": 4,
           "text": "तस्मै॒ दक्षि॑णाया दि॒शो अ॑न्तर्दे॒शाच्छ॒र्वमि॑ष्वा॒सम॑नुष्ठा॒तार॑मकुर्वन् ।।",
-          "source_section": 2
+          "source_section": 2,
+          "iast": "tasmai̱ dakṣi̭ṇāyā di̱śo a̭ntarde̱śāccha̱rvami̭ṣvā̱sama̭nuṣṭhā̱tāra̭makurvan ||"
         },
         {
           "number": 5,
           "printed_number": 5,
           "text": "श॒र्व ए॑नमिश्वा॒सो दक्षि॑णाया दि॒शो अ॑न्तर्दे॒शाद॑नुष्ठा॒तानु॑ तिष्ठति॒ नैनं॑ श॒र्वो न भ॒वो नेशा॑नो॒ नास्य॑ प॒शून्न स॑मा॒नान्हि॑नस्ति॒ य ए॒वं वेद॑ ।।",
-          "source_section": 2
+          "source_section": 2,
+          "iast": "śa̱rva ḙnamiśvā̱so dakṣi̭ṇāyā di̱śo a̭ntarde̱śāda̭nuṣṭhā̱tānṷ tiṣṭhati̱ naina̭ṃ śa̱rvo na bha̱vo neśā̭no̱ nāsya̭ pa̱śūnna sa̭mā̱nānhi̭nasti̱ ya e̱vaṃ veda̭ ||"
         },
         {
           "number": 6,
           "printed_number": 6,
           "text": "तस्मै॑ प्र॒तीच्या॑ दि॒शो अ॑न्तर्दे॒शात्प॑शु॒पति॑मिष्वा॒सम॑नुष्ठा॒तार॑मकुर्वन् ।।",
-          "source_section": 3
+          "source_section": 3,
+          "iast": "tasmai̭ pra̱tīcyā̭ di̱śo a̭ntarde̱śātpa̭śu̱pati̭miṣvā̱sama̭nuṣṭhā̱tāra̭makurvan ||"
         },
         {
           "number": 7,
           "printed_number": 7,
           "text": "प॑शु॒पति॑रेनमिष्वा॒सः प्र॒तीच्या॑ दि॒शो अ॑न्तर्दे॒शाद॑नुष्ठा॒तानु॑ तिष्ठति॒ नैनं॑ श॒र्वो न भ॒वो नेश॑नो॒ नास्य॑ प॒शून्न स॑मा॒नान्हि॑नस्ति॒ य ए॒वं वेद॑ ।।",
-          "source_section": 3
+          "source_section": 3,
+          "iast": "pa̭śu̱pati̭renamiṣvā̱saḥ pra̱tīcyā̭ di̱śo a̭ntarde̱śāda̭nuṣṭhā̱tānṷ tiṣṭhati̱ naina̭ṃ śa̱rvo na bha̱vo neśa̭no̱ nāsya̭ pa̱śūnna sa̭mā̱nānhi̭nasti̱ ya e̱vaṃ veda̭ ||"
         },
         {
           "number": 8,
           "printed_number": 8,
           "text": "तस्मा॒ उदी॑च्या दि॒शो अ॑न्तर्दे॒शादु॒ग्रं दे॒वमि॑ष्वा॒सम॑नुष्ठा॒तार॑मकुर्वन् ।।",
-          "source_section": 4
+          "source_section": 4,
+          "iast": "tasmā̱ udī̭cyā di̱śo a̭ntarde̱śādu̱graṃ de̱vami̭ṣvā̱sama̭nuṣṭhā̱tāra̭makurvan ||"
         },
         {
           "number": 9,
           "printed_number": 9,
           "text": "उ॒ग्र ए॑नं दे॒व इ॑ष्वा॒स उदी॑च्या दि॒शो अ॑न्तर्दे॒शाद॑नुष्ठा॒तानु॑ तिष्ठति॒ नैनं॑ श॒र्वो न॑ भ॒वो नेशा॑नो॒ नास्य॑ प॒शून्न स॑मा॒नान्हि॑नस्ति॒ य ए॒वं वेद॑ ।।",
-          "source_section": 4
+          "source_section": 4,
+          "iast": "u̱gra ḙnaṃ de̱va i̭ṣvā̱sa udī̭cyā di̱śo a̭ntarde̱śāda̭nuṣṭhā̱tānṷ tiṣṭhati̱ naina̭ṃ śa̱rvo na̭ bha̱vo neśā̭no̱ nāsya̭ pa̱śūnna sa̭mā̱nānhi̭nasti̱ ya e̱vaṃ veda̭ ||"
         },
         {
           "number": 10,
           "printed_number": 10,
           "text": "तस्मै॑ ध्रु॒वाया॑ दि॒शो अ॑न्तर्दे॒शाद्रु॒द्रमि॑ष्वा॒सम॑नुष्ठा॒तार॑मकुर्वन् ।।",
-          "source_section": 5
+          "source_section": 5,
+          "iast": "tasmai̭ dhru̱vāyā̭ di̱śo a̭ntarde̱śādru̱drami̭ṣvā̱sama̭nuṣṭhā̱tāra̭makurvan ||"
         },
         {
           "number": 11,
           "printed_number": 11,
           "text": "रु॒द्र ए॑नमिष्वा॒सो ध्रु॒वाया॑ दि॒शो अ॑न्तर्दे॒शाद॑नुष्ठा॒तानु॑ तिष्ठति॒ नैनं॑ श॒र्वो न॑ भ॒वो नेशा॑नो॒ नास्य॑ प॒शून्न स॑मा॒नान्हि॑नस्ति॒ य ए॒वं वेद॑ ।।",
-          "source_section": 5
+          "source_section": 5,
+          "iast": "ru̱dra ḙnamiṣvā̱so dhru̱vāyā̭ di̱śo a̭ntarde̱śāda̭nuṣṭhā̱tānṷ tiṣṭhati̱ naina̭ṃ śa̱rvo na̭ bha̱vo neśā̭no̱ nāsya̭ pa̱śūnna sa̭mā̱nānhi̭nasti̱ ya e̱vaṃ veda̭ ||"
         },
         {
           "number": 12,
           "printed_number": 12,
           "text": "तस्मा॑ ऊ॒र्ध्वाया॑ दि॒शो अ॑न्तर्दे॒शान्म॑हादे॒वमि॑ष्वा॒सम॑नुष्ठा॒तार॑मकुर्वन् ।।",
-          "source_section": 6
+          "source_section": 6,
+          "iast": "tasmā̭ ū̱rdhvāyā̭ di̱śo a̭ntarde̱śānma̭hāde̱vami̭ṣvā̱sama̭nuṣṭhā̱tāra̭makurvan ||"
         },
         {
           "number": 13,
           "printed_number": 13,
           "text": "म॑हादे॒व ए॑नमिष्वा॒स ऊ॒र्ध्वाया॑ दि॒शो अ॑न्तर्दे॒शाद॑नुष्ठा॒तानु॑ तिष्ठति॒ नैनं॑ श॒र्वो न भ॒वो नेशा॑नो॒ नास्य॑ प॒शून्न स॑मा॒नान्हि॑नस्ति॒ य ए॒वं वेद॑ ।।",
-          "source_section": 6
+          "source_section": 6,
+          "iast": "ma̭hāde̱va ḙnamiṣvā̱sa ū̱rdhvāyā̭ di̱śo a̭ntarde̱śāda̭nuṣṭhā̱tānṷ tiṣṭhati̱ naina̭ṃ śa̱rvo na bha̱vo neśā̭no̱ nāsya̭ pa̱śūnna sa̭mā̱nānhi̭nasti̱ ya e̱vaṃ veda̭ ||"
         },
         {
           "number": 14,
           "printed_number": 14,
           "text": "तस्मै॒ सर्वे॑भ्यो अन्तर्दे॒शेभ्य॒ ईशा॑नमिष्वा॒सम॑नुष्ठा॒तार॑मकुर्वन् ।।",
-          "source_section": 7
+          "source_section": 7,
+          "iast": "tasmai̱ sarvḙbhyo antarde̱śebhya̱ īśā̭namiṣvā̱sama̭nuṣṭhā̱tāra̭makurvan ||"
         },
         {
           "number": 15,
           "printed_number": 15,
           "text": "ईशा॑न एनमिष्वा॒सः सर्वे॑भ्यो अन्तर्दे॒शेभ्यो॑ ऽनुष्ठा॒तानु॑ तिष्ठति ।।",
-          "source_section": 7
+          "source_section": 7,
+          "iast": "īśā̭na enamiṣvā̱saḥ sarvḙbhyo antarde̱śebhyo̭ 'nuṣṭhā̱tānṷ tiṣṭhati ||"
         },
         {
           "number": 16,
           "printed_number": 16,
           "text": "नैनं॑ श॒र्वो न भ॒वो नेशा॑नो॒ नास्य॑ प॒शून्न स॑मा॒नान्हि॑नस्ति॒ य ए॒वं वेद॑ ।।",
-          "source_section": 7
+          "source_section": 7,
+          "iast": "naina̭ṃ śa̱rvo na bha̱vo neśā̭no̱ nāsya̭ pa̱śūnna sa̭mā̱nānhi̭nasti̱ ya e̱vaṃ veda̭ ||"
         }
       ]
     },
@@ -502,157 +583,183 @@
           "number": 1,
           "printed_number": 1,
           "text": "स ध्रु॒वां दिश॒मनु॒ व्य॑चलत् ।।",
-          "source_section": 1
+          "source_section": 1,
+          "iast": "sa dhru̱vāṃ diśa̱manu̱ vya̭calat ||"
         },
         {
           "number": 2,
           "printed_number": 2,
           "text": "तं भूमि॑श्चा॒ग्निश्चौष॑धयश्च॒ वन॒स्पत॑यश्च वानस्प॒त्याश्च॑ वी॒रुध॑श्चानु॒व्य॑चलन् ।।",
-          "source_section": 1
+          "source_section": 1,
+          "iast": "taṃ bhūmi̭ścā̱gniścauṣa̭dhayaśca̱ vana̱spata̭yaśca vānaspa̱tyāśca̭ vī̱rudha̭ścānu̱vya̭calan ||"
         },
         {
           "number": 3,
           "printed_number": 3,
           "text": "भूमे॑श्च॒ वै सो॑३ ऽग्नेश्चौष॑धीनां च॒ वन॒स्पती॑नां च वानस्प॒त्यानां॑।\nच॑ वी॒रुधां॑ च प्रि॒यं धाम॑ भवति॒ य ए॒वं वेद॑ ।।",
-          "source_section": 1
+          "source_section": 1,
+          "iast": "bhūmḙśca̱ vai so̭3 'gneścauṣa̭dhīnāṃ ca̱ vana̱spatī̭nāṃ ca vānaspa̱tyānā̭ṃ|\nca̭ vī̱rudhā̭ṃ ca pri̱yaṃ dhāma̭ bhavati̱ ya e̱vaṃ veda̭ ||"
         },
         {
           "number": 4,
           "printed_number": 4,
           "text": "स ऊ॒र्ध्वां दिश॒मनु॒ व्य॑चलत् ।।",
-          "source_section": 2
+          "source_section": 2,
+          "iast": "sa ū̱rdhvāṃ diśa̱manu̱ vya̭calat ||"
         },
         {
           "number": 5,
           "printed_number": 5,
           "text": "तमृ॒तं च॑ स॒त्यं च॒ सूर्य॑श्च च॒न्द्रश्च॒ नक्ष॑त्राणि चानु॒व्य॑चलन् ।।",
-          "source_section": 2
+          "source_section": 2,
+          "iast": "tamṛ̱taṃ ca̭ sa̱tyaṃ ca̱ sūrya̭śca ca̱ndraśca̱ nakṣa̭trāṇi cānu̱vya̭calan ||"
         },
         {
           "number": 6,
           "printed_number": 6,
           "text": "ऋ॒तस्य॑ च॒ वै स स॒त्यस्य॑ च॒ सूर्य॑स्य च च॒न्द्रस्य॑ च॒ नक्ष॑त्राणां च।\nप्रि॒यं धाम॑ भवति॒ य ए॒वं वेद॑ ।।",
-          "source_section": 2
+          "source_section": 2,
+          "iast": "ṛ̱tasya̭ ca̱ vai sa sa̱tyasya̭ ca̱ sūrya̭sya ca ca̱ndrasya̭ ca̱ nakṣa̭trāṇāṃ ca|\npri̱yaṃ dhāma̭ bhavati̱ ya e̱vaṃ veda̭ ||"
         },
         {
           "number": 7,
           "printed_number": 7,
           "text": "स उ॑त्त॒मां दिश॒मनु॒ व्य॑चलत् ।।",
-          "source_section": 3
+          "source_section": 3,
+          "iast": "sa ṷtta̱māṃ diśa̱manu̱ vya̭calat ||"
         },
         {
           "number": 8,
           "printed_number": 8,
           "text": "तमृच॑श्च॒ सामा॑नि च॒ यजूं॑षि च॒ ब्रह्म॑ चानु॒व्य॑चलन् ।।",
-          "source_section": 3
+          "source_section": 3,
+          "iast": "tamṛca̭śca̱ sāmā̭ni ca̱ yajṷ̄ṃṣi ca̱ brahma̭ cānu̱vya̭calan ||"
         },
         {
           "number": 9,
           "printed_number": 9,
           "text": "ऋ॒चां च॒ वै स साम्नां॑ च॒ यजु॑षां च॒ ब्रह्म॑णश्च प्रि॒यं धाम॑ भवति॒ य ए॒वं वेद॑ ।।",
-          "source_section": 3
+          "source_section": 3,
+          "iast": "ṛ̱cāṃ ca̱ vai sa sāmnā̭ṃ ca̱ yajṷṣāṃ ca̱ brahma̭ṇaśca pri̱yaṃ dhāma̭ bhavati̱ ya e̱vaṃ veda̭ ||"
         },
         {
           "number": 10,
           "printed_number": 10,
           "text": "स बृ॑ह॒तीं दिश॒मनु॒ व्य॑चलत् ।।",
-          "source_section": 4
+          "source_section": 4,
+          "iast": "sa bṛ̭ha̱tīṃ diśa̱manu̱ vya̭calat ||"
         },
         {
           "number": 11,
           "printed_number": 11,
           "text": "तमि॑तिहा॒सश्च॑ पुरा॒णं च॒ गाथा॑श्च नाराशं॒सीश्चा॑नु॒व्य॑चलन् ।।",
-          "source_section": 4
+          "source_section": 4,
+          "iast": "tami̭tihā̱saśca̭ purā̱ṇaṃ ca̱ gāthā̭śca nārāśa̱ṃsīścā̭nu̱vya̭calan ||"
         },
         {
           "number": 12,
           "printed_number": 12,
           "text": "इ॑तिहा॒सस्य॑ च॒ वै स पु॑रा॒णस्य॑ च॒ गाथा॑नां च नाराशं॒सीनां॑ च प्रि॒यं धाम॑ भवति॒ य ए॒वं वेद॑ ।।",
-          "source_section": 4
+          "source_section": 4,
+          "iast": "i̭tihā̱sasya̭ ca̱ vai sa pṷrā̱ṇasya̭ ca̱ gāthā̭nāṃ ca nārāśa̱ṃsīnā̭ṃ ca pri̱yaṃ dhāma̭ bhavati̱ ya e̱vaṃ veda̭ ||"
         },
         {
           "number": 13,
           "printed_number": 13,
           "text": "स प॑र॒मां दिश॒मनु॒ व्य॑चलत् ।।",
-          "source_section": 5
+          "source_section": 5,
+          "iast": "sa pa̭ra̱māṃ diśa̱manu̱ vya̭calat ||"
         },
         {
           "number": 14,
           "printed_number": 14,
           "text": "तमा॑हव॒नीय॑श्च॒ गार्ह॑पत्यश्च दक्षिणा॒ग्निश्च॑ य॒ज्ञश्च॒ यज॑मानश्च प॒शव॑श्चानु॒व्य॑चलन् ।।",
-          "source_section": 5
+          "source_section": 5,
+          "iast": "tamā̭hava̱nīya̭śca̱ gārha̭patyaśca dakṣiṇā̱gniśca̭ ya̱jñaśca̱ yaja̭mānaśca pa̱śava̭ścānu̱vya̭calan ||"
         },
         {
           "number": 15,
           "printed_number": 15,
           "text": "आ॑हव॒नीय॑स्य च॒ वै स गार्ह॑पत्यस्य च दक्षिणा॒ग्नेश्च॑ य॒ज्ञस्य॑ च॒ यज॑मानस्य च पशू॒नां च॑ प्रि॒यं धाम॑ भवति॒ य ए॒वं वेद॑ ।।",
-          "source_section": 5
+          "source_section": 5,
+          "iast": "ā̭hava̱nīya̭sya ca̱ vai sa gārha̭patyasya ca dakṣiṇā̱gneśca̭ ya̱jñasya̭ ca̱ yaja̭mānasya ca paśū̱nāṃ ca̭ pri̱yaṃ dhāma̭ bhavati̱ ya e̱vaṃ veda̭ ||"
         },
         {
           "number": 16,
           "printed_number": 16,
           "text": "सो ऽना॑दिष्टां॒ दिश॒मनु॒ व्य॑चलत् ।।",
-          "source_section": 6
+          "source_section": 6,
+          "iast": "so 'nā̭diṣṭā̱ṃ diśa̱manu̱ vya̭calat ||"
         },
         {
           "number": 17,
           "printed_number": 17,
           "text": "तमृ॒तव॑श्चार्त॒वाश्च॑ लो॒काश्च॑ लौ॒क्याश्च॒ मासा॑श्चार्धमा॒साश्चा॑होरा॒त्रे चा॑नु॒व्य॑चलन् ।।",
-          "source_section": 6
+          "source_section": 6,
+          "iast": "tamṛ̱tava̭ścārta̱vāśca̭ lo̱kāśca̭ lau̱kyāśca̱ māsā̭ścārdhamā̱sāścā̭horā̱tre cā̭nu̱vya̭calan ||"
         },
         {
           "number": 18,
           "printed_number": 18,
           "text": "ऋ॑तू॒नां च॒ वै स आ॑र्त॒वानां॑ च लो॒कानां॑ च लौ॒क्यानां॑ च॒ मासा॑नां चार्धमा॒सानां॑ चाहोरा॒त्रयो॑श्च प्रि॒यं धाम॑ भवति॒ य ए॒वं वेद॑ ।।",
-          "source_section": 6
+          "source_section": 6,
+          "iast": "ṛ̭tū̱nāṃ ca̱ vai sa ā̭rta̱vānā̭ṃ ca lo̱kānā̭ṃ ca lau̱kyānā̭ṃ ca̱ māsā̭nāṃ cārdhamā̱sānā̭ṃ cāhorā̱trayo̭śca pri̱yaṃ dhāma̭ bhavati̱ ya e̱vaṃ veda̭ ||"
         },
         {
           "number": 19,
           "printed_number": 19,
           "text": "सो ऽना॑वृत्तां॒ दिश॒मनु॒ व्य॑चल॒त्ततो॒ नाव॒र्त्स्यन्न॑मन्यत ।।",
-          "source_section": 7
+          "source_section": 7,
+          "iast": "so 'nā̭vṛttā̱ṃ diśa̱manu̱ vya̭cala̱ttato̱ nāva̱rtsyanna̭manyata ||"
         },
         {
           "number": 20,
           "printed_number": 20,
           "text": "तम्दिति॒श्चादि॑ति॒श्चेडा॑ चेन्द्रा॒णी चा॑नु॒व्य॑चलन् ।।",
-          "source_section": 7
+          "source_section": 7,
+          "iast": "tamditi̱ścādi̭ti̱śceḍā̭ cendrā̱ṇī cā̭nu̱vya̭calan ||"
         },
         {
           "number": 21,
           "printed_number": 21,
           "text": "दिते॑श्च॒ वै सो ऽदि॑ते॒श्चेडा॒याश्चे॑न्द्रा॒ण्याश्च॑ प्रि॒यं धाम॑ भवति॒ य ए॒वं वेद॑ ।।",
-          "source_section": 7
+          "source_section": 7,
+          "iast": "ditḙśca̱ vai so 'di̭te̱śceḍā̱yāścḙndrā̱ṇyāśca̭ pri̱yaṃ dhāma̭ bhavati̱ ya e̱vaṃ veda̭ ||"
         },
         {
           "number": 22,
           "printed_number": 22,
           "text": "स दिशो ऽनु॒ व्य॑चल॒त्तं वि॒राडनु॒ व्य॑चल॒त्सर्वे॑ च दे॒वाः सर्वा॑श्च दे॒वताः॑ ।।",
-          "source_section": 8
+          "source_section": 8,
+          "iast": "sa diśo 'nu̱ vya̭cala̱ttaṃ vi̱rāḍanu̱ vya̭cala̱tsarvḙ ca de̱vāḥ sarvā̭śca de̱vatā̭ḥ ||"
         },
         {
           "number": 23,
           "printed_number": 23,
           "text": "वि॒राज॑श्च॒ वै स सर्वे॑षां च दे॒वानां॒ सर्वा॑सां च दे॒वता॑नां प्रि॒यं धाम॑ भवति॒ य ए॒वं वेद॑ ।।",
-          "source_section": 8
+          "source_section": 8,
+          "iast": "vi̱rāja̭śca̱ vai sa sarvḙṣāṃ ca de̱vānā̱ṃ sarvā̭sāṃ ca de̱vatā̭nāṃ pri̱yaṃ dhāma̭ bhavati̱ ya e̱vaṃ veda̭ ||"
         },
         {
           "number": 24,
           "printed_number": 24,
           "text": "स सर्वा॑नन्तर्दे॒शाननु॒ व्य॑चलत् ।।",
-          "source_section": 9
+          "source_section": 9,
+          "iast": "sa sarvā̭nantarde̱śānanu̱ vya̭calat ||"
         },
         {
           "number": 25,
           "printed_number": 25,
           "text": "तं प्र॒जाप॑तिश्च परमे॒ष्ठी च॑ पि॒ता च॑ पिताम॒हश्चा॑नु॒व्य॑चलन् ।।",
-          "source_section": 9
+          "source_section": 9,
+          "iast": "taṃ pra̱jāpa̭tiśca parame̱ṣṭhī ca̭ pi̱tā ca̭ pitāma̱haścā̭nu̱vya̭calan ||"
         },
         {
           "number": 26,
           "printed_number": 26,
           "text": "प्र॒जाप॑तेश्च॒ वै प॑रमे॒ष्ठिन॑श्च पि॒तुश्च॑ पिताम॒हस्य॑ च प्रि॒यं धाम॑ भवति॒ य ए॒वं वेद॑ ।।",
-          "source_section": 9
+          "source_section": 9,
+          "iast": "pra̱jāpa̭teśca̱ vai pa̭rame̱ṣṭhina̭śca pi̱tuśca̭ pitāma̱hasya̭ ca pri̱yaṃ dhāma̭ bhavati̱ ya e̱vaṃ veda̭ ||"
         }
       ]
     },
@@ -662,27 +769,32 @@
         {
           "number": 1,
           "printed_number": 1,
-          "text": "स म॑हि॒मा सद्रु॑र्भू॒त्वान्तं॑ पृथि॒व्या अ॑गछ॒त्स स॑मु॒द्रो ऽभ॑वत् ।।"
+          "text": "स म॑हि॒मा सद्रु॑र्भू॒त्वान्तं॑ पृथि॒व्या अ॑गछ॒त्स स॑मु॒द्रो ऽभ॑वत् ।।",
+          "iast": "sa ma̭hi̱mā sadrṷrbhū̱tvānta̭ṃ pṛthi̱vyā a̭gacha̱tsa sa̭mu̱dro 'bha̭vat ||"
         },
         {
           "number": 2,
           "printed_number": 2,
-          "text": "तं प्र॒जाप॑तिश्च परमे॒ष्ठी च॑ पि॒ता च॑ पिताम॒हश्चाप॑श्च श्र॒द्धा च॑ व॒र्षं भू॒त्वानु॒व्य॑वर्तयन्त ।।"
+          "text": "तं प्र॒जाप॑तिश्च परमे॒ष्ठी च॑ पि॒ता च॑ पिताम॒हश्चाप॑श्च श्र॒द्धा च॑ व॒र्षं भू॒त्वानु॒व्य॑वर्तयन्त ।।",
+          "iast": "taṃ pra̱jāpa̭tiśca parame̱ṣṭhī ca̭ pi̱tā ca̭ pitāma̱haścāpa̭śca śra̱ddhā ca̭ va̱rṣaṃ bhū̱tvānu̱vya̭vartayanta ||"
         },
         {
           "number": 3,
           "printed_number": 3,
-          "text": "अैन॒मापो॑ गछ॒त्यैनं॑ श्र॒द्धा ग॑छ॒त्यैनं॑ व॒र्षं ग॑छति॒ य ए॒वं वेद॑ ।।"
+          "text": "अैन॒मापो॑ गछ॒त्यैनं॑ श्र॒द्धा ग॑छ॒त्यैनं॑ व॒र्षं ग॑छति॒ य ए॒वं वेद॑ ।।",
+          "iast": "aaina̱māpo̭ gacha̱tyaina̭ṃ śra̱ddhā ga̭cha̱tyaina̭ṃ va̱rṣaṃ ga̭chati̱ ya e̱vaṃ veda̭ ||"
         },
         {
           "number": 4,
           "printed_number": 4,
-          "text": "तं श्र॒द्धा च॑ य॒ज्ञश्च॑ लो॒कश्चान्नं॑ चा॒न्नाद्यं॑ च भू॒त्वाभि॑प॒र्याव॑र्तन्त ।।"
+          "text": "तं श्र॒द्धा च॑ य॒ज्ञश्च॑ लो॒कश्चान्नं॑ चा॒न्नाद्यं॑ च भू॒त्वाभि॑प॒र्याव॑र्तन्त ।।",
+          "iast": "taṃ śra̱ddhā ca̭ ya̱jñaśca̭ lo̱kaścānna̭ṃ cā̱nnādya̭ṃ ca bhū̱tvābhi̭pa̱ryāva̭rtanta ||"
         },
         {
           "number": 5,
           "printed_number": 5,
-          "text": "अैनं॑ श्र॒द्धा ग॑छ॒त्यैनं॑ य॒ज्ञो ग॑छ॒त्यैनं॑ लो॒को ग॑छ॒त्यैन॒मन्नं॑ गछ॒त्यैन॑म॒न्नाद्यं॑ गछति॒ य ए॒वं वेद॑ ।।"
+          "text": "अैनं॑ श्र॒द्धा ग॑छ॒त्यैनं॑ य॒ज्ञो ग॑छ॒त्यैनं॑ लो॒को ग॑छ॒त्यैन॒मन्नं॑ गछ॒त्यैन॑म॒न्नाद्यं॑ गछति॒ य ए॒वं वेद॑ ।।",
+          "iast": "aaina̭ṃ śra̱ddhā ga̭cha̱tyaina̭ṃ ya̱jño ga̭cha̱tyaina̭ṃ lo̱ko ga̭cha̱tyaina̱manna̭ṃ gacha̱tyaina̭ma̱nnādya̭ṃ gachati̱ ya e̱vaṃ veda̭ ||"
         }
       ]
     },
@@ -692,17 +804,20 @@
         {
           "number": 1,
           "printed_number": 1,
-          "text": "सो ऽर॑ज्यत॒ ततो॑ राज॒न्यो॑ ऽजायत ।।"
+          "text": "सो ऽर॑ज्यत॒ ततो॑ राज॒न्यो॑ ऽजायत ।।",
+          "iast": "so 'ra̭jyata̱ tato̭ rāja̱nyo̭ 'jāyata ||"
         },
         {
           "number": 2,
           "printed_number": 2,
-          "text": "स विशः॒ सब॑न्धू॒नन्न॑म॒न्नाद्य॑म॒भ्युद॑तिष्ठत् ।।"
+          "text": "स विशः॒ सब॑न्धू॒नन्न॑म॒न्नाद्य॑म॒भ्युद॑तिष्ठत् ।।",
+          "iast": "sa viśa̱ḥ saba̭ndhū̱nanna̭ma̱nnādya̭ma̱bhyuda̭tiṣṭhat ||"
         },
         {
           "number": 3,
           "printed_number": 3,
-          "text": "वि॒शां च॒ वै स सब॑न्धूनां॒ चान्न॑स्य चा॒न्नाद्य॑स्य च प्रि॒यं धाम॑ भवति॒ य ए॒वं वेद॑ ।।"
+          "text": "वि॒शां च॒ वै स सब॑न्धूनां॒ चान्न॑स्य चा॒न्नाद्य॑स्य च प्रि॒यं धाम॑ भवति॒ य ए॒वं वेद॑ ।।",
+          "iast": "vi̱śāṃ ca̱ vai sa saba̭ndhūnā̱ṃ cānna̭sya cā̱nnādya̭sya ca pri̱yaṃ dhāma̭ bhavati̱ ya e̱vaṃ veda̭ ||"
         }
       ]
     },
@@ -712,17 +827,20 @@
         {
           "number": 1,
           "printed_number": 1,
-          "text": "स वि॒शो ऽनु॒ व्य॑चलत् ।।"
+          "text": "स वि॒शो ऽनु॒ व्य॑चलत् ।।",
+          "iast": "sa vi̱śo 'nu̱ vya̭calat ||"
         },
         {
           "number": 2,
           "printed_number": 2,
-          "text": "तं स॒भा च॒ समि॑तिश्च॒ सेना॑ च॒ शुरा॑ चानु॒व्य॑चलन् ।।"
+          "text": "तं स॒भा च॒ समि॑तिश्च॒ सेना॑ च॒ शुरा॑ चानु॒व्य॑चलन् ।।",
+          "iast": "taṃ sa̱bhā ca̱ sami̭tiśca̱ senā̭ ca̱ śurā̭ cānu̱vya̭calan ||"
         },
         {
           "number": 3,
           "printed_number": 3,
-          "text": "स॒भाया॑श्च॒ वै स समि॑तेश्च॒ सेना॑याश्च॒ सुरा॑याश्च प्रि॒यं धाम॑ भवति॒ य ए॒वं वेद॑ ।।"
+          "text": "स॒भाया॑श्च॒ वै स समि॑तेश्च॒ सेना॑याश्च॒ सुरा॑याश्च प्रि॒यं धाम॑ भवति॒ य ए॒वं वेद॑ ।।",
+          "iast": "sa̱bhāyā̭śca̱ vai sa sami̭teśca̱ senā̭yāśca̱ surā̭yāśca pri̱yaṃ dhāma̭ bhavati̱ ya e̱vaṃ veda̭ ||"
         }
       ]
     },
@@ -732,57 +850,68 @@
         {
           "number": 1,
           "printed_number": 1,
-          "text": "तद्यस्यै॒वं वि॒द्वान्व्रात्यो॒ राज्ञो ऽति॑थिर्गृ॒हाना॒गछे॑त् ।।"
+          "text": "तद्यस्यै॒वं वि॒द्वान्व्रात्यो॒ राज्ञो ऽति॑थिर्गृ॒हाना॒गछे॑त् ।।",
+          "iast": "tadyasyai̱vaṃ vi̱dvānvrātyo̱ rājño 'ti̭thirgṛ̱hānā̱gachḙt ||"
         },
         {
           "number": 2,
           "printed_number": 2,
-          "text": "श्रेयां॑समेनमा॒त्मनो॑ मानये॒त्तथा॑ क्ष॒त्राय॒ ना वृ॑श्चते॒ तथा॑ रा॒ष्ट्राय॒ ना वृ॑श्चते ।।"
+          "text": "श्रेयां॑समेनमा॒त्मनो॑ मानये॒त्तथा॑ क्ष॒त्राय॒ ना वृ॑श्चते॒ तथा॑ रा॒ष्ट्राय॒ ना वृ॑श्चते ।।",
+          "iast": "śreyā̭ṃsamenamā̱tmano̭ mānaye̱ttathā̭ kṣa̱trāya̱ nā vṛ̭ścate̱ tathā̭ rā̱ṣṭrāya̱ nā vṛ̭ścate ||"
         },
         {
           "number": 3,
           "printed_number": 3,
-          "text": "अतो॒ वै ब्रह्म॑ च क्ष॒त्रं चोद॑तिष्ठतां॒ ते अ॑ब्रूतां॒ कं प्र वि॑शा॒वेति॑ ।।"
+          "text": "अतो॒ वै ब्रह्म॑ च क्ष॒त्रं चोद॑तिष्ठतां॒ ते अ॑ब्रूतां॒ कं प्र वि॑शा॒वेति॑ ।।",
+          "iast": "ato̱ vai brahma̭ ca kṣa̱traṃ coda̭tiṣṭhatā̱ṃ te a̭brūtā̱ṃ kaṃ pra vi̭śā̱veti̭ ||"
         },
         {
           "number": 4,
           "printed_number": 4,
-          "text": "अतो॒ वै बृह॒स्पति॑मे॒व ब्रह्म॒ प्र वि॑श॒त्विन्द्रं॑ क्ष॒त्रं तथा॒ वा इति॑ ।।"
+          "text": "अतो॒ वै बृह॒स्पति॑मे॒व ब्रह्म॒ प्र वि॑श॒त्विन्द्रं॑ क्ष॒त्रं तथा॒ वा इति॑ ।।",
+          "iast": "ato̱ vai bṛha̱spati̭me̱va brahma̱ pra vi̭śa̱tvindra̭ṃ kṣa̱traṃ tathā̱ vā iti̭ ||"
         },
         {
           "number": 5,
           "printed_number": 5,
-          "text": "अतो॒ वै बृह॒स्पति॑मे॒व ब्र॑ह्म॒ प्रावि॑श॒दिन्द्रं॑ क्ष॒त्रं ।।"
+          "text": "अतो॒ वै बृह॒स्पति॑मे॒व ब्र॑ह्म॒ प्रावि॑श॒दिन्द्रं॑ क्ष॒त्रं ।।",
+          "iast": "ato̱ vai bṛha̱spati̭me̱va bra̭hma̱ prāvi̭śa̱dindra̭ṃ kṣa̱traṃ ||"
         },
         {
           "number": 6,
           "printed_number": 6,
-          "text": "इ॒यं वा उ॑ पृथि॒वी बृह॒स्पति॒र्द्यौरे॒वेन्द्रः॑ ।।"
+          "text": "इ॒यं वा उ॑ पृथि॒वी बृह॒स्पति॒र्द्यौरे॒वेन्द्रः॑ ।।",
+          "iast": "i̱yaṃ vā ṷ pṛthi̱vī bṛha̱spati̱rdyaure̱vendra̭ḥ ||"
         },
         {
           "number": 7,
           "printed_number": 7,
-          "text": "अ॒यं वा उ॑ अ॒ग्निर्ब्रह्मा॒सावा॑दि॒त्यः क्ष॒त्रम् ।।"
+          "text": "अ॒यं वा उ॑ अ॒ग्निर्ब्रह्मा॒सावा॑दि॒त्यः क्ष॒त्रम् ।।",
+          "iast": "a̱yaṃ vā ṷ a̱gnirbrahmā̱sāvā̭di̱tyaḥ kṣa̱tram ||"
         },
         {
           "number": 8,
           "printed_number": 8,
-          "text": "अैनं॒ ब्रह्म॑ गछति ब्रह्मवर्च॒सी भ॑वति ।।"
+          "text": "अैनं॒ ब्रह्म॑ गछति ब्रह्मवर्च॒सी भ॑वति ।।",
+          "iast": "aaina̱ṃ brahma̭ gachati brahmavarca̱sī bha̭vati ||"
         },
         {
           "number": 9,
           "printed_number": 9,
-          "text": "यः पृ॑थि॒वीं बृह॒स्पति॑म॒ग्निं ब्र॑ह्म॒ वेद॑ ।।"
+          "text": "यः पृ॑थि॒वीं बृह॒स्पति॑म॒ग्निं ब्र॑ह्म॒ वेद॑ ।।",
+          "iast": "yaḥ pṛ̭thi̱vīṃ bṛha̱spati̭ma̱gniṃ bra̭hma̱ veda̭ ||"
         },
         {
           "number": 10,
           "printed_number": 10,
-          "text": "अैन॑मिन्द्रि॒यं ग॑छतीन्द्रि॒यवा॑न्भवति ।।"
+          "text": "अैन॑मिन्द्रि॒यं ग॑छतीन्द्रि॒यवा॑न्भवति ।।",
+          "iast": "aaina̭mindri̱yaṃ ga̭chatīndri̱yavā̭nbhavati ||"
         },
         {
           "number": 11,
           "printed_number": 11,
-          "text": "य आ॑दि॒त्यं क्ष॒त्रं दिव॒मिन्द्रं॒ वेद॑ ।।"
+          "text": "य आ॑दि॒त्यं क्ष॒त्रं दिव॒मिन्द्रं॒ वेद॑ ।।",
+          "iast": "ya ā̭di̱tyaṃ kṣa̱traṃ diva̱mindra̱ṃ veda̭ ||"
         }
       ]
     },
@@ -792,57 +921,68 @@
         {
           "number": 1,
           "printed_number": 1,
-          "text": "तद्यस्यै॒वं वि॒द्वान्व्रात्यो ऽति॑थिर्गृ॒हाना॒गछे॑त् ।।"
+          "text": "तद्यस्यै॒वं वि॒द्वान्व्रात्यो ऽति॑थिर्गृ॒हाना॒गछे॑त् ।।",
+          "iast": "tadyasyai̱vaṃ vi̱dvānvrātyo 'ti̭thirgṛ̱hānā̱gachḙt ||"
         },
         {
           "number": 2,
           "printed_number": 2,
-          "text": "स्व॒यमे॑नमभ्यु॒देत्य॑ ब्रूया॒द्व्रात्य॒ क्वा॑वात्सी॒र्व्रात्यो॑द॒कं व्रात्य॑ त॒र्पय॑न्तु॒ व्रात्य॒ यथा॑ ते प्रि॒यं तथा॑स्तु॒ व्रात्य॒ यथा॑ ते॒ वश॒स्तथा॑स्तु॒ व्रात्य॒ यथा॑ ते निका॒मस्तथा॒स्त्विति॑ ।।"
+          "text": "स्व॒यमे॑नमभ्यु॒देत्य॑ ब्रूया॒द्व्रात्य॒ क्वा॑वात्सी॒र्व्रात्यो॑द॒कं व्रात्य॑ त॒र्पय॑न्तु॒ व्रात्य॒ यथा॑ ते प्रि॒यं तथा॑स्तु॒ व्रात्य॒ यथा॑ ते॒ वश॒स्तथा॑स्तु॒ व्रात्य॒ यथा॑ ते निका॒मस्तथा॒स्त्विति॑ ।।",
+          "iast": "sva̱yamḙnamabhyu̱detya̭ brūyā̱dvrātya̱ kvā̭vātsī̱rvrātyo̭da̱kaṃ vrātya̭ ta̱rpaya̭ntu̱ vrātya̱ yathā̭ te pri̱yaṃ tathā̭stu̱ vrātya̱ yathā̭ te̱ vaśa̱stathā̭stu̱ vrātya̱ yathā̭ te nikā̱mastathā̱stviti̭ ||"
         },
         {
           "number": 3,
           "printed_number": 3,
-          "text": "यदे॑न॒माह॒ व्रात्य॒ क्वा॑वात्सी॒रिति॑ प॒थ ए॒व तेन॑ देव॒याना॒नव॑ रुन्द्धे ।।"
+          "text": "यदे॑न॒माह॒ व्रात्य॒ क्वा॑वात्सी॒रिति॑ प॒थ ए॒व तेन॑ देव॒याना॒नव॑ रुन्द्धे ।।",
+          "iast": "yadḙna̱māha̱ vrātya̱ kvā̭vātsī̱riti̭ pa̱tha e̱va tena̭ deva̱yānā̱nava̭ runddhe ||"
         },
         {
           "number": 4,
           "printed_number": 4,
-          "text": "यदे॑न॒माह॑ व्रात्योद॒कमित्य॒प ए॒व तेनाव॑ रुन्द्धे ।।"
+          "text": "यदे॑न॒माह॑ व्रात्योद॒कमित्य॒प ए॒व तेनाव॑ रुन्द्धे ।।",
+          "iast": "yadḙna̱māha̭ vrātyoda̱kamitya̱pa e̱va tenāva̭ runddhe ||"
         },
         {
           "number": 5,
           "printed_number": 5,
-          "text": "यदे॑न॒माह॒ व्रात्य॑ त॒र्पय॒न्त्विति॑ प्रा॒णमे॒व तेन॒ वर्षी॑यांसं कुरुते ।।"
+          "text": "यदे॑न॒माह॒ व्रात्य॑ त॒र्पय॒न्त्विति॑ प्रा॒णमे॒व तेन॒ वर्षी॑यांसं कुरुते ।।",
+          "iast": "yadḙna̱māha̱ vrātya̭ ta̱rpaya̱ntviti̭ prā̱ṇame̱va tena̱ varṣī̭yāṃsaṃ kurute ||"
         },
         {
           "number": 6,
           "printed_number": 6,
-          "text": "यदे॑न॒माह॒ व्रात्य॒ यथा॑ ते प्रि॒यं तथा॒स्त्विति॑ प्रि॒यमे॒व तेनाव॑ रुन्द्धे ।।"
+          "text": "यदे॑न॒माह॒ व्रात्य॒ यथा॑ ते प्रि॒यं तथा॒स्त्विति॑ प्रि॒यमे॒व तेनाव॑ रुन्द्धे ।।",
+          "iast": "yadḙna̱māha̱ vrātya̱ yathā̭ te pri̱yaṃ tathā̱stviti̭ pri̱yame̱va tenāva̭ runddhe ||"
         },
         {
           "number": 7,
           "printed_number": 7,
-          "text": "अैनं॑ प्रि॒यं ग॑छति प्रि॒यः प्रि॒यस्य॑ भवति॒ य ए॒वं वेद॑ ।।"
+          "text": "अैनं॑ प्रि॒यं ग॑छति प्रि॒यः प्रि॒यस्य॑ भवति॒ य ए॒वं वेद॑ ।।",
+          "iast": "aaina̭ṃ pri̱yaṃ ga̭chati pri̱yaḥ pri̱yasya̭ bhavati̱ ya e̱vaṃ veda̭ ||"
         },
         {
           "number": 8,
           "printed_number": 8,
-          "text": "यदे॑न॒माह॒ व्रात्य॒ यथा॑ ते॒ वश॒स्तथा॒स्त्विति॒ वश॑मे॒व तेनाव॑ रुन्द्धे ।।"
+          "text": "यदे॑न॒माह॒ व्रात्य॒ यथा॑ ते॒ वश॒स्तथा॒स्त्विति॒ वश॑मे॒व तेनाव॑ रुन्द्धे ।।",
+          "iast": "yadḙna̱māha̱ vrātya̱ yathā̭ te̱ vaśa̱stathā̱stviti̱ vaśa̭me̱va tenāva̭ runddhe ||"
         },
         {
           "number": 9,
           "printed_number": 9,
-          "text": "अैनं॒ वशो॑ गछति व॒शी व॒शिनां॑ भवति॒ य ए॒वं वेद॑ ।।"
+          "text": "अैनं॒ वशो॑ गछति व॒शी व॒शिनां॑ भवति॒ य ए॒वं वेद॑ ।।",
+          "iast": "aaina̱ṃ vaśo̭ gachati va̱śī va̱śinā̭ṃ bhavati̱ ya e̱vaṃ veda̭ ||"
         },
         {
           "number": 10,
           "printed_number": 10,
-          "text": "यदे॑न॒माह॒ व्रात्य॒ यथा॑ ते निका॒मस्तथा॒स्त्विति॑ निका॒ममे॒व तेनाव॑ रुन्द्धे ।।"
+          "text": "यदे॑न॒माह॒ व्रात्य॒ यथा॑ ते निका॒मस्तथा॒स्त्विति॑ निका॒ममे॒व तेनाव॑ रुन्द्धे ।।",
+          "iast": "yadḙna̱māha̱ vrātya̱ yathā̭ te nikā̱mastathā̱stviti̭ nikā̱mame̱va tenāva̭ runddhe ||"
         },
         {
           "number": 11,
           "printed_number": 11,
-          "text": "अैनं॑ निका॒मो ग॑छति निका॒मे नि॑का॒मस्य॑ भवति॒ य ए॒वं वेद॑ ।।"
+          "text": "अैनं॑ निका॒मो ग॑छति निका॒मे नि॑का॒मस्य॑ भवति॒ य ए॒वं वेद॑ ।।",
+          "iast": "aaina̭ṃ nikā̱mo ga̭chati nikā̱me ni̭kā̱masya̭ bhavati̱ ya e̱vaṃ veda̭ ||"
         }
       ]
     },
@@ -852,57 +992,68 @@
         {
           "number": 1,
           "printed_number": 1,
-          "text": "तद्यस्यै॒वं वि॒द्वान्व्रात्य॒ उद्धृ॑तेष्व॒ग्निषु॒ अधि॑श्रिते ऽग्निहो॒त्रे ऽति॑थिर्गृ॒हाना॒गछे॑त् ।।"
+          "text": "तद्यस्यै॒वं वि॒द्वान्व्रात्य॒ उद्धृ॑तेष्व॒ग्निषु॒ अधि॑श्रिते ऽग्निहो॒त्रे ऽति॑थिर्गृ॒हाना॒गछे॑त् ।।",
+          "iast": "tadyasyai̱vaṃ vi̱dvānvrātya̱ uddhṛ̭teṣva̱gniṣu̱ adhi̭śrite 'gniho̱tre 'ti̭thirgṛ̱hānā̱gachḙt ||"
         },
         {
           "number": 2,
           "printed_number": 2,
-          "text": "स्व॒यमे॑नमभ्यु॒देत्य॑ ब्रूया॒द्व्रात्याति॑ सृज हो॒ष्यामीति॑ ।।"
+          "text": "स्व॒यमे॑नमभ्यु॒देत्य॑ ब्रूया॒द्व्रात्याति॑ सृज हो॒ष्यामीति॑ ।।",
+          "iast": "sva̱yamḙnamabhyu̱detya̭ brūyā̱dvrātyāti̭ sṛja ho̱ṣyāmīti̭ ||"
         },
         {
           "number": 3,
           "printed_number": 3,
-          "text": "स चा॑तिसृ॒जेज्जु॑हु॒यान्न चा॑तिसृ॒जेन्न जु॑हुयात् ।।"
+          "text": "स चा॑तिसृ॒जेज्जु॑हु॒यान्न चा॑तिसृ॒जेन्न जु॑हुयात् ।।",
+          "iast": "sa cā̭tisṛ̱jejjṷhu̱yānna cā̭tisṛ̱jenna jṷhuyāt ||"
         },
         {
           "number": 4,
           "printed_number": 4,
-          "text": "स य ए॒वं वि॒दुषा॒ व्रात्ये॒नाति॑सृस्टो जु॒होति॑ ।।"
+          "text": "स य ए॒वं वि॒दुषा॒ व्रात्ये॒नाति॑सृस्टो जु॒होति॑ ।।",
+          "iast": "sa ya e̱vaṃ vi̱duṣā̱ vrātye̱nāti̭sṛsṭo ju̱hoti̭ ||"
         },
         {
           "number": 5,
           "printed_number": 5,
-          "text": "प्र पि॑तृ॒याणं॒ पन्थां॑ जानाति॒ प्र दे॑व॒यान॑म् ।।"
+          "text": "प्र पि॑तृ॒याणं॒ पन्थां॑ जानाति॒ प्र दे॑व॒यान॑म् ।।",
+          "iast": "pra pi̭tṛ̱yāṇa̱ṃ panthā̭ṃ jānāti̱ pra dḙva̱yāna̭m ||"
         },
         {
           "number": 6,
           "printed_number": 6,
-          "text": "न दे॒वेष्वा वृ॑श्चते हु॒तम॑स्य भवति ।।"
+          "text": "न दे॒वेष्वा वृ॑श्चते हु॒तम॑स्य भवति ।।",
+          "iast": "na de̱veṣvā vṛ̭ścate hu̱tama̭sya bhavati ||"
         },
         {
           "number": 7,
           "printed_number": 7,
-          "text": "पर्य॑स्या॒स्मिंल्लो॒क आ॒यत॑नं शिष्यते॒ य ए॒वं वि॒दुषा॒ व्रात्ये॒नाति॑सृष्टो जु॒होति॑ ।।"
+          "text": "पर्य॑स्या॒स्मिंल्लो॒क आ॒यत॑नं शिष्यते॒ य ए॒वं वि॒दुषा॒ व्रात्ये॒नाति॑सृष्टो जु॒होति॑ ।।",
+          "iast": "parya̭syā̱smiṃllo̱ka ā̱yata̭naṃ śiṣyate̱ ya e̱vaṃ vi̱duṣā̱ vrātye̱nāti̭sṛṣṭo ju̱hoti̭ ||"
         },
         {
           "number": 8,
           "printed_number": 8,
-          "text": "अथ॒ य ए॒वं वि॒दुषा॒ व्रात्ये॒नान॑तिसृष्टो जु॒होति॑ ।।"
+          "text": "अथ॒ य ए॒वं वि॒दुषा॒ व्रात्ये॒नान॑तिसृष्टो जु॒होति॑ ।।",
+          "iast": "atha̱ ya e̱vaṃ vi̱duṣā̱ vrātye̱nāna̭tisṛṣṭo ju̱hoti̭ ||"
         },
         {
           "number": 9,
           "printed_number": 9,
-          "text": "न पि॑तृ॒याणं॒ पन्थां॑ जानाति॒ न दे॑व॒यान॑म् ।।"
+          "text": "न पि॑तृ॒याणं॒ पन्थां॑ जानाति॒ न दे॑व॒यान॑म् ।।",
+          "iast": "na pi̭tṛ̱yāṇa̱ṃ panthā̭ṃ jānāti̱ na dḙva̱yāna̭m ||"
         },
         {
           "number": 10,
           "printed_number": 10,
-          "text": "आ दे॒वेषु॑ वृश्चते अहु॒तम॑स्य भवति ।।"
+          "text": "आ दे॒वेषु॑ वृश्चते अहु॒तम॑स्य भवति ।।",
+          "iast": "ā de̱veṣṷ vṛścate ahu̱tama̭sya bhavati ||"
         },
         {
           "number": 11,
           "printed_number": 11,
-          "text": "नास्या॒स्मिंल्लो॒क आ॒यत॑नं शिष्यते॒ य ए॒वं वि॒दुषा॒ व्रात्ये॒नान॑तिसृष्टो जु॒होति॑ ।।"
+          "text": "नास्या॒स्मिंल्लो॒क आ॒यत॑नं शिष्यते॒ य ए॒वं वि॒दुषा॒ व्रात्ये॒नान॑तिसृष्टो जु॒होति॑ ।।",
+          "iast": "nāsyā̱smiṃllo̱ka ā̱yata̭naṃ śiṣyate̱ ya e̱vaṃ vi̱duṣā̱ vrātye̱nāna̭tisṛṣṭo ju̱hoti̭ ||"
         }
       ]
     },
@@ -913,85 +1064,99 @@
           "number": 1,
           "printed_number": 1,
           "text": "तद्यस्यै॒वं वि॒द्वान्व्रात्य॒ एकां॒ रात्रि॒मति॑थिर्गृ॒हे वस॑ति ।।",
-          "source_section": 1
+          "source_section": 1,
+          "iast": "tadyasyai̱vaṃ vi̱dvānvrātya̱ ekā̱ṃ rātri̱mati̭thirgṛ̱he vasa̭ti ||"
         },
         {
           "number": 2,
           "printed_number": 2,
           "text": "ये पृ॑थि॒व्यां पुन्या॑ लो॒कास्ताने॒व तेनाव॑ रुन्द्धे ।।",
-          "source_section": 1
+          "source_section": 1,
+          "iast": "ye pṛ̭thi̱vyāṃ punyā̭ lo̱kāstāne̱va tenāva̭ runddhe ||"
         },
         {
           "number": 3,
           "printed_number": 3,
           "text": "तद्यस्यै॒वं वि॒द्वान्व्रात्यो॑ द्वि॒तीयां॒ रात्रि॒मति॑थिर्गृ॒हे वस॑ति ।।",
-          "source_section": 2
+          "source_section": 2,
+          "iast": "tadyasyai̱vaṃ vi̱dvānvrātyo̭ dvi̱tīyā̱ṃ rātri̱mati̭thirgṛ̱he vasa̭ti ||"
         },
         {
           "number": 4,
           "printed_number": 4,
           "text": "ये ऽन्तरि॑क्षे॒ पुन्या॑ लो॒कास्ताने॒व तेनाव॑ रुन्द्धे ।।",
-          "source_section": 2
+          "source_section": 2,
+          "iast": "ye 'ntari̭kṣe̱ punyā̭ lo̱kāstāne̱va tenāva̭ runddhe ||"
         },
         {
           "number": 5,
           "printed_number": 5,
           "text": "तद्यस्यै॒वं वि॒द्वान्व्रात्य॑स्तृ॒तीयां॒ रात्रि॒मति॑थिर्गृ॒हे वस॑ति ।।",
-          "source_section": 3
+          "source_section": 3,
+          "iast": "tadyasyai̱vaṃ vi̱dvānvrātya̭stṛ̱tīyā̱ṃ rātri̱mati̭thirgṛ̱he vasa̭ti ||"
         },
         {
           "number": 6,
           "printed_number": 6,
           "text": "ये दि॒वि पुन्या॑ लो॒कास्ताने॒व तेनाव॑ रुन्द्धे ।।",
-          "source_section": 3
+          "source_section": 3,
+          "iast": "ye di̱vi punyā̭ lo̱kāstāne̱va tenāva̭ runddhe ||"
         },
         {
           "number": 7,
           "printed_number": 7,
           "text": "तद्यस्यै॒वं वि॒द्वान्व्रात्य॑श्चतु॒र्थीं रात्रि॒मति॑थिर्गृ॒हे वस॑ति ।।",
-          "source_section": 4
+          "source_section": 4,
+          "iast": "tadyasyai̱vaṃ vi̱dvānvrātya̭ścatu̱rthīṃ rātri̱mati̭thirgṛ̱he vasa̭ti ||"
         },
         {
           "number": 8,
           "printed_number": 8,
           "text": "ये पुण्या॑नां॒ पुन्या॑ लो॒कास्ताने॒व तेनाव॑ रुन्द्धे ।।",
-          "source_section": 4
+          "source_section": 4,
+          "iast": "ye puṇyā̭nā̱ṃ punyā̭ lo̱kāstāne̱va tenāva̭ runddhe ||"
         },
         {
           "number": 9,
           "printed_number": 9,
           "text": "तद्यस्यै॒वं वि॒द्वान्व्रात्यो ऽप॑रिमिता॒ रात्री॒रति॑थिर्गृ॒हे वस॑ति ।।",
-          "source_section": 5
+          "source_section": 5,
+          "iast": "tadyasyai̱vaṃ vi̱dvānvrātyo 'pa̭rimitā̱ rātrī̱rati̭thirgṛ̱he vasa̭ti ||"
         },
         {
           "number": 10,
           "printed_number": 10,
           "text": "य ए॒वाप॑रिमिताः॒ पुन्या॑ लो॒कास्ताने॒व तेनाव॑ रुन्द्धे ।।",
-          "source_section": 5
+          "source_section": 5,
+          "iast": "ya e̱vāpa̭rimitā̱ḥ punyā̭ lo̱kāstāne̱va tenāva̭ runddhe ||"
         },
         {
           "number": 11,
           "printed_number": 11,
           "text": "अथ॒ यस्याव्रा॑त्यो व्रात्यब्रु॒वो ना॑मबिभ्र॒त्यति॑थिर्गृ॒हाना॒गछे॑त् ।।",
-          "source_section": 6
+          "source_section": 6,
+          "iast": "atha̱ yasyāvrā̭tyo vrātyabru̱vo nā̭mabibhra̱tyati̭thirgṛ̱hānā̱gachḙt ||"
         },
         {
           "number": 12,
           "printed_number": 12,
           "text": "कर्षे॑देनं॒ न चै॑न॒म्कर्षे॑त् ।।",
-          "source_section": 7
+          "source_section": 7,
+          "iast": "karṣḙdena̱ṃ na cai̭na̱mkarṣḙt ||"
         },
         {
           "number": 13,
           "printed_number": 13,
           "text": "अ॒स्यै दे॒वता॑या उद॒कं या॑चामी॒मां दे॒वतां॑ वासय इ॒मामि॒मां दे॒वतां॒ परि॑ वेवे॒ष्मीत्ये॑नं॒ परि॑ वेविष्यात् ।।",
-          "source_section": 8
+          "source_section": 8,
+          "iast": "a̱syai de̱vatā̭yā uda̱kaṃ yā̭cāmī̱māṃ de̱vatā̭ṃ vāsaya i̱māmi̱māṃ de̱vatā̱ṃ pari̭ veve̱ṣmītyḙna̱ṃ pari̭ veviṣyāt ||"
         },
         {
           "number": 14,
           "printed_number": 14,
           "text": "तस्या॑मे॒वास्य॒ तद्दे॒वता॑यां हु॒तं भ॑वति॒ य ए॒वं वेद॑ ।।",
-          "source_section": 9
+          "source_section": 9,
+          "iast": "tasyā̭me̱vāsya̱ tadde̱vatā̭yāṃ hu̱taṃ bha̭vati̱ ya e̱vaṃ veda̭ ||"
         }
       ]
     },
@@ -1002,145 +1167,169 @@
           "number": 1,
           "printed_number": 1,
           "text": "स यत्प्राचीं॒ दिश॒मनु॒ व्यच॑ल॒न्मारु॑तं॒ शर्धो॑ भू॒त्वानु॒व्य॑चल॒न्मनो॑ ऽन्ना॒दं कृ॒त्वा ।।",
-          "source_section": 1
+          "source_section": 1,
+          "iast": "sa yatprācī̱ṃ diśa̱manu̱ vyaca̭la̱nmārṷta̱ṃ śardho̭ bhū̱tvānu̱vya̭cala̱nmano̭ 'nnā̱daṃ kṛ̱tvā ||"
         },
         {
           "number": 2,
           "printed_number": 2,
           "text": "मन॑सान्ना॒देनान्न॑मत्ति॒ य ए॒वं वेद॑ ।।",
-          "source_section": 1
+          "source_section": 1,
+          "iast": "mana̭sānnā̱denānna̭matti̱ ya e̱vaṃ veda̭ ||"
         },
         {
           "number": 3,
           "printed_number": 3,
           "text": "स यद्दक्षि॑णां॒ दिश॒मनु॒ व्यच॑लद्भू॒त्वानु॒व्य॑चल॒द्बल॑मन्ना॒दं कृ॒त्वा ।।",
-          "source_section": 2
+          "source_section": 2,
+          "iast": "sa yaddakṣi̭ṇā̱ṃ diśa̱manu̱ vyaca̭ladbhū̱tvānu̱vya̭cala̱dbala̭mannā̱daṃ kṛ̱tvā ||"
         },
         {
           "number": 4,
           "printed_number": 4,
           "text": "बले॑नान्ना॒देनान्न॑मत्ति॒ य ए॒वं वेद॑ ।।",
-          "source_section": 2
+          "source_section": 2,
+          "iast": "balḙnānnā̱denānna̭matti̱ ya e̱vaṃ veda̭ ||"
         },
         {
           "number": 5,
           "printed_number": 5,
           "text": "स यत्प्र॒तीचीं॒ दिश॒मनु॒ व्यच॑ल॒द्वरु॑णो॒ राजा॑ भू॒त्वानु॒व्य॑चलद॒पो ऽन्ना॒दीः कृ॒त्वा ।।",
-          "source_section": 3
+          "source_section": 3,
+          "iast": "sa yatpra̱tīcī̱ṃ diśa̱manu̱ vyaca̭la̱dvarṷṇo̱ rājā̭ bhū̱tvānu̱vya̭calada̱po 'nnā̱dīḥ kṛ̱tvā ||"
         },
         {
           "number": 6,
           "printed_number": 6,
           "text": "अ॒द्भिर॑न्ना॒दीभि॒रन्न॑मत्ति॒ य ए॒वं वेद॑ ।।",
-          "source_section": 3
+          "source_section": 3,
+          "iast": "a̱dbhira̭nnā̱dībhi̱ranna̭matti̱ ya e̱vaṃ veda̭ ||"
         },
         {
           "number": 7,
           "printed_number": 7,
           "text": "स यदुदी॑चीं॒ दिश॒मनु॒ व्यच॑ल॒द्वरु॑णो॒ राजा॑ भू॒त्वानु॒व्य॑चलद्सप्त॒र्षिभि॑र्हु॒त आहु॑तिमन्ना॒दीं कृ॒त्वा ।।",
-          "source_section": 4
+          "source_section": 4,
+          "iast": "sa yadudī̭cī̱ṃ diśa̱manu̱ vyaca̭la̱dvarṷṇo̱ rājā̭ bhū̱tvānu̱vya̭caladsapta̱rṣibhi̭rhu̱ta āhṷtimannā̱dīṃ kṛ̱tvā ||"
         },
         {
           "number": 8,
           "printed_number": 8,
           "text": "आहु॑त्यान्ना॒द्यान्न॑मत्ति॒ य ए॒वं वेद॑ ।।",
-          "source_section": 4
+          "source_section": 4,
+          "iast": "āhṷtyānnā̱dyānna̭matti̱ ya e̱vaṃ veda̭ ||"
         },
         {
           "number": 9,
           "printed_number": 9,
           "text": "स यद्ध्रु॒वां दिश॒मनु॒ व्यच॑ल॒द्विष्णु॑र्भू॒त्वानु॒व्य॑चलद्वि॒राज॑मन्ना॒दीं कृ॒त्वा ।।",
-          "source_section": 5
+          "source_section": 5,
+          "iast": "sa yaddhru̱vāṃ diśa̱manu̱ vyaca̭la̱dviṣṇṷrbhū̱tvānu̱vya̭caladvi̱rāja̭mannā̱dīṃ kṛ̱tvā ||"
         },
         {
           "number": 10,
           "printed_number": 10,
           "text": "वि॒राजा॑न्ना॒द्यान्न॑मत्ति॒ य ए॒वं वेद॑ ।।",
-          "source_section": 5
+          "source_section": 5,
+          "iast": "vi̱rājā̭nnā̱dyānna̭matti̱ ya e̱vaṃ veda̭ ||"
         },
         {
           "number": 11,
           "printed_number": 11,
           "text": "स यत्प॒शूननु॒ व्यच॑लद्रु॒द्रो भू॒त्वानु॒व्य॑चल॒दोष॑धीरन्ना॒दीः कृ॒त्वा ।।",
-          "source_section": 6
+          "source_section": 6,
+          "iast": "sa yatpa̱śūnanu̱ vyaca̭ladru̱dro bhū̱tvānu̱vya̭cala̱doṣa̭dhīrannā̱dīḥ kṛ̱tvā ||"
         },
         {
           "number": 12,
           "printed_number": 12,
           "text": "ओष॑धीभिरन्ना॒दीभि॒रन्न॑मत्ति॒ य ए॒वं वेद॑ ।।",
-          "source_section": 6
+          "source_section": 6,
+          "iast": "oṣa̭dhībhirannā̱dībhi̱ranna̭matti̱ ya e̱vaṃ veda̭ ||"
         },
         {
           "number": 13,
           "printed_number": 13,
           "text": "स यत्पि॒तॄननु॒ व्यच॑लद्य॒मो राजा॑ भू॒त्वानु॒व्य॑चलत्स्वधाका॒रम॑न्ना॒दं कृ॒त्वा ।।",
-          "source_section": 7
+          "source_section": 7,
+          "iast": "sa yatpi̱tṝnanu̱ vyaca̭ladya̱mo rājā̭ bhū̱tvānu̱vya̭calatsvadhākā̱rama̭nnā̱daṃ kṛ̱tvā ||"
         },
         {
           "number": 14,
           "printed_number": 14,
           "text": "स्व॑धाका॒रेणा॑न्ना॒देनान्न॑मत्ति॒ य ए॒वं वेद॑ ।।",
-          "source_section": 7
+          "source_section": 7,
+          "iast": "sva̭dhākā̱reṇā̭nnā̱denānna̭matti̱ ya e̱vaṃ veda̭ ||"
         },
         {
           "number": 15,
           "printed_number": 15,
           "text": "स यन्म॑नु॒ष्या॑३ननु॒ व्यच॑लद॒ग्निर्भू॒त्वानु॒व्य॑चलत्स्वाहाका॒रम॑न्ना॒दं कृ॒त्वा ।।",
-          "source_section": 8
+          "source_section": 8,
+          "iast": "sa yanma̭nu̱ṣyā̭3nanu̱ vyaca̭lada̱gnirbhū̱tvānu̱vya̭calatsvāhākā̱rama̭nnā̱daṃ kṛ̱tvā ||"
         },
         {
           "number": 16,
           "printed_number": 16,
           "text": "स्वा॑हाका॒रेणा॑न्ना॒देनान्न॑मत्ति॒ य ए॒वं वेद॑ ।।",
-          "source_section": 8
+          "source_section": 8,
+          "iast": "svā̭hākā̱reṇā̭nnā̱denānna̭matti̱ ya e̱vaṃ veda̭ ||"
         },
         {
           "number": 17,
           "printed_number": 17,
           "text": "स यदू॒र्ध्वां दिश॒मनु॒ व्यच॑ल॒द्बृह॒स्पति॑र्भू॒त्वानु॒व्य॑चलद्वषट्का॒रम॑न्ना॒दं कृ॒त्वा ।।",
-          "source_section": 9
+          "source_section": 9,
+          "iast": "sa yadū̱rdhvāṃ diśa̱manu̱ vyaca̭la̱dbṛha̱spati̭rbhū̱tvānu̱vya̭caladvaṣaṭkā̱rama̭nnā̱daṃ kṛ̱tvā ||"
         },
         {
           "number": 18,
           "printed_number": 18,
           "text": "व॑षट्का॒रेणा॑ण्ना॒देनान्न॑मत्ति॒ य ए॒वं वेद॑ ।।",
-          "source_section": 9
+          "source_section": 9,
+          "iast": "va̭ṣaṭkā̱reṇā̭ṇnā̱denānna̭matti̱ ya e̱vaṃ veda̭ ||"
         },
         {
           "number": 19,
           "printed_number": 19,
           "text": "स यद्दे॒वाननु॒ व्यच॑ल॒दीशा॑नो भू॒त्वानु॒व्य॑चलन्म॒न्युम॑न्ना॒दं कृ॒त्वा ।।",
-          "source_section": 10
+          "source_section": 10,
+          "iast": "sa yadde̱vānanu̱ vyaca̭la̱dīśā̭no bhū̱tvānu̱vya̭calanma̱nyuma̭nnā̱daṃ kṛ̱tvā ||"
         },
         {
           "number": 20,
           "printed_number": 20,
           "text": "म॒न्युना॑न्ना॒देनान्न॑मत्ति॒ य ए॒वं वेद॑ ।।",
-          "source_section": 10
+          "source_section": 10,
+          "iast": "ma̱nyunā̭nnā̱denānna̭matti̱ ya e̱vaṃ veda̭ ||"
         },
         {
           "number": 21,
           "printed_number": 21,
           "text": "स यत्प्र॒जा अनु॒ व्यच॑लत्प्र॒जाप॑तिर्भू॒त्वानु॒व्य॑चलत्प्रा॒णम॑न्ना॒दं कृ॒त्वा ।।",
-          "source_section": 11
+          "source_section": 11,
+          "iast": "sa yatpra̱jā anu̱ vyaca̭latpra̱jāpa̭tirbhū̱tvānu̱vya̭calatprā̱ṇama̭nnā̱daṃ kṛ̱tvā ||"
         },
         {
           "number": 22,
           "printed_number": 22,
           "text": "प्रा॒णेना॑न्ना॒देनान्न॑मत्ति॒ य ए॒वं वेद॑ ।।",
-          "source_section": 11
+          "source_section": 11,
+          "iast": "prā̱ṇenā̭nnā̱denānna̭matti̱ ya e̱vaṃ veda̭ ||"
         },
         {
           "number": 23,
           "printed_number": 23,
           "text": "स यत्सर्वा॑न्नन्तर्दे॒शाननु॒ व्यच॑लत्परमे॒ष्ठी भू॒त्वानु॒व्य॑चल॒द्ब्रह्मा॑न्ना॒दं कृ॒त्वा ।।",
-          "source_section": 12
+          "source_section": 12,
+          "iast": "sa yatsarvā̭nnantarde̱śānanu̱ vyaca̭latparame̱ṣṭhī bhū̱tvānu̱vya̭cala̱dbrahmā̭nnā̱daṃ kṛ̱tvā ||"
         },
         {
           "number": 24,
           "printed_number": 24,
           "text": "ब्रह्म॑णान्ना॒देनान्न॑मत्ति॒ य ए॒वं वेद॑ ।।",
-          "source_section": 12
+          "source_section": 12,
+          "iast": "brahma̭ṇānnā̱denānna̭matti̱ ya e̱vaṃ veda̭ ||"
         }
       ]
     },
@@ -1150,47 +1339,56 @@
         {
           "number": 1,
           "printed_number": 1,
-          "text": "तस्य॒ व्रात्य॑स्य ।।"
+          "text": "तस्य॒ व्रात्य॑स्य ।।",
+          "iast": "tasya̱ vrātya̭sya ||"
         },
         {
           "number": 2,
           "printed_number": 2,
-          "text": "स॒प्त प्रा॒णाः स॒प्तापा॒नाः स॒प्त व्या॒नाः ।।"
+          "text": "स॒प्त प्रा॒णाः स॒प्तापा॒नाः स॒प्त व्या॒नाः ।।",
+          "iast": "sa̱pta prā̱ṇāḥ sa̱ptāpā̱nāḥ sa̱pta vyā̱nāḥ ||"
         },
         {
           "number": 3,
           "printed_number": 3,
-          "text": "तस्य॒ व्रात्य॑स्य।\nयो ऽस्य॑ प्रथ॒मः प्रा॒ण ऊ॒र्ध्वो नामा॒यं सो अ॒ग्निः ।।"
+          "text": "तस्य॒ व्रात्य॑स्य।\nयो ऽस्य॑ प्रथ॒मः प्रा॒ण ऊ॒र्ध्वो नामा॒यं सो अ॒ग्निः ।।",
+          "iast": "tasya̱ vrātya̭sya|\nyo 'sya̭ pratha̱maḥ prā̱ṇa ū̱rdhvo nāmā̱yaṃ so a̱gniḥ ||"
         },
         {
           "number": 4,
           "printed_number": 4,
-          "text": "तस्य॒ व्रात्य॑स्य।\nयो ऽस्य॑ द्वि॒तीयः॑ प्रा॒णः प्रौढो॒ नामा॒सौ स आ॑दि॒त्यः ।।"
+          "text": "तस्य॒ व्रात्य॑स्य।\nयो ऽस्य॑ द्वि॒तीयः॑ प्रा॒णः प्रौढो॒ नामा॒सौ स आ॑दि॒त्यः ।।",
+          "iast": "tasya̱ vrātya̭sya|\nyo 'sya̭ dvi̱tīya̭ḥ prā̱ṇaḥ prauḍho̱ nāmā̱sau sa ā̭di̱tyaḥ ||"
         },
         {
           "number": 5,
           "printed_number": 5,
-          "text": "तस्य॒ व्रात्य॑स्य।\nयो ऽस्य॑ तृ॒तीयः॑ प्रा॒णो॑३ ऽभ्यू॑ढो॒ नामा॒सौ स च॒न्द्रमाः॑ ।।"
+          "text": "तस्य॒ व्रात्य॑स्य।\nयो ऽस्य॑ तृ॒तीयः॑ प्रा॒णो॑३ ऽभ्यू॑ढो॒ नामा॒सौ स च॒न्द्रमाः॑ ।।",
+          "iast": "tasya̱ vrātya̭sya|\nyo 'sya̭ tṛ̱tīya̭ḥ prā̱ṇo̭3 'bhyṷ̄ḍho̱ nāmā̱sau sa ca̱ndramā̭ḥ ||"
         },
         {
           "number": 6,
           "printed_number": 6,
-          "text": "तस्य॒ व्रात्य॑स्य।\nयो ऽस्य॑ चतु॒र्थह्प्रा॒णो वि॒भूर्नामा॒यं स पव॑मानः ।।"
+          "text": "तस्य॒ व्रात्य॑स्य।\nयो ऽस्य॑ चतु॒र्थह्प्रा॒णो वि॒भूर्नामा॒यं स पव॑मानः ।।",
+          "iast": "tasya̱ vrātya̭sya|\nyo 'sya̭ catu̱rthahprā̱ṇo vi̱bhūrnāmā̱yaṃ sa pava̭mānaḥ ||"
         },
         {
           "number": 7,
           "printed_number": 7,
-          "text": "तस्य॒ व्रात्य॑स्य।\nयो ऽस्य॑ पञ्च॒मः प्रा॒णो योनि॒र्नाम॒ ता इ॒मा आपः॑ ।।"
+          "text": "तस्य॒ व्रात्य॑स्य।\nयो ऽस्य॑ पञ्च॒मः प्रा॒णो योनि॒र्नाम॒ ता इ॒मा आपः॑ ।।",
+          "iast": "tasya̱ vrātya̭sya|\nyo 'sya̭ pañca̱maḥ prā̱ṇo yoni̱rnāma̱ tā i̱mā āpa̭ḥ ||"
         },
         {
           "number": 8,
           "printed_number": 8,
-          "text": "तस्य॒ व्रात्य॑स्य।\nयो ऽस्य॑ ष॒ष्ठः प्रा॒णः प्रि॒यो नाम॒ त इ॒मे प॒शवः॑ ।।"
+          "text": "तस्य॒ व्रात्य॑स्य।\nयो ऽस्य॑ ष॒ष्ठः प्रा॒णः प्रि॒यो नाम॒ त इ॒मे प॒शवः॑ ।।",
+          "iast": "tasya̱ vrātya̭sya|\nyo 'sya̭ ṣa̱ṣṭhaḥ prā̱ṇaḥ pri̱yo nāma̱ ta i̱me pa̱śava̭ḥ ||"
         },
         {
           "number": 9,
           "printed_number": 9,
-          "text": "तस्य॒ व्रात्य॑स्य।\nयो ऽस्य॑ सप्त॒मः प्रा॒णो ऽप॑रिमितो॒ नाम॒ ता प्र॒जाः ।।"
+          "text": "तस्य॒ व्रात्य॑स्य।\nयो ऽस्य॑ सप्त॒मः प्रा॒णो ऽप॑रिमितो॒ नाम॒ ता प्र॒जाः ।।",
+          "iast": "tasya̱ vrātya̭sya|\nyo 'sya̭ sapta̱maḥ prā̱ṇo 'pa̭rimito̱ nāma̱ tā pra̱jāḥ ||"
         }
       ]
     },
@@ -1200,37 +1398,44 @@
         {
           "number": 1,
           "printed_number": 1,
-          "text": "तस्य॒ व्रात्य॑स्य।\nयो ऽस्य॑ प्रथ॒मो ऽपा॒नः सा पौ॑र्णमा॒सी ।।"
+          "text": "तस्य॒ व्रात्य॑स्य।\nयो ऽस्य॑ प्रथ॒मो ऽपा॒नः सा पौ॑र्णमा॒सी ।।",
+          "iast": "tasya̱ vrātya̭sya|\nyo 'sya̭ pratha̱mo 'pā̱naḥ sā paṷrṇamā̱sī ||"
         },
         {
           "number": 2,
           "printed_number": null,
-          "text": "तस्य॒ व्रात्य॑स्य।\nयो ऽस्य॑ द्वि॒तीयो॑ ऽपा॒नः साष्ट॑का।"
+          "text": "तस्य॒ व्रात्य॑स्य।\nयो ऽस्य॑ द्वि॒तीयो॑ ऽपा॒नः साष्ट॑का।",
+          "iast": "tasya̱ vrātya̭sya|\nyo 'sya̭ dvi̱tīyo̭ 'pā̱naḥ sāṣṭa̭kā|"
         },
         {
           "number": 3,
           "printed_number": 3,
-          "text": "तस्य॒ व्रात्य॑स्य।\nयो ऽस्य॑ तृ॒तीयो॑ ऽपा॒नः सामा॑वा॒स्या॑ ।।"
+          "text": "तस्य॒ व्रात्य॑स्य।\nयो ऽस्य॑ तृ॒तीयो॑ ऽपा॒नः सामा॑वा॒स्या॑ ।।",
+          "iast": "tasya̱ vrātya̭sya|\nyo 'sya̭ tṛ̱tīyo̭ 'pā̱naḥ sāmā̭vā̱syā̭ ||"
         },
         {
           "number": 4,
           "printed_number": 4,
-          "text": "तस्य॒ व्रात्य॑स्य।\nयो ऽस्य॑ चतु॒र्थो ऽपा॒नः सा श्र॒द्धा ।।"
+          "text": "तस्य॒ व्रात्य॑स्य।\nयो ऽस्य॑ चतु॒र्थो ऽपा॒नः सा श्र॒द्धा ।।",
+          "iast": "tasya̱ vrātya̭sya|\nyo 'sya̭ catu̱rtho 'pā̱naḥ sā śra̱ddhā ||"
         },
         {
           "number": 5,
           "printed_number": 5,
-          "text": "तस्य॒ व्रात्य॑स्य।\nयो ऽस्य॑ पञ्च॒मो ऽपा॒नः सा दी॒क्षा ।।"
+          "text": "तस्य॒ व्रात्य॑स्य।\nयो ऽस्य॑ पञ्च॒मो ऽपा॒नः सा दी॒क्षा ।।",
+          "iast": "tasya̱ vrātya̭sya|\nyo 'sya̭ pañca̱mo 'pā̱naḥ sā dī̱kṣā ||"
         },
         {
           "number": 6,
           "printed_number": 6,
-          "text": "तस्य॒ व्रात्य॑स्य।\nयो ऽस्य॑ ष॒ष्टो ऽपा॒नः स य॒ज्ञः ।।"
+          "text": "तस्य॒ व्रात्य॑स्य।\nयो ऽस्य॑ ष॒ष्टो ऽपा॒नः स य॒ज्ञः ।।",
+          "iast": "tasya̱ vrātya̭sya|\nyo 'sya̭ ṣa̱ṣṭo 'pā̱naḥ sa ya̱jñaḥ ||"
         },
         {
           "number": 7,
           "printed_number": 7,
-          "text": "तस्य॒ व्रात्य॑स्य।\nयो ऽस्य॑ सप्त॒मो ऽपा॒नस्ता इ॒मा दक्षि॑णाः ।।"
+          "text": "तस्य॒ व्रात्य॑स्य।\nयो ऽस्य॑ सप्त॒मो ऽपा॒नस्ता इ॒मा दक्षि॑णाः ।।",
+          "iast": "tasya̱ vrātya̭sya|\nyo 'sya̭ sapta̱mo 'pā̱nastā i̱mā dakṣi̭ṇāḥ ||"
         }
       ]
     },
@@ -1240,52 +1445,62 @@
         {
           "number": 1,
           "printed_number": 1,
-          "text": "तस्य॒ व्रात्य॑स्य।\nयो ऽस्य॑ प्रथ॒मो व्या॒नः सेयं भूमिः॑ ।।"
+          "text": "तस्य॒ व्रात्य॑स्य।\nयो ऽस्य॑ प्रथ॒मो व्या॒नः सेयं भूमिः॑ ।।",
+          "iast": "tasya̱ vrātya̭sya|\nyo 'sya̭ pratha̱mo vyā̱naḥ seyaṃ bhūmi̭ḥ ||"
         },
         {
           "number": 2,
           "printed_number": 2,
-          "text": "तस्य॒ व्रात्य॑स्य।\nयो ऽस्य॑ द्वि॒तीयो॑ व्या॒नस्तद॒न्तरि॑क्षम् ।।"
+          "text": "तस्य॒ व्रात्य॑स्य।\nयो ऽस्य॑ द्वि॒तीयो॑ व्या॒नस्तद॒न्तरि॑क्षम् ।।",
+          "iast": "tasya̱ vrātya̭sya|\nyo 'sya̭ dvi̱tīyo̭ vyā̱nastada̱ntari̭kṣam ||"
         },
         {
           "number": 3,
           "printed_number": 3,
-          "text": "तस्य॒ व्रात्य॑स्य।\nयो ऽस्य॑ तृ॒तीयो॑ व्या॒नः सा द्यौः ।।"
+          "text": "तस्य॒ व्रात्य॑स्य।\nयो ऽस्य॑ तृ॒तीयो॑ व्या॒नः सा द्यौः ।।",
+          "iast": "tasya̱ vrātya̭sya|\nyo 'sya̭ tṛ̱tīyo̭ vyā̱naḥ sā dyauḥ ||"
         },
         {
           "number": 4,
           "printed_number": 4,
-          "text": "तस्य॒ व्रात्य॑स्य।\nयो ऽस्य॑ चतु॒र्थो व्या॒नस्तानि॒ नक्ष॑त्राणि ।।"
+          "text": "तस्य॒ व्रात्य॑स्य।\nयो ऽस्य॑ चतु॒र्थो व्या॒नस्तानि॒ नक्ष॑त्राणि ।।",
+          "iast": "tasya̱ vrātya̭sya|\nyo 'sya̭ catu̱rtho vyā̱nastāni̱ nakṣa̭trāṇi ||"
         },
         {
           "number": 5,
           "printed_number": 5,
-          "text": "तस्य॒ व्रात्य॑स्य।\nयो ऽस्य॑ पञ्च॒मो व्या॒नस्त ऋ॒तवः॑ ।।"
+          "text": "तस्य॒ व्रात्य॑स्य।\nयो ऽस्य॑ पञ्च॒मो व्या॒नस्त ऋ॒तवः॑ ।।",
+          "iast": "tasya̱ vrātya̭sya|\nyo 'sya̭ pañca̱mo vyā̱nasta ṛ̱tava̭ḥ ||"
         },
         {
           "number": 6,
           "printed_number": 6,
-          "text": "तस्य॒ व्रात्य॑स्य।\nयो ऽस्य॑ ष॒ष्ठो व्या॒नस्त आ॑र्त॒वाः ।।"
+          "text": "तस्य॒ व्रात्य॑स्य।\nयो ऽस्य॑ ष॒ष्ठो व्या॒नस्त आ॑र्त॒वाः ।।",
+          "iast": "tasya̱ vrātya̭sya|\nyo 'sya̭ ṣa̱ṣṭho vyā̱nasta ā̭rta̱vāḥ ||"
         },
         {
           "number": 7,
           "printed_number": 7,
-          "text": "तस्य॒ व्रात्य॑स्य।\nयो ऽस्य॑ सप्त॒मो व्या॒नः स सं॑वत्स॒रः ।।"
+          "text": "तस्य॒ व्रात्य॑स्य।\nयो ऽस्य॑ सप्त॒मो व्या॒नः स सं॑वत्स॒रः ।।",
+          "iast": "tasya̱ vrātya̭sya|\nyo 'sya̭ sapta̱mo vyā̱naḥ sa sa̭ṃvatsa̱raḥ ||"
         },
         {
           "number": 8,
           "printed_number": 8,
-          "text": "तस्य॒ व्रात्य॑स्य।\nस॑मा॒नमर्थं॒ परि॑ यन्ति दे॒वाः सं॑वत्स॒रं वा ए॒तदृ॒तवो॑ ऽनु॒परि॑यन्ति॒ व्रात्यं॑ च ।।"
+          "text": "तस्य॒ व्रात्य॑स्य।\nस॑मा॒नमर्थं॒ परि॑ यन्ति दे॒वाः सं॑वत्स॒रं वा ए॒तदृ॒तवो॑ ऽनु॒परि॑यन्ति॒ व्रात्यं॑ च ।।",
+          "iast": "tasya̱ vrātya̭sya|\nsa̭mā̱namartha̱ṃ pari̭ yanti de̱vāḥ sa̭ṃvatsa̱raṃ vā e̱tadṛ̱tavo̭ 'nu̱pari̭yanti̱ vrātya̭ṃ ca ||"
         },
         {
           "number": 9,
           "printed_number": 9,
-          "text": "तस्य॒ व्रात्य॑स्य।\nयदा॑दि॒त्यम॑भिसंवि॒शन्त्य॑मावा॒स्यां॑ चै॒व पौ॑र्णमा॒सीं च॑ ।।"
+          "text": "तस्य॒ व्रात्य॑स्य।\nयदा॑दि॒त्यम॑भिसंवि॒शन्त्य॑मावा॒स्यां॑ चै॒व पौ॑र्णमा॒सीं च॑ ।।",
+          "iast": "tasya̱ vrātya̭sya|\nyadā̭di̱tyama̭bhisaṃvi̱śantya̭māvā̱syā̭ṃ cai̱va paṷrṇamā̱sīṃ ca̭ ||"
         },
         {
           "number": 10,
           "printed_number": 10,
-          "text": "तस्य॒ व्रात्य॑स्य।\nएकं॒ तदे॑षाममृत॒त्वमित्याहु॑तिरे॒व ।।"
+          "text": "तस्य॒ व्रात्य॑स्य।\nएकं॒ तदे॑षाममृत॒त्वमित्याहु॑तिरे॒व ।।",
+          "iast": "tasya̱ vrātya̭sya|\neka̱ṃ tadḙṣāmamṛta̱tvamityāhṷtire̱va ||"
         }
       ]
     },
@@ -1295,27 +1510,32 @@
         {
           "number": 1,
           "printed_number": 1,
-          "text": "तस्य॒ व्रात्य॑स्य ।।"
+          "text": "तस्य॒ व्रात्य॑स्य ।।",
+          "iast": "tasya̱ vrātya̭sya ||"
         },
         {
           "number": 2,
           "printed_number": 2,
-          "text": "यद॑स्य॒ दक्षि॑ण॒मक्ष्य॒सौ स आ॑दि॒त्यो यद॑स्य स॒व्यमक्ष्य॒सौ स च॒न्द्रमाः॑ ।।"
+          "text": "यद॑स्य॒ दक्षि॑ण॒मक्ष्य॒सौ स आ॑दि॒त्यो यद॑स्य स॒व्यमक्ष्य॒सौ स च॒न्द्रमाः॑ ।।",
+          "iast": "yada̭sya̱ dakṣi̭ṇa̱makṣya̱sau sa ā̭di̱tyo yada̭sya sa̱vyamakṣya̱sau sa ca̱ndramā̭ḥ ||"
         },
         {
           "number": 3,
           "printed_number": 3,
-          "text": "यो ऽस्य॒ दक्षि॑णः॒ कर्णो॒ ऽयं सो अ॒ग्निर्यो ऽस्य॑ स॒व्यः कर्णो॒ ऽयं स पव॑मानः ।।"
+          "text": "यो ऽस्य॒ दक्षि॑णः॒ कर्णो॒ ऽयं सो अ॒ग्निर्यो ऽस्य॑ स॒व्यः कर्णो॒ ऽयं स पव॑मानः ।।",
+          "iast": "yo 'sya̱ dakṣi̭ṇa̱ḥ karṇo̱ 'yaṃ so a̱gniryo 'sya̭ sa̱vyaḥ karṇo̱ 'yaṃ sa pava̭mānaḥ ||"
         },
         {
           "number": 4,
           "printed_number": 4,
-          "text": "अ॑होरा॒त्रे नासि॑के॒ दिति॒श्चादि॑तिश्च शीर्षकपा॒ले सं॑वत्स॒रः शिरः॑ ।।"
+          "text": "अ॑होरा॒त्रे नासि॑के॒ दिति॒श्चादि॑तिश्च शीर्षकपा॒ले सं॑वत्स॒रः शिरः॑ ।।",
+          "iast": "a̭horā̱tre nāsi̭ke̱ diti̱ścādi̭tiśca śīrṣakapā̱le sa̭ṃvatsa̱raḥ śira̭ḥ ||"
         },
         {
           "number": 5,
           "printed_number": 5,
-          "text": "अह्ना॑ प्र॒त्यङ्व्रात्यो॒ रात्र्या॒ प्राङ्नमो॒ व्रात्या॑य ।।"
+          "text": "अह्ना॑ प्र॒त्यङ्व्रात्यो॒ रात्र्या॒ प्राङ्नमो॒ व्रात्या॑य ।।",
+          "iast": "ahnā̭ pra̱tyaṅvrātyo̱ rātryā̱ prāṅnamo̱ vrātyā̭ya ||"
         }
       ]
     }

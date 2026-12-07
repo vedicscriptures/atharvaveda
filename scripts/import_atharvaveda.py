@@ -115,6 +115,19 @@ def main():
     directory.mkdir(exist_ok=True)
     for book in books:
         path = directory / f"{book['number']:02d}.json"
+        if path.exists():
+            previous = json.loads(path.read_text(encoding="utf-8"))
+            fresh = {(h["number"], m["number"]): m for h in book["suktas"] for m in h["mantras"]}
+            for hymn in previous["suktas"]:
+                for verse in hymn["mantras"]:
+                    key = hymn["number"], verse["number"]
+                    if fresh.get(key, {}).get("text") != verse["text"]:
+                        if "translations" in verse:
+                            raise ValueError(f"Review translations for changed mantra {book['number']}.{key[0]}.{key[1]}")
+                        continue
+                    for field in ("iast", "translations"):
+                        if field in verse:
+                            fresh[key][field] = verse[field]
         path.write_text(json.dumps(book, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
 
 

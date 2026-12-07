@@ -14,6 +14,8 @@ The [Kaggle dataset](https://www.kaggle.com/datasets/ptprashanttripathi/atharvav
 
 ## Source and license
 
+Every numbered mantra has an `iast` transliteration of the accented Sanskrit. The four mantras in 1.1 also have `translations.hi` and `translations.en`. The Hindi field transcribes the printed *bhāṣārtha* of the first hymn in Kshemkarandas Trivedi’s *Atharvaveda Bhashyam*, kanda 1 (1912, printed pp. 1–6) and the English field transcribes William Dwight Whitney’s *Atharva-Veda Saṃhitā*, edited by Charles Rockwell Lanman (1905, vol. I, printed pp. 1–2). The translations are public-domain historical texts. Transcription joins print lines and normalizes spacing and punctuation. Trivedi’s Sanskrit word glosses and alternative interpretations are included. The two translations reflect their respective authors’ readings. [Trivedi scan](https://archive.org/details/AtharvaVedaBhashyamTrivediKshemakarandas) · [Whitney–Lanman scan](https://archive.org/details/atharvavedasamhi01whituoft)
+
 The Sanskrit text is credited to Sanskrit Wikisource contributors and redistributed under [Creative Commons Attribution-ShareAlike 4.0 International](https://creativecommons.org/licenses/by-sa/4.0/). The [accented transcription, revision 339066](https://sa.wikisource.org/w/index.php?oldid=339066), supplies the text and hymn headings. The [Atharvaveda catalogue](https://sa.wikisource.org/w/index.php?oldid=323811) identifies the Shaunaka recension.
 
 ## Numbering
@@ -27,3 +29,7 @@ The import removes ancillary numbering and typesetting labels and moves terminal
 ## Reproduce the data
 
 Run `python3 scripts/import_atharvaveda.py` with Python 3.9 or later and an internet connection. The importer checks the pinned source revision and its SHA-256 digest. It writes one JSON file per kanda in [editions/shaunaka/kandas](editions/shaunaka/kandas). The website reads these files during its Pages build.
+
+## Regenerating IAST
+
+The `iast` field gives the Roman reading of each numbered Sanskrit passage. After importing Sanskrit, run `python scripts/update_iast.py ../atharvaveda` from a sibling website checkout with `indic-transliteration==2.3.110` installed. Add `--check` to verify every field against its source. [Generator and conventions](https://github.com/vedicscriptures/vedicscriptures.github.io#languages-and-translation-editions)
