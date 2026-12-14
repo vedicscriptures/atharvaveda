@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 6,
+        "sukta": 34,
+        "mantra": 5,
+        "printed_number": 5
+    },
     "number": 5,
     "printed_number": 5,
     "text": "यो अ॒स्य पा॒रे रज॑सः शु॒क्रो अ॒ग्निरजा॑यत।\nस नः॑ पर्ष॒दति॒ द्विषः॑ ।।",

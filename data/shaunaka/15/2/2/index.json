@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 15,
+        "sukta": 2,
+        "mantra": 2,
+        "printed_number": 2
+    },
     "number": 2,
     "printed_number": 2,
     "text": "तं बृ॒हच्च॑ रथंत॒रं चा॑दि॒त्याश्च॒ विश्वे॑ च दे॒वा अ॑नु॒व्य॑चलन् ।।",

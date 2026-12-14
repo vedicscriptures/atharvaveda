@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 6,
+        "sukta": 131,
+        "mantra": 2,
+        "printed_number": 2
+    },
     "number": 2,
     "printed_number": 2,
     "text": "अनु॑मते ऽन्वि॒दं म॑न्य॒स्वाकु॑ते॒ समि॒दं नमः॑।\nदेवाः॒ प्र हि॑णुत स्म॒रम॒सौ मामनु॑ शोचतु ।।",

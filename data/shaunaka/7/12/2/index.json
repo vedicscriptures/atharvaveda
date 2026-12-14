@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 7,
+        "sukta": 12,
+        "mantra": 2,
+        "printed_number": 2
+    },
     "number": 2,
     "printed_number": 2,
     "text": "वि॒द्म ते॑ सभे॒ नाम॑ न॒रिष्टा॒ नाम॒ वा अ॑सि।\nये ते॒ के च॑ सभा॒सद॑स्ते मे सन्तु॒ सवा॑चसः ।।",

@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 9,
+        "sukta": 2,
+        "mantra": 22,
+        "printed_number": 22
+    },
     "number": 22,
     "printed_number": 22,
     "text": "याव॑ती॒र्भृङ्गा॑ ज॒त्वः॑ कु॒रूर॑वो॒ याव॑ती॒र्वघा॑ वृक्षस॒र्प्यो॑ बभू॒वुः।\nतत॒स्त्वम॑सि॒ ज्याया॑न्वि॒श्वहा॑ म॒हांस्तस्मै॑ ते काम॒ नम॒ इत्कृ॑णोमि ।।",

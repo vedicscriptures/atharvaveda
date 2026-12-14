@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 18,
+        "sukta": 4,
+        "mantra": 28,
+        "printed_number": 28
+    },
     "number": 28,
     "printed_number": 28,
     "text": "द्र॒प्सश्च॑स्कन्द पृथि॒वीमनु॒ द्यामि॒मं च॒ योनि॒मनु॒ यश्च॒ पूर्वः॑।\nस॑मा॒नं योनि॒मनु॑ स॒म्चर॑न्तं द्र॒प्सम्जु॑हो॒म्यनु॑ स॒प्त होत्राः॑ ।।",

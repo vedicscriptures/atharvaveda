@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 11,
+        "sukta": 2,
+        "mantra": 23,
+        "printed_number": null
+    },
     "number": 23,
     "printed_number": null,
     "text": "यो॒ ऽन्तरि॑क्षे॒ तिष्ठ॑ति॒ विष्ट॑भि॒तो ऽय॑ज्वनः प्रमृ॒णन्दे॑वपी॒यून्।\nतस्मै॒ नमो॑ द॒शभिः॒ शक्व॑रीभिः ।।",

@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 2,
+        "sukta": 8,
+        "mantra": 3,
+        "printed_number": 3
+    },
     "number": 3,
     "printed_number": 3,
     "text": "ब॒भ्रोरर्जु॑नकाण्डस्य॒ यव॑स्य ते पला॒ल्या तिल॑स्य तिलपि॒ञ्ज्या।\nवी॒रुत्क्षे॑त्रिय॒नाश॒न्यप॑ क्षेत्रि॒यमु॑छतु ।।",

@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 12,
+        "sukta": 2,
+        "mantra": 36,
+        "printed_number": 36
+    },
     "number": 36,
     "printed_number": 36,
     "text": "यत्कृ॒षते॒ यद्व॑नुते॒ यच्च॑ व॒स्नेन॑ वि॒न्दते॑।\nसर्वं॒ मर्त्य॑स्य॒ तन्नास्ति॑ क्र॒व्याच्चेदनि॑राहितः ।।",

@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 5,
+        "sukta": 23,
+        "mantra": 2,
+        "printed_number": 2
+    },
     "number": 2,
     "printed_number": 2,
     "text": "अ॒स्येन्द्र॑ कुमा॒रस्य॒ क्रिमी॑न्धनपते जहि।\nह॒ता विश्वा॒ अरा॑तय उ॒ग्रेण॒ वच॑सा॒ मम॑ ।।",

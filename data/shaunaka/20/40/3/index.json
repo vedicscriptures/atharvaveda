@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 20,
+        "sukta": 40,
+        "mantra": 3,
+        "printed_number": 3
+    },
     "number": 3,
     "printed_number": 3,
     "text": "आदह॑ स्व॒धामनु॒ पुन॑र्गर्भ॒त्वमे॑रि॒रे।\nदधा॑ना॒ नाम॑ य॒ज्ञिय॑म् ।।",

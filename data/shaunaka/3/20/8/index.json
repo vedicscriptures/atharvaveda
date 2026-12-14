@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 3,
+        "sukta": 20,
+        "mantra": 8,
+        "printed_number": 8
+    },
     "number": 8,
     "printed_number": 8,
     "text": "वाज॑स्य॒ नु प्र॑स॒वे सं ब॑भूविमे॒मा च॒ विश्वा॒ भुव॑नानि अ॒न्तः।\nउ॒तादि॑त्सन्तं दापयतु प्रजा॒नन्र॒यिं च॑ नः॒ सर्व॑वीरं॒ नि य॑छ ।।",

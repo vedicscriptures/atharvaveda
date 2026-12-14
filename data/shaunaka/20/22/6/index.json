@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 20,
+        "sukta": 22,
+        "mantra": 6,
+        "printed_number": 6
+    },
     "number": 6,
     "printed_number": 6,
     "text": "इन्द्रा॑य॒ गाव॑ आ॒शिरं॑ दुदु॒ह्रे व॒ज्रिणे॒ मधु॑।\nयत्सी॑मुपह्व॒रे वि॒दत् ।।",

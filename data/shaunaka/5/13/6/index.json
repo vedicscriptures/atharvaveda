@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 5,
+        "sukta": 13,
+        "mantra": 6,
+        "printed_number": 6
+    },
     "number": 6,
     "printed_number": 6,
     "text": "अ॑सि॒तस्य॑ तैमा॒तस्य॑ ब॒भ्रोरपो॑दकस्य च।\nसा॑त्रासा॒हस्या॒हं म॒न्योरव॒ ज्यामि॑व॒ धन्व॑नो॒ वि मु॑ञ्चामि॒ रथाँ॑ इव ।।",

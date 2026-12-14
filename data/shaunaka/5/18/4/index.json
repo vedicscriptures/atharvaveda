@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 5,
+        "sukta": 18,
+        "mantra": 4,
+        "printed_number": 4
+    },
     "number": 4,
     "printed_number": 4,
     "text": "निर्वै क्ष॒त्रं नय॑ति हन्ति॒ वर्चो॒ ऽग्निरि॒वार॑ब्धो॒ वि दु॑नोति॒ सर्व॑म्।\nयो ब्रा॑ह्म॒णं मन्य॑ते॒ अन्न॑मे॒व स वि॒षस्य॑ पिबति तैमा॒तस्य॑ ।।",

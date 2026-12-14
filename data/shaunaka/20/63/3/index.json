@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 20,
+        "sukta": 63,
+        "mantra": 3,
+        "printed_number": 3
+    },
     "number": 3,
     "printed_number": 3,
     "text": "प्र॒त्यञ्च॑म॒र्कम॑नयं॒ छची॑भि॒रादित्स्व॒धामि॑षि॒रां पर्य॑पश्यन्।\nअ॒या वाजं॑ दे॒वहि॑तं सनेम॒ मदे॑म श॒तहि॑माः सु॒वीराः॑ ।।",

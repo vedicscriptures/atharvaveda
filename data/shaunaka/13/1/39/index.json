@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 13,
+        "sukta": 1,
+        "mantra": 39,
+        "printed_number": 39
+    },
     "number": 39,
     "printed_number": 39,
     "text": "अ॒मुत्र॒ सन्नि॒ह वे॑त्थे॒तः संस्तानि॑ पश्यसि।\nइ॒तः प॑श्यन्ति रोच॒नं दि॒वि सूर्यं॑ विप॒श्चित॑म् ।।",

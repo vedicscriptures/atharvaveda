@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 8,
+        "sukta": 2,
+        "mantra": 24,
+        "printed_number": 24
+    },
     "number": 24,
     "printed_number": 24,
     "text": "सो ऽरि॑ष्ट॒ न म॑रिष्यसि॒ न म॑रिष्यसि॒ मा बि॑भेः।\nन वै तत्र॑ म्रियन्ते॒ नो य॑न्ति अध॒मं तमः॑ ।।",

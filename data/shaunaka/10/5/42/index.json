@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 10,
+        "sukta": 5,
+        "mantra": 42,
+        "printed_number": 42
+    },
     "number": 42,
     "printed_number": 42,
     "text": "यम्व॒यं मृ॒गया॑महे॒ तं व॒धै स्तृ॑णवामहै।\nव्यात्ते॑ परमे॒ष्ठिनो॒ ब्रह्म॒णापी॑पदाम॒ तम् ।।",

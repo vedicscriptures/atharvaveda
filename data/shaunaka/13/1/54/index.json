@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 13,
+        "sukta": 1,
+        "mantra": 54,
+        "printed_number": 54
+    },
     "number": 54,
     "printed_number": 54,
     "text": "गी॒र्भिरू॒र्ध्वान्क॑ल्पयि॒त्वा रोहि॑तो॒ भूमि॑मब्रवीत्।\nत्वयी॒दं सर्वं॑ जायतां॒ यद्भू॒तं यच्च॑ भा॒व्य॑म् ।।",

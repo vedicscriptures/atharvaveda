@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 10,
+        "sukta": 9,
+        "mantra": 22,
+        "printed_number": 22
+    },
     "number": 22,
     "printed_number": 22,
     "text": "यत्ते॒ पुछं॒ ये ते॒ बाला॒ यदूधो॒ ये च॑ ते॒ स्तनाः॑।\nआ॒मिक्षां॑ दुह्रतां दा॒त्रे क्षी॒रं स॒र्पिरथो॒ मधु॑ ।।",

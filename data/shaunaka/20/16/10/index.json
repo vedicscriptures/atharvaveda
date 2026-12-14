@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 20,
+        "sukta": 16,
+        "mantra": 10,
+        "printed_number": 10
+    },
     "number": 10,
     "printed_number": 10,
     "text": "हि॒मेव॑ प॒र्णा मु॑षि॒ता वना॑नि॒ बृह॒स्पति॑नाकृपयद्व॒लो गाः।\nअ॑नानुकृ॒त्यम॑पु॒नश्च॑कार॒ यात्सूर्या॒मासा॑ मि॒थ उ॒च्चरा॑तः ।।",

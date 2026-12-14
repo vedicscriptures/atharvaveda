@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 13,
+        "sukta": 1,
+        "mantra": 31,
+        "printed_number": 31
+    },
     "number": 31,
     "printed_number": 31,
     "text": "अग्ने॑ स॒पत्ना॒नध॑रान्पादया॒स्मद्व्य॒थया॑ सजा॒तमु॒त्पिपा॑नं बृहस्पते।\nइन्द्रा॑ग्नी॒ मित्रा॑वरुणा॒वध॑रे पद्यन्ता॒मप्र॑तिमन्यूयमानाः ।।",

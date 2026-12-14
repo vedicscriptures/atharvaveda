@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 5,
+        "sukta": 30,
+        "mantra": 14,
+        "printed_number": 14
+    },
     "number": 14,
     "printed_number": 14,
     "text": "प्रा॒णेना॑ग्ने॒ चक्षु॑षा॒ सं सृ॑जे॒मं समी॑रय त॒न्वा॑३ सं बले॑न।\nवेत्था॒मृत॑स्य॒ मा नु गा॒न्मा नु भूमि॑गृहो भुवत् ।।",

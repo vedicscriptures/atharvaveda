@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 18,
+        "sukta": 2,
+        "mantra": 7,
+        "printed_number": 7
+    },
     "number": 7,
     "printed_number": 7,
     "text": "सूर्यं॒ चक्षु॑षा गछ॒ वात॑मा॒त्मना॒ दिवं॑ च॒ गछ॑ पृथि॒वीं च॒ धर्म॑भिः।\nअ॒पो वा॑ गछ॒ यदि॒ तत्र॑ ते हि॒तमोष॑धीषु॒ प्रति॑ तिष्ठा॒ शरी॑रैः ।।",

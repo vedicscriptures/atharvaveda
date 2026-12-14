@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 9,
+        "sukta": 10,
+        "mantra": 16,
+        "printed_number": 16
+    },
     "number": 16,
     "printed_number": 16,
     "text": "अपा॒ङ्प्राङे॑ति स्व॒धया॑ गृभी॒तो ऽम॑र्त्यो॒ मर्त्ये॑ना॒ सयो॑निः।\nता शश्व॑न्ता विषू॒चीना॑ वि॒यन्ता॒ न्य॒न्यं चि॒क्युर्न नि चि॑क्युर॒न्यम् ।।",

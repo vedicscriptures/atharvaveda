@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 13,
+        "sukta": 1,
+        "mantra": 14,
+        "printed_number": 14
+    },
     "number": 14,
     "printed_number": 14,
     "text": "रोहि॑तो य॒ज्ञं व्य॑दधाद्वि॒श्वक॑र्मणे॒ तस्मा॒त्तेजां॒स्युप॑ मे॒मान्यागुः॑।\nवो॒चेयं॑ ते॒ नाभिं॒ भुव॑न॒स्याधि॑ म॒ज्मनि॑ ।।",

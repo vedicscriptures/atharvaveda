@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 11,
+        "sukta": 10,
+        "mantra": 6,
+        "printed_number": null
+    },
     "number": 6,
     "printed_number": null,
     "text": "शि॑तिप॒दी सं द्य॑तु शर॒व्ये॒यं चतु॑ष्पदी।\nकृत्ये॒ ऽमित्रे॑भ्यो भव॒ त्रिष॑न्धेः स॒ह सेन॑या ।।",

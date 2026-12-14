@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 20,
+        "sukta": 76,
+        "mantra": 3,
+        "printed_number": 3
+    },
     "number": 3,
     "printed_number": 3,
     "text": "कस्ते॒ मद॑ इन्द्र॒ रन्त्यो॑ भू॒द्दुरो॒ गिरो॑ अ॒भ्यु॑१ग्रो वि धा॑व।\nकद्वाहो॑ अ॒र्वागुप॑ मा मनी॒षा आ त्वा॑ शक्यामुप॒मम्राधो॒ अन्नैः॑ ।।",

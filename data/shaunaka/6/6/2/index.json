@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 6,
+        "sukta": 6,
+        "mantra": 2,
+        "printed_number": 2
+    },
     "number": 2,
     "printed_number": 2,
     "text": "यो नः॑ सोम सुशं॒सिनो॑ दुः॒शंस॑ आ॒दिदे॑शति।\nवज्रे॑णास्य॒ मुखे॑ जहि॒ स संपि॑ष्टो॒ अपा॑यति ।।",

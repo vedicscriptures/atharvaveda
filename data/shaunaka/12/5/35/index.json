@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 12,
+        "sukta": 5,
+        "mantra": 35,
+        "printed_number": 35
+    },
     "number": 35,
     "printed_number": 35,
     "text": "अभू॑तिरुपह्रि॒यमा॑णा॒ परा॑भूति॒रुप॑हृता ।।",

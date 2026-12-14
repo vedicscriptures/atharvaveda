@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 20,
+        "sukta": 96,
+        "mantra": 14,
+        "printed_number": 14
+    },
     "number": 14,
     "printed_number": 14,
     "text": "यस्त॑ ऊ॒रू वि॒हर॑त्यन्त॒रा दम्प॑ती॒ शये॑।\nयोनिं॒ यो अ॒न्तरा॒रेल्हि॒ तमि॒तो ना॑शयामसि ।।",

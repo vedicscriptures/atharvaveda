@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 12,
+        "sukta": 1,
+        "mantra": 20,
+        "printed_number": 20
+    },
     "number": 20,
     "printed_number": 20,
     "text": "अ॒ग्निर्दि॒व आ त॑पत्य॒ग्नेर्दे॒वस्यो॒र्व॑१न्तरि॑क्षम्।\nअ॒ग्निं मर्ता॑स इन्धते हव्य॒वाहं॑ घृत॒प्रिय॑म् ।।",

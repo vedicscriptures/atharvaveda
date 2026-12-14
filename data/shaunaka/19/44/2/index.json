@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 19,
+        "sukta": 44,
+        "mantra": 2,
+        "printed_number": 2
+    },
     "number": 2,
     "printed_number": 2,
     "text": "यो ह॑रि॒मा जा॒यान्यो॑ ऽङ्गभे॒दो वि॒षल्प॑कः।\nसर्वं॑ ते॒ यक्ष्म॒मङ्गे॑भ्यो ब॒हिर्निर्ह॒न्त्वाञ्ज॑नम् ।।",

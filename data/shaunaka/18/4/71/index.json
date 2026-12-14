@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 18,
+        "sukta": 4,
+        "mantra": 71,
+        "printed_number": 71
+    },
     "number": 71,
     "printed_number": 71,
     "text": "अ॒ग्नये॑ कव्य॒वाह॑नाय स्व॒धा नमः॑ ।।",

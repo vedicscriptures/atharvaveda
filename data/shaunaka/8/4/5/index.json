@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 8,
+        "sukta": 4,
+        "mantra": 5,
+        "printed_number": 5
+    },
     "number": 5,
     "printed_number": 5,
     "text": "इन्द्रा॑सोमा व॒र्तय॑तं दि॒वस्पर्य॑ग्नित॒प्तेभि॑र्यु॒वमश्म॑हन्मभिः।\nतपु॑र्वधेभिर॒जरे॑भिर॒त्त्रिणो॒ नि पर्शा॑ने विध्यतं॒ यन्तु॑ निस्व॒रम् ।।",

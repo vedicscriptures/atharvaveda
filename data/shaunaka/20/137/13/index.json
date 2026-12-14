@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 20,
+        "sukta": 137,
+        "mantra": 13,
+        "printed_number": 13
+    },
     "number": 13,
     "printed_number": 13,
     "text": "इन्द्रः॒ स दाम॑ने कृ॒त ओजि॑ष्ठः॒ स मदे॑ हि॒तः।\nद्यु॒म्नी श्लो॒की स सो॒म्यः ।।",

@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 6,
+        "sukta": 116,
+        "mantra": 2,
+        "printed_number": 2
+    },
     "number": 2,
     "printed_number": 2,
     "text": "वै॑वस्व॒तः कृ॑णवद्भाग॒धेयं॒ मधु॑भागो॒ मधु॑ना॒ सं सृ॑जाति।\nमा॒तुर्यदेन॑ इषि॒तं न॒ आग॒न्यद्वा॑ पि॒ता ऽप॑राद्धो जिही॒दे ।।",

@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 14,
+        "sukta": 2,
+        "mantra": 3,
+        "printed_number": 3
+    },
     "number": 3,
     "printed_number": 3,
     "text": "सोम॑स्य जा॒या प्र॑थ॒मं ग॑न्ध॒र्वस्ते ऽप॑रः॒ पतिः॑।\nतृ॒तीयो॑ अ॒ग्निष्टे॒ पति॑स्तु॒रीय॑स्ते मनुष्य॒जाः ।।",

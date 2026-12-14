@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 16,
+        "sukta": 7,
+        "mantra": 9,
+        "printed_number": 9
+    },
     "number": 9,
     "printed_number": 9,
     "text": "यददोअदो अ॒भ्यग॑छं॒ यद्दोषा यत्पूर्वां॒ रात्रि॑म् ।।",

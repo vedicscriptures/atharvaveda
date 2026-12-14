@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 8,
+        "sukta": 10,
+        "mantra": 6,
+        "printed_number": 6
+    },
     "number": 6,
     "printed_number": 6,
     "text": "सोद॑क्राम॒त्सा समि॑तौ॒ न्य॑क्रामत्।\nयन्त्य॑स्य॒ समि॑तिं सामि॒त्यो भ॑वति॒ य ए॒वं वेद॑ ।।",

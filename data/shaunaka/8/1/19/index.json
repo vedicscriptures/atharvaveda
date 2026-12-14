@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 8,
+        "sukta": 1,
+        "mantra": 19,
+        "printed_number": 19
+    },
     "number": 19,
     "printed_number": 19,
     "text": "उत्त्वा॑ मृ॒त्योर॑पीपरं॒ सं ध॑मन्तु वयो॒धसः॑।\nमा त्वा॑ व्यस्तके॒श्यो॑३ मा त्वा॑घ॒रुदो॑ रुदन् ।।",

@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 20,
+        "sukta": 91,
+        "mantra": 6,
+        "printed_number": 6
+    },
     "number": 6,
     "printed_number": 6,
     "text": "इन्द्रो॑ व॒लं र॑क्षि॒तारं॒ दुघा॑नां क॒रेणे॑व॒ वि च॑कर्ता॒ रवे॑ण।\nस्वेदा॑ञ्जिभिरा॒शिर॑मि॒छमा॒नो ऽरो॑दयत्प॒णिमा गा अ॑मुष्णात् ।।",

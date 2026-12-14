@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 19,
+        "sukta": 50,
+        "mantra": 5,
+        "printed_number": 5
+    },
     "number": 5,
     "printed_number": 5,
     "text": "अप॑ स्ते॒नं वास॑यो गोअ॒जमु॒त तस्क॑रम्।\nअथो॒ यो अर्व॑तः॒ शिरो॑ ऽभि॒धाय॒ निनी॑षति ।।",

@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 6,
+        "sukta": 124,
+        "mantra": 3,
+        "printed_number": 3
+    },
     "number": 3,
     "printed_number": 3,
     "text": "अ॒भ्यञ्ज॑नं सुर॒भि सा समृ॑द्धि॒र्हिर॑ण्यं॒ वर्च॒स्तदु॑ पू॒त्रिम॑मे॒व।\nसर्वा॑ प॒वित्रा॒ वित॒ताध्य॒स्मत्तन्मा ता॑री॒न्निरृ॑ति॒र्मो अरा॑तिः ।।",

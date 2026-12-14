@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 20,
+        "sukta": 139,
+        "mantra": 5,
+        "printed_number": 5
+    },
     "number": 5,
     "printed_number": 5,
     "text": "यद॒प्सु यद्वन॒स्पतौ॒ यदोष॑धीषु पुरुदंससा कृ॒तम्।\nतेन॑ माविष्टमश्विना ।।",

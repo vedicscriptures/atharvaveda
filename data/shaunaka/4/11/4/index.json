@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 4,
+        "sukta": 11,
+        "mantra": 4,
+        "printed_number": 4
+    },
     "number": 4,
     "printed_number": 4,
     "text": "अ॑न॒ड्वान्दु॑हे सुकृ॒तस्य॑ लो॒क अैनं॑ प्याययति॒ पव॑मानः पु॒रस्ता॑त्।\nप॒र्जन्यो॒ धारा॑ म॒रुत॒ ऊधो॑ अस्य य॒ज्ञः पयो॒ दक्षि॑णा॒ दोहो॑ अस्य ।।",

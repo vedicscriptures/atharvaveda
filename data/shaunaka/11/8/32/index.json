@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 11,
+        "sukta": 8,
+        "mantra": 32,
+        "printed_number": null
+    },
     "number": 32,
     "printed_number": null,
     "text": "तस्मा॒द्वै वि॒द्वान्पुरु॑षमि॒दं ब्रह्मेति॑ मन्यते।\nसर्वा॒ ह्य॑स्मिन्दे॒वता॒ गावो॑ गो॒ष्ठ इ॒वास॑ते ।।",

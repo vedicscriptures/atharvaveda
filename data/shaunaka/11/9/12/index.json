@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 11,
+        "sukta": 9,
+        "mantra": 12,
+        "printed_number": null
+    },
     "number": 12,
     "printed_number": null,
     "text": "उद्वे॑पय॒ सं वि॑जन्तां भिया॒मित्रा॒न्त्सं सृ॑ज।\nउ॑रुग्रा॒हैर्बा॑ह्व॒ङ्कैर्विध्या॑मित्रान्न्यर्बुदे ।।",

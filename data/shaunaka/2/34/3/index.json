@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 2,
+        "sukta": 34,
+        "mantra": 3,
+        "printed_number": 3
+    },
     "number": 3,
     "printed_number": 3,
     "text": "ये ब॒ध्यमा॑न॒मनु॒ दीध्या॑ना अ॒न्वैक्ष॑न्त॒ मन॑सा॒ चक्षु॑षा च।\nअ॒ग्निष्टानग्रे॒ प्र मु॑मोक्तु दे॒वो वि॒श्वक॑र्मा प्र॒जया॑ संररा॒णः ।।",

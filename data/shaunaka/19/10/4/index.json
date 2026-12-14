@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 19,
+        "sukta": 10,
+        "mantra": 4,
+        "printed_number": 4
+    },
     "number": 4,
     "printed_number": 4,
     "text": "शं नो॑ अ॒ग्निर्ज्योति॑रनीको अस्तु॒ शं नो॑ मि॒त्रावरु॑णाव॒श्विना॒ शम्।\nशं नः॑ सु॒कृतां॑ सुकृ॒तानि॑ सन्तु॒ शं न॑ इषि॒रो अ॒भि वा॑तु॒ वातः॑ ।।",

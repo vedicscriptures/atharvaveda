@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 20,
+        "sukta": 13,
+        "mantra": 2,
+        "printed_number": 2
+    },
     "number": 2,
     "printed_number": 2,
     "text": "आ वो॑ वहन्तु॒ सप्त॑यो रघु॒ष्यदो॑ रघु॒पत्वा॑नः॒ प्र जि॑गात बा॒हुभिः॑।\nसी॑दता ब॒र्हिरु॒रु वः॒ सद॑स्कृ॒तं मा॒दय॑ध्वं मरुतो॒ मध्वो॒ अन्ध॑सः ।।",

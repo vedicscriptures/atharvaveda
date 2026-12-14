@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 4,
+        "sukta": 8,
+        "mantra": 3,
+        "printed_number": 3
+    },
     "number": 3,
     "printed_number": 3,
     "text": "आ॒तिष्ठ॑न्तं॒ परि॒ विश्वे॑ अभूषं॒ छ्रियं॒ वसा॑नश्चरति॒ स्वरो॑चिः।\nम॒हत्तद्वृष्णो॒ असु॑रस्य॒ नामा वि॒श्वरू॑पो अ॒मृता॑नि तस्थौ ।।",

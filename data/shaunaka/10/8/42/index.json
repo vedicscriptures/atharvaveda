@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 10,
+        "sukta": 8,
+        "mantra": 42,
+        "printed_number": 42
+    },
     "number": 42,
     "printed_number": 42,
     "text": "नि॒वेश॑नः सं॒गम॑नो॒ वसू॑नां दे॒व इ॑व सवि॒ता स॒त्यध॑र्मा।\nइन्द्रो॒ न त॑स्थौ सम॒रे धना॑नाम् ।।",

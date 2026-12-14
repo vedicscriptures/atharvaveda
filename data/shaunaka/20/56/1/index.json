@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 20,
+        "sukta": 56,
+        "mantra": 1,
+        "printed_number": 1
+    },
     "number": 1,
     "printed_number": 1,
     "text": "इन्द्रो॒ मदा॑य वावृधे॒ शव॑से वृत्र॒हा नृभिः॑।\nतमिन्म॒हत्स्वा॒जिषू॒तेमर्भे॑ हवामहे॒ स वाजे॑षु॒ प्र नो॑ ऽविषत् ।।",

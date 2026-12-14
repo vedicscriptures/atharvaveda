@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 18,
+        "sukta": 1,
+        "mantra": 40,
+        "printed_number": 40
+    },
     "number": 40,
     "printed_number": 40,
     "text": "स्तु॒हि श्रु॒तं ग॑र्त॒सदं॒ जना॑नां॒ राजा॑नं भी॒ममु॑पह॒त्नुमु॒ग्रम्।\nमृ॒डा ज॑रि॒त्रे रु॑द्र॒ स्तवा॑नो अ॒न्यम॒स्मत्ते॒ नि व॑पन्तु॒ सेन्य॑म् ।।",

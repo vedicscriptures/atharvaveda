@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 20,
+        "sukta": 112,
+        "mantra": 2,
+        "printed_number": 2
+    },
     "number": 2,
     "printed_number": 2,
     "text": "यद्वा॑ प्रवृद्ध सत्पते॒ न म॑रा॒ इति॒ मन्य॑से।\nउ॒तो तत्स॒त्यमित्तव॑ ।।",

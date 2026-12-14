@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 4,
+        "sukta": 16,
+        "mantra": 2,
+        "printed_number": 2
+    },
     "number": 2,
     "printed_number": 2,
     "text": "यस्तिष्ठ॑ति॒ चर॑ति॒ यश्च॑ वञ्चति॒ यो नि॒लायं॒ चर॑ति॒ यः प्र॒तङ्क॑म्।\nद्वौ सं॑नि॒षद्य॒ यन्म॒न्त्रये॑ते॒ राजा॒ तद्वे॑द॒ वरु॑णस्तृ॒तीयः॑ ।।",

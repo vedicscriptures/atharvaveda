@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 20,
+        "sukta": 12,
+        "mantra": 5,
+        "printed_number": 5
+    },
     "number": 5,
     "printed_number": 5,
     "text": "ते त्वा॒ मदा॑ इन्द्र मादयन्तु शु॒ष्मिणं॑ तुवि॒राध॑सं जरि॒त्रे।\nएको॑ देव॒त्रा दय॑से॒ हि मर्ता॑न॒स्मिन्छू॑र॒ सव॑ने मादयस्व ।।",

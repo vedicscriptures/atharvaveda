@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 13,
+        "sukta": 1,
+        "mantra": 53,
+        "printed_number": 53
+    },
     "number": 53,
     "printed_number": 53,
     "text": "व॒र्षमाज॑म्घ्रं॒सो अ॒ग्निर्वेदि॒र्भूमि॑रकल्पत।\nतत्रै॒तान्पर्व॑तान॒ग्निर्गी॒र्भिरू॒र्ध्वाँ अ॑कल्पयत् ।।",

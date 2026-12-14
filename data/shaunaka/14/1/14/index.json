@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 14,
+        "sukta": 1,
+        "mantra": 14,
+        "printed_number": 14
+    },
     "number": 14,
     "printed_number": 14,
     "text": "यद॑श्विना पृ॒छमा॑ना॒वया॑तं त्रिच॒क्रेण॑ वह॒तुं सू॒र्यायाः॑।\nक्वैकं॑ च॒क्रं वा॑मासी॒त्क्व॑ दे॒ष्ट्राय॑ तस्थथुः ।।",

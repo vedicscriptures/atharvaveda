@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 19,
+        "sukta": 46,
+        "mantra": 3,
+        "printed_number": 3
+    },
     "number": 3,
     "printed_number": 3,
     "text": "श॒तं च॑ न प्र॒हर॑न्तो नि॒घ्नन्तो॒ न त॑स्ति॒रे।\nतस्मि॒न्निन्द्रः॒ पर्य॑दत्त॒ चक्षुः॑ प्रा॒णमथो॒ बल॒मस्तृ॑तस्त्वा॒भि र॑क्षतु ।।",

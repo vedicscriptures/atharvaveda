@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 11,
+        "sukta": 6,
+        "mantra": 18,
+        "printed_number": null
+    },
     "number": 18,
     "printed_number": null,
     "text": "एत॑ देवा दक्षिण॒तः प॒श्चात्प्राञ्च॑ उ॒देत॑।\nपु॒रस्ता॑दुत्त॒राच्छ॒क्रा विश्वे॑ दे॒वाः स॒मेत्य॒ ते नो॑ मुञ्च॒न्त्वंह॑सः ।।",

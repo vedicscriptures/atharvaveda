@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 12,
+        "sukta": 4,
+        "mantra": 43,
+        "printed_number": 43
+    },
     "number": 43,
     "printed_number": 43,
     "text": "कति॒ नु व॒शा ना॑रद॒ यास्त्वं वे॑त्थ मनुष्य॒जाः।\nतास्त्वा॑ पृछामि वि॒द्वांसं॒ कस्या॒ नाश्नी॑या॒दब्रा॑ह्मणः ।।",

@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 19,
+        "sukta": 47,
+        "mantra": 6,
+        "printed_number": 6
+    },
     "number": 6,
     "printed_number": 6,
     "text": "रक्षा॒ माकि॑र्नो अ॒धशं॑स ईशत॒ मा नो॑ दुः॒शंस॑ ईशत।\nमा नो॑ अ॒द्य गवां॑ स्ते॒नो मावी॑नां॒ वृक॑ ईशत ।।",

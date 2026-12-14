@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 7,
+        "sukta": 26,
+        "mantra": 8,
+        "printed_number": 8
+    },
     "number": 8,
     "printed_number": 8,
     "text": "दि॒वो वि॑ष्ण उ॒त वा॑ पृ॑थि॒व्या म॒हो वि॑ष्ण उ॒रोर॒न्तरि॑क्षात्।\nहस्तौ॑ पृणस्व ब॒हुभि॑र्वस॒व्यैरा॒प्रय॑छ॒ दक्षि॑णा॒दोत स॒व्यात् ।।",

@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 5,
+        "sukta": 11,
+        "mantra": 2,
+        "printed_number": 2
+    },
     "number": 2,
     "printed_number": 2,
     "text": "न कामे॑न॒ पुन॑र्मघो भवामि॒ सं च॑क्षे॒ कं पृश्नि॑मे॒तामुपा॑जे।\nकेन॒ नु त्वम॑थर्व॒न्काव्ये॑न॒ केन॑ जा॒तेना॑सि जा॒तवे॑दाः ।।",

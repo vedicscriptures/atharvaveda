@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 4,
+        "sukta": 32,
+        "mantra": 7,
+        "printed_number": 7
+    },
     "number": 7,
     "printed_number": 7,
     "text": "अ॒भि प्रेहि॑ दक्षिण॒तो भ॑वा॒ नो ऽधा॑ वृ॒त्राणि॑ जङ्घनाव॒ भूरि॑।\nजु॒होमि॑ ते ध॒रुणं॒ मध्वो॒ अग्र॑मु॒भावु॑पां॒शु प्र॑थ॒मा पि॑बाव ।।",

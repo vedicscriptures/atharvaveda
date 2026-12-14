@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 15,
+        "sukta": 2,
+        "mantra": 10,
+        "printed_number": 10
+    },
     "number": 10,
     "printed_number": 10,
     "text": "तं य॑ज्ञाय॒ज्ञियं॑ च॒ वै स वा॑मदे॒व्यं च॑ य॒ज्ञश्च॒ यज॑मानश्च प॒शव॑श्चानु॒व्य॑चलन् ।।",

@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 20,
+        "sukta": 88,
+        "mantra": 3,
+        "printed_number": 3
+    },
     "number": 3,
     "printed_number": 3,
     "text": "बृह॑स्पते॒ या प॑र॒मा प॑रा॒वदत॒ आ ते॑ ऋत॒स्पृशो॒ नि षे॑दुः।\nतुभ्यं॑ खा॒ता अ॑व॒ता अद्रि॑दुग्धा॒ मध्व॑ श्चोतन्त्य॒भितो॑ विर॒प्शम् ।।",

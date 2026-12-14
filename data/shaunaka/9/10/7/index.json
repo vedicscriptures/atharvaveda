@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 9,
+        "sukta": 10,
+        "mantra": 7,
+        "printed_number": 7
+    },
     "number": 7,
     "printed_number": 7,
     "text": "अ॒यं स शि॑ङ्क्ते॒ येन॒ गौर॒भिवृ॑ता॒ मिमा॑ति म॒युं ध्व॒सना॒वधि॑ श्रि॒ता।\nसा चि॒त्तिभि॒र्नि हि च॒कार॒ मर्त्या॑न्वि॒द्युद्भव॑न्ती॒ प्रति॑ व॒व्रिमौ॑हत ।।",

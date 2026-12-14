@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 11,
+        "sukta": 4,
+        "mantra": 11,
+        "printed_number": null
+    },
     "number": 11,
     "printed_number": null,
     "text": "प्रा॒णो मृ॒त्युः प्रा॒णस्त॒क्मा प्रा॒णं दे॒वा उपा॑सते।\nप्रा॒णो ह॑ सत्यवा॒दिन॑मुत्त॒मे लो॒क आ द॑धत् ।।",

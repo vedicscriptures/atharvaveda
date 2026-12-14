@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 18,
+        "sukta": 1,
+        "mantra": 14,
+        "printed_number": 14
+    },
     "number": 14,
     "printed_number": 14,
     "text": "न वा उ॑ ते त॒नूं त॒न्वा॑३ सं पि॑पृच्यां पा॒पमा॑हु॒र्यः स्वसा॑रं नि॒गछा॑त्।\nअसं॑यदे॒तन्मन॑सो हृ॒दो मे॒ भ्राता॒ स्वसुः॒ शय॑ने॒ यच्छयी॑य ।।",

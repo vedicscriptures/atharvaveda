@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 19,
+        "sukta": 36,
+        "mantra": 1,
+        "printed_number": 1
+    },
     "number": 1,
     "printed_number": 1,
     "text": "श॒तवा॑रो अनीनश॒द्यक्ष्मा॒न्रक्षां॑सि॒ तेज॑सा।\nआ॒रोह॒न्वर्च॑सा स॒ह म॒णिर्दु॑र्णाम॒चात॑नः ।।",

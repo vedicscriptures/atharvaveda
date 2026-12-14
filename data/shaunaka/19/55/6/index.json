@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 19,
+        "sukta": 55,
+        "mantra": 6,
+        "printed_number": 6
+    },
     "number": 6,
     "printed_number": 6,
     "text": "त्वा॑मिन्द्रा पुरुहूत॒ विश्व॒मायु॒र्व्य॑श्नवन्।\nअह॑रहर्ब॒लिमित्ते॒ हर॒न्तो ऽश्वा॑येव॒ तिष्ठ॑ते घा॒सम॑ग्ने ।।",

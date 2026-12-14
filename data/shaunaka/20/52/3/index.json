@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 20,
+        "sukta": 52,
+        "mantra": 3,
+        "printed_number": 3
+    },
     "number": 3,
     "printed_number": 3,
     "text": "कण्वे॑भिर्धृष्ण॒वा धृ॒सद्वाजं॑ दर्षि सह॒स्रिण॑म्।\nपि॒शङ्ग॑रूपं मघवन्विचर्षणे म॒क्सू गोम॑न्तमीमहे ।।",

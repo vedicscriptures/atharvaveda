@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 8,
+        "sukta": 8,
+        "mantra": 12,
+        "printed_number": 12
+    },
     "number": 12,
     "printed_number": 12,
     "text": "सा॒ध्या एकं॑ जालद॒ण्डमु॒द्यत्य॑ य॒न्त्योज॑सा।\nरु॒द्रा एकं॒ वस॑व॒ एक॑मादि॒त्यैरेक॒ उद्य॑तः ।।",

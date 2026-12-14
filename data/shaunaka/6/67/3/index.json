@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 6,
+        "sukta": 67,
+        "mantra": 3,
+        "printed_number": 3
+    },
     "number": 3,
     "printed_number": 3,
     "text": "अैषु॑ नह्य॒ वृषा॒जिनं॑ हरि॒णस्य॒ भियं॑ कृधि।\nपरा॑ङ॒मित्र॒ एष॑त्व॒र्वाची॒ गौरुपे॑षतु ।।",

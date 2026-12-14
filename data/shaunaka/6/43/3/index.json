@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 6,
+        "sukta": 43,
+        "mantra": 3,
+        "printed_number": 3
+    },
     "number": 3,
     "printed_number": 3,
     "text": "वि ते॑ हन॒व्यां॑ श॒रणिं॒ वि ते॒ मुख्यां॑ नयामसि।\nयथा॑व॒शो न वादि॑षो॒ मम॑ चि॒त्तमु॒पाय॑सि ।।",

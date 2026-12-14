@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 20,
+        "sukta": 126,
+        "mantra": 22,
+        "printed_number": 22
+    },
     "number": 22,
     "printed_number": 22,
     "text": "यदुद॑ञ्चो वृषाकपे गृ॒हमि॒न्द्राज॑गन्तन।\nक्व॑१ स्य पु॑ल्व॒घो मृ॒गः कम॑गं जन॒योप॑नो॒ विश्व॑स्मा॒दिन्द्र॒ उत्त॑रः ।।",

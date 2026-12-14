@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 9,
+        "sukta": 8,
+        "mantra": 16,
+        "printed_number": 16
+    },
     "number": 16,
     "printed_number": 16,
     "text": "यास्ति॒रश्चीः॑ उप॒र्षन्त्य॑र्ष॒णीर्व॒क्षणा॑सु ते।\nअहिं॑सन्तीरनाम॒या निर्द्र॑वन्तु ब॒हिर्बिल॑म् ।।",

@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 3,
+        "sukta": 3,
+        "mantra": 5,
+        "printed_number": 5
+    },
     "number": 5,
     "printed_number": 5,
     "text": "ह्वय॑न्तु त्वा प्रतिज॒नाः प्रति॑ मि॒त्रा अ॑वृषत।\nइ॑न्द्रा॒ग्नी विश्वे॑ दे॒वास्ते॑ वि॒शि क्षेम॑मदीधरन् ।।",

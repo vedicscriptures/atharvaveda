@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 19,
+        "sukta": 57,
+        "mantra": 3,
+        "printed_number": 3
+    },
     "number": 3,
     "printed_number": 3,
     "text": "देवा॑नां पत्नीनां गर्भ॒ यम॑स्य कर॒ यो भ॒द्रः स्व॑प्न।\nस मम॒ यः पा॒पस्तद्द्वि॑ष॒ते प्र हि॑ण्मः।\nमा तृ॒ष्टाना॑मसि कृष्णशकु॒नेर्मुख॑म् ।।",

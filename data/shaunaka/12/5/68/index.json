@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 12,
+        "sukta": 5,
+        "mantra": 68,
+        "printed_number": 68
+    },
     "number": 68,
     "printed_number": 68,
     "text": "लोमा॑न्यस्य॒ सं छि॑न्धि॒ त्वच॑मस्य॒ वि वे॑ष्टय ।।",

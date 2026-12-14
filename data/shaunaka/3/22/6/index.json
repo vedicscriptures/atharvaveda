@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 3,
+        "sukta": 22,
+        "mantra": 6,
+        "printed_number": 6
+    },
     "number": 6,
     "printed_number": 6,
     "text": "ह॒स्ती मृ॒गाणां॑ सु॒षदा॑मति॒ष्ठावा॑न्ब॒भूव॒ हि।\nतस्य॒ भगे॑न॒ वर्च॑सा॒भि षि॑ञ्चामि॒ माम॒हम् ।।",

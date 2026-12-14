@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 2,
+        "sukta": 24,
+        "mantra": 6,
+        "printed_number": 6
+    },
     "number": 6,
     "printed_number": 6,
     "text": "उप॑ब्दे॒ पुन॑र्वो यन्तु या॒तवः॒ पुन॑र्हे॒तिः कि॑मीदिनः।\nयस्य॒ स्थ तम॑त्त॒ यो वो॒ प्राहै॒त्तम॑त्त॒ स्वा मां॒सान्य॑त्त ।।",

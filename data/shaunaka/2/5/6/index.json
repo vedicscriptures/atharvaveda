@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 2,
+        "sukta": 5,
+        "mantra": 6,
+        "printed_number": 6
+    },
     "number": 6,
     "printed_number": 6,
     "text": "अह॒न्नहिं॒ पर्व॑ते शिश्रिया॒णं त्वष्टा॑स्मै॒ वज्रं॑ स्व॒र्यं॑ ततक्ष।\nवा॒श्रा इ॑व धे॒नवः॒ स्यन्द॑माना॒ अञ्जः॑ समु॒द्रमव॑ जग्मु॒रापः॑ ।।",

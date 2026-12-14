@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 12,
+        "sukta": 5,
+        "mantra": 21,
+        "printed_number": 21
+    },
     "number": 21,
     "printed_number": 21,
     "text": "मृ॒त्युर्हि॑ङ्कृण्व॒त्यु॑१ग्रो दे॒वः पुछं॑ प॒र्यस्य॑न्ती ।।",

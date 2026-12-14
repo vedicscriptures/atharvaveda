@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 20,
+        "sukta": 73,
+        "mantra": 3,
+        "printed_number": 3
+    },
     "number": 3,
     "printed_number": 3,
     "text": "प्र वो॑ म॒हे म॑हि॒वृधे॑ भरध्वं॒ प्रचे॑तसे॒ प्र सु॑म॒तिं कृ॑णुध्वम्।\nविशः॑ पू॒र्वीः प्र च॑रा चर्षणि॒प्राः ।।",

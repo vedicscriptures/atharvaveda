@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 4,
+        "sukta": 39,
+        "mantra": 4,
+        "printed_number": 4
+    },
     "number": 4,
     "printed_number": 4,
     "text": "अ॒न्तरि॑क्षं धे॒नुस्तस्या॑ व॒त्सः।\nसा मे॑ वा॒युना॑ व॒त्सेनेष॒मूर्जं॒ कामं॑ दुहाम्।\nआयुः॑ प्रथ॒मं प्र॒जां पोषं॑ र॒यिं स्वाहा॑ ।।",

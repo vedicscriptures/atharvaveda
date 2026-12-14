@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 2,
+        "sukta": 17,
+        "mantra": 4,
+        "printed_number": 4
+    },
     "number": 4,
     "printed_number": 4,
     "text": "आयु॑र॒स्यायु॑र्मे दाः॒ स्वाह॑ ।।",

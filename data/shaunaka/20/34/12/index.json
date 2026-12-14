@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 20,
+        "sukta": 34,
+        "mantra": 12,
+        "printed_number": 12
+    },
     "number": 12,
     "printed_number": 12,
     "text": "यः श॑म्भरं प॒र्यत॑र॒त्कसी॑भि॒र्यो ऽचा॑रुका॒स्नापि॑बत्सु॒तस्य॑।\nअ॒न्तर्गि॒रौ यज॑मानं ब॒हुं जनं॒ यस्मि॒न्नामू॑र्छ॒त्स ज॑नास॒ इन्द्रः॑ ।।",

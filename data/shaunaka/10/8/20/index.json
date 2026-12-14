@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 10,
+        "sukta": 8,
+        "mantra": 20,
+        "printed_number": 20
+    },
     "number": 20,
     "printed_number": 20,
     "text": "यो वै ते वि॒द्याद॒रणी॒ याभ्यां॑ निर्म॒थ्यते॒ वसु॑।\nस वि॒द्वान्ज्ये॒ष्ठं म॑न्येत॒ स वि॑द्या॒द्ब्राह्म॑णं म॒हत् ।।",

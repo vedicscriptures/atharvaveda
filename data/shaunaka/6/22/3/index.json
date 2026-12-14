@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 6,
+        "sukta": 22,
+        "mantra": 3,
+        "printed_number": 3
+    },
     "number": 3,
     "printed_number": 3,
     "text": "उ॑द॒प्रुतो॑ म॒रुत॒स्ताँ इ॑यर्त वृ॒ष्टिर्या विश्वा॑ नि॒वत॑स्पृ॒णाति॑।\nएजा॑ति॒ ग्लहा॑ क॒न्ये॑व तु॒न्नैरुं॑ तुन्दा॒ना पत्ये॑व जा॒या ।।",

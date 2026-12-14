@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 12,
+        "sukta": 5,
+        "mantra": 50,
+        "printed_number": 50
+    },
     "number": 50,
     "printed_number": 50,
     "text": "क्षि॒प्रं वै तस्य॑ पृछन्ति॒ यत्तदासी॑३दि॒दं नु ता३दिति॑ ।।",

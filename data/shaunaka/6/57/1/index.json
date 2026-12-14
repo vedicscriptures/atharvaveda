@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 6,
+        "sukta": 57,
+        "mantra": 1,
+        "printed_number": 1
+    },
     "number": 1,
     "printed_number": 1,
     "text": "इ॒दमिद्वा उ॑ भेष॒जमि॒दं रु॒द्रस्य॑ भेष॒जम्।\nयेनेषु॒मेक॑तेजनां श॒तश॑ल्यामप॒ब्रव॑त् ।।",

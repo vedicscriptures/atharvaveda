@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 13,
+        "sukta": 1,
+        "mantra": 40,
+        "printed_number": 40
+    },
     "number": 40,
     "printed_number": 40,
     "text": "दे॒वो दे॒वान्म॑र्चयस्य॒न्तश्च॑रस्यर्ण॒वे।\nस॑मा॒नम॒ग्निमि॑न्धते॒ तं वि॑दुः क॒वयः॒ परे॑ ।।",

@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 14,
+        "sukta": 2,
+        "mantra": 11,
+        "printed_number": 11
+    },
     "number": 11,
     "printed_number": 11,
     "text": "मा वि॑दन्परिप॒न्थिनो॒ य आ॒सीद॑न्ति॒ दंप॑ती।\nसु॒गेन॑ दु॒र्गमती॑ता॒मप॑ द्रा॒न्त्वरा॑तयः ।।",

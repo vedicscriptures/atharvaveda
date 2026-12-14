@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 19,
+        "sukta": 31,
+        "mantra": 10,
+        "printed_number": 10
+    },
     "number": 10,
     "printed_number": 10,
     "text": "आ मे॒ धनं॒ सर॑स्वती॒ पय॑स्पातिं च धा॒न्य॑म्।\nसि॑नीवा॒ल्युपा व॑हाद॒यं चौदु॑म्बरो म॒णिः ।।",

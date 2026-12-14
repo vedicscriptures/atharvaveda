@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 1,
+        "sukta": 1,
+        "mantra": 3,
+        "printed_number": 3
+    },
     "number": 3,
     "printed_number": 3,
     "text": "इ॒हैवाभि वि त॑नू॒भे आर्त्नी॑ इव॒ ज्यया॑।\nवा॒चस्पति॒र्नि य॑छतु॒ मय्ये॒वास्तु॒ मयि॑ श्रु॒तम् ।।",

@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 8,
+        "sukta": 1,
+        "mantra": 7,
+        "printed_number": 7
+    },
     "number": 7,
     "printed_number": 7,
     "text": "मा ते॒ मन॒स्तत्र॑ गा॒न्मा ति॒रो भू॒न्मा जी॒वेभ्यः॒ प्र म॑दो॒ मानु॑ गाः पि॒तॄन्।\nविश्वे॑ दे॒वा अ॒भि र॑क्षन्तु त्वे॒ह ।।",

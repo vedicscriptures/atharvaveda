@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 5,
+        "sukta": 19,
+        "mantra": 11,
+        "printed_number": 11
+    },
     "number": 11,
     "printed_number": 11,
     "text": "नवै॒व ता न॑व॒तयो॒ या भूमि॒र्व्य॑धूनुत।\nप्र॒जां हिं॑सि॒त्वा ब्राह्म॑णीमसंभ॒व्यं परा॑भवन् ।।",

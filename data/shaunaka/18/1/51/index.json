@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 18,
+        "sukta": 1,
+        "mantra": 51,
+        "printed_number": 51
+    },
     "number": 51,
     "printed_number": 51,
     "text": "बर्हि॑षदः पितर ऊ॒त्य॒र्वागि॒मा वो॑ ह॒व्या च॑कृमा जु॒षध्व॑म्।\nत आ ग॒ताव॑सा॒ शंत॑मे॒नाधा॑ नः॒ शं योर॑र॒पो द॑धात ।।",

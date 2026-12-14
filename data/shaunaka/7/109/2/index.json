@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 7,
+        "sukta": 109,
+        "mantra": 2,
+        "printed_number": 2
+    },
     "number": 2,
     "printed_number": 2,
     "text": "घृ॒तम॑प्स॒राभ्यो॑ वह॒ त्वम॑ग्ने पां॒सून॒क्षेभ्यः॒ सिक॑ता अ॒पश्च॑।\nय॑थाभ॒गं ह॒व्यदा॑तिं जुषा॒णा मद॑न्ति दे॒वा उ॒भया॑नि ह॒व्या ।।",

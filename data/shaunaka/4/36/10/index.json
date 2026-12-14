@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 4,
+        "sukta": 36,
+        "mantra": 10,
+        "printed_number": 10
+    },
     "number": 10,
     "printed_number": 10,
     "text": "अ॒भि तं निरृ॑तिर्धत्ता॒मश्व॑मिव अश्वाभि॒धान्या॑।\nम॒ल्वो यो मह्यं॒ क्रुध्य॑ति॒ स उ॒ पाशा॒न्न मु॑च्यते ।।",

@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 4,
+        "sukta": 21,
+        "mantra": 5,
+        "printed_number": 5
+    },
     "number": 5,
     "printed_number": 5,
     "text": "गावो॒ भगो॒ गाव॒ इन्द्रो॑ म इछा॒द्गाव॒ सोम॑स्य प्रथ॒मस्य॑ भ॒क्षः।\nइ॒मा या गावः॒ स ज॑नास॒ इन्द्र॑ इ॒छामि॑ हृ॒दा मन॑सा चि॒दिन्द्र॑म् ।।",

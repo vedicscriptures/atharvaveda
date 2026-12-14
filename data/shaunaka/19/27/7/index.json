@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 19,
+        "sukta": 27,
+        "mantra": 7,
+        "printed_number": 7
+    },
     "number": 7,
     "printed_number": 7,
     "text": "प्रा॒नेना॒ग्निं सं सृ॑जति॒ वातः॑ प्रा॒णेन॒ संहि॑तः।\nप्रा॒णेन॑ वि॒श्वतो॑मुखं॒ सुर्यं॑ दे॒वा अ॑जनयन् ।।",

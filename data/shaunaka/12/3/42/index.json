@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 12,
+        "sukta": 3,
+        "mantra": 42,
+        "printed_number": 42
+    },
     "number": 42,
     "printed_number": 42,
     "text": "नि॒धिं नि॑धि॒पा अ॒भ्ये॑नमिछा॒दनी॑श्वरा अ॒भितः॑ सन्तु॒ ये ऽन्ये।\nअ॒स्माभि॑र्द॒त्तो निहि॑तः स्व॒र्गस्त्रि॒भिः काण्डै॒स्त्रीन्त्स्व॒र्गान॑रुक्षत् ।।",

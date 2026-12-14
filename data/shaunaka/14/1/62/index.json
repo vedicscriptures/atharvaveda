@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 14,
+        "sukta": 1,
+        "mantra": 62,
+        "printed_number": 62
+    },
     "number": 62,
     "printed_number": 62,
     "text": "अभ्रा॑तृघ्नीं वरु॒णाप॑शुघ्नीं बृहस्पते।\nइ॒न्द्राप॑तिघ्नीम्पु॒त्रिणी॒मास्मभ्यं॑ सवितर्वह ।।",

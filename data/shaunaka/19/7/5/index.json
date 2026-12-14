@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 19,
+        "sukta": 7,
+        "mantra": 5,
+        "printed_number": 5
+    },
     "number": 5,
     "printed_number": 5,
     "text": "आ मे॑ म॒हच्छ॒तभि॑ष॒ग्वरी॑य॒ आ मे॑ द्व॒या प्रोष्ठ॑पदा सु॒शर्म॑।\nआ रे॒वती॑ चाश्व॒युजौ॒ भगं॑ म॒ आ मे॑ र॒यिं भर॑ण्य॒ आ व॑हन्तु ।।",

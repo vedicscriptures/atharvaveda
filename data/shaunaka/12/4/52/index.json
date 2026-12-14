@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 12,
+        "sukta": 4,
+        "mantra": 52,
+        "printed_number": 52
+    },
     "number": 52,
     "printed_number": 52,
     "text": "ये गोप॑तिं परा॒णीया॑था॒हुर्मा द॑दा॒ इति॑।\nरु॒द्रस्या॑स्तां ते हे॒तीं परि॑ य॒न्त्यचि॑त्त्या ।।",

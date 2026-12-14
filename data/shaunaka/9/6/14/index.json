@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 9,
+        "sukta": 6,
+        "mantra": 14,
+        "printed_number": 14
+    },
     "number": 14,
     "printed_number": 14,
     "text": "ये व्री॒हयो॒ यवा॑ निरु॒प्यन्ते॑ ऽं॒शव॑ ए॒व ते ।।",

@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 20,
+        "sukta": 63,
+        "mantra": 9,
+        "printed_number": 9
+    },
     "number": 9,
     "printed_number": 9,
     "text": "येन॒ सिन्धुं॑ म॒हीर॒पो रथाँ॑ इव प्रचो॒दयः॑।\nपन्था॑मृ॒तस्य॒ यात॑वे॒ तमी॑महे ।।",

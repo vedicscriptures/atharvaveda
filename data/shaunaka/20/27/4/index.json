@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 20,
+        "sukta": 27,
+        "mantra": 4,
+        "printed_number": 4
+    },
     "number": 4,
     "printed_number": 4,
     "text": "न ते॑ व॒र्तास्ति॒ राध॑स॒ इन्द्र॑ दे॒वो न मर्त्यः॑।\nयद्दित्स॑सि स्तु॒तो म॒घम् ।।",

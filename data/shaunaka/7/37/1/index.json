@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 7,
+        "sukta": 37,
+        "mantra": 1,
+        "printed_number": 1
+    },
     "number": 1,
     "printed_number": 1,
     "text": "अ॒भि त्वा॒ मनु॑जातेन॒ दधा॑मि॒ मम॒ वास॑सा।\nयाथा ऽसो॒ मम॒ केव॑लो॒ नान्यासां॑ की॒र्तया॑श्च॒न ।।",

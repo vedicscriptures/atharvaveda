@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 18,
+        "sukta": 4,
+        "mantra": 30,
+        "printed_number": 30
+    },
     "number": 30,
     "printed_number": 30,
     "text": "कोशं॑ दुहन्ति क॒लशं॒ चतु॑र्बिल॒मिडां॑ धे॒नुं मधु॑मतीं स्व॒स्तये॑।\nऊर्जं॒ मद॑न्ती॒मदि॑तिं॒ जने॒ष्वग्ने॒ मा हिं॑सीः पर॒मे व्यो॑मन् ।।",

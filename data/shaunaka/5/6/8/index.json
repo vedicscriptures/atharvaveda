@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 5,
+        "sukta": 6,
+        "mantra": 8,
+        "printed_number": 8
+    },
     "number": 8,
     "printed_number": 8,
     "text": "मु॑मु॒क्तम॒स्मान्दु॑रि॒ताद॑व॒द्याज्जु॒षेथा॑म्य॒ज्ञम॒मृत॑म॒स्मासु॑ धत्तम् ।।",

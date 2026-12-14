@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 1,
+        "sukta": 29,
+        "mantra": 1,
+        "printed_number": 1
+    },
     "number": 1,
     "printed_number": 1,
     "text": "अ॑भीव॒र्तेन॑ म॒णिना॒ येनेन्द्रो॑ अभिववृ॒धे।\nतेना॒स्मान्ब्र॑ह्मणस्पते॒ ऽभि रा॒ष्ट्राय॑ वर्धय ।।",

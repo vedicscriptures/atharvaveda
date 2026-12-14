@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 13,
+        "sukta": 1,
+        "mantra": 46,
+        "printed_number": 46
+    },
     "number": 46,
     "printed_number": 46,
     "text": "उ॒र्वीरा॑सन्परि॒धयो॒ वेदि॒र्भूमि॑रकल्पत।\nतत्रै॒ताव॒ग्नी आध॑त्त हि॒मं घ्रं॒सं च॒ रोहि॑तः ।।",

@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 18,
+        "sukta": 2,
+        "mantra": 30,
+        "printed_number": 30
+    },
     "number": 30,
     "printed_number": 30,
     "text": "यां ते॑ धे॒नुं नि॑पृ॒णामि॒ यमु॑ क्षी॒र ओ॑द॒नम्।\nतेना॒ जन॑स्यासो भ॒र्ता यो ऽत्रास॒दजी॑वनः ।।",

@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 20,
+        "sukta": 32,
+        "mantra": 1,
+        "printed_number": 1
+    },
     "number": 1,
     "printed_number": 1,
     "text": "आ रोद॑सी॒ हर्य॑माणो महि॒त्वा नव्यं॑नव्यं हर्यसि॒ मन्म॒ नु प्रि॒यम्।\nप्र प॒स्त्य॑मसुर हर्य॒तं गोरा॒विष्कृ॑धि॒ हर॑ये॒ सूर्या॑य ।।",

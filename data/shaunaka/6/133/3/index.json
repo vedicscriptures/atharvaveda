@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 6,
+        "sukta": 133,
+        "mantra": 3,
+        "printed_number": 3
+    },
     "number": 3,
     "printed_number": 3,
     "text": "मृ॒त्योर॒हं ब्र॑ह्मचा॒री यदस्मि॑ नि॒र्याच॑न्भू॒तात्पुरु॑षं य॒माय॑।\nतम॒हं ब्रह्म॑णा॒ तप॑सा॒ श्रमे॑णा॒नयै॑नं॒ मेख॑लया सिनामि ।।",

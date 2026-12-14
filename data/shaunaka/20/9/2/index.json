@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 20,
+        "sukta": 9,
+        "mantra": 2,
+        "printed_number": 2
+    },
     "number": 2,
     "printed_number": 2,
     "text": "द्यु॒क्षं सु॒दानुं॒ तवि॑षीभि॒रावृ॑तं गि॒रिं न पु॑रु॒भोज॑सम्।\nक्षु॒मन्तं॒ वाजं॑ श॒तिनं॑ सह॒स्रिणं॑ म॒क्षू गोम॑न्तमीमहे ।।",

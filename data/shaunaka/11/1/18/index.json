@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 11,
+        "sukta": 1,
+        "mantra": 18,
+        "printed_number": null
+    },
     "number": 18,
     "printed_number": null,
     "text": "ब्रह्म॑णा शु॒द्धा उ॒त पू॒ता घृ॒तेन॒ सोम॑स्यां॒शव॑स्तण्डु॒ला य॒ज्ञिया॑ इ॒मे।\nअ॒पः प्र वि॑शत॒ प्रति॑ गृह्णातु वश्च॒रुरि॒मं प॒क्त्वा सु॒कृता॑मेत लो॒कम् ।।",

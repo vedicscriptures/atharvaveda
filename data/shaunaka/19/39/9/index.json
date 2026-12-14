@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 19,
+        "sukta": 39,
+        "mantra": 9,
+        "printed_number": 9
+    },
     "number": 9,
     "printed_number": 9,
     "text": "यं त्वा॒ वेद॒ पूर्व॒ इक्ष्वा॑को॒ यं वा॑ त्वा कुष्ठ का॒म्यः॑।\nयं वा॒ वसो॒ यमात्स्य॒स्तेना॑सि वि॒श्वभे॑षजः ।।",

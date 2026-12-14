@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 11,
+        "sukta": 9,
+        "mantra": 11,
+        "printed_number": null
+    },
     "number": 11,
     "printed_number": null,
     "text": "आ गृ॑ह्णीतं॒ सं बृ॑हतं प्रानापा॒नान्न्य॑र्बुदे।\nनि॑वा॒शा घोषाः॒ सं य॑न्त्व॒मित्रे॑षु समी॒क्षय॑न्रदि॒ते अ॑र्बुदे॒ तव॑ ।।",

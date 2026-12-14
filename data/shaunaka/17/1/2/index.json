@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 17,
+        "sukta": 1,
+        "mantra": 2,
+        "printed_number": 2
+    },
     "number": 2,
     "printed_number": 2,
     "text": "वि॑षास॒हिं सह॑मानं सासहा॒नं सही॑यांसम्।\nसह॑मानं सहो॒जितं॑ स्व॒र्जितं॑ गो॒जितं॑ संधना॒जित॑म्।\nईड्यं॒ नाम॑ ह्व॒ इन्द्र॑म्प्रि॒यो दे॒वानां॑ भूयासम् ।।",

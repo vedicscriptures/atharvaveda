@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 20,
+        "sukta": 17,
+        "mantra": 3,
+        "printed_number": 3
+    },
     "number": 3,
     "printed_number": 3,
     "text": "वि॑षू॒वृदिन्द्रो॒ अमु॑तेरु॒त क्षु॒धः स इद्रा॒यो म॒घवा॒ वस्व॑ ईशते।\nतस्येदि॒मे प्र॑व॒णे स॒प्त सिन्ध॑वो॒ वयो॑ वर्धन्ति वृष॒भस्य॑ शु॒ष्मिणः॑ ।।",

@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 12,
+        "sukta": 1,
+        "mantra": 59,
+        "printed_number": 59
+    },
     "number": 59,
     "printed_number": 59,
     "text": "श॑न्ति॒वा सु॑र॒भिः स्यो॒ना की॒लालो॑ध्नी॒ पय॑स्वती।\nभूमि॒रधि॑ ब्रवीतु मे पृथि॒वी पय॑सा स॒ह ।।",

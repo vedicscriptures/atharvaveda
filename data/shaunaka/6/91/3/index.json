@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 6,
+        "sukta": 91,
+        "mantra": 3,
+        "printed_number": 3
+    },
     "number": 3,
     "printed_number": 3,
     "text": "आप॒ इद्वा उ॑ भेष॒जीरापो॑ अमीव॒चात॑नीः।\nआपो॒ विश्व॑स्य भेष॒जीस्तास्ते॑ कृण्वन्तु भेष॒जम् ।।",

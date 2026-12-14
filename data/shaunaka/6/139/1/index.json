@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 6,
+        "sukta": 139,
+        "mantra": 1,
+        "printed_number": 1
+    },
     "number": 1,
     "printed_number": 1,
     "text": "न्य॑स्ति॒का रु॑रोहिथ सुभगं॒कर॑णी॒ मम॑।\nश॒तं तव॑ प्रता॒नास्त्रय॑स्त्रिंशन्निता॒नाः ।।\nतया॑ सहस्रप॒र्ण्या हृद॑यं शोषयामि ते ।।",

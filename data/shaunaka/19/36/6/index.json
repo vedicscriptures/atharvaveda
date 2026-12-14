@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 19,
+        "sukta": 36,
+        "mantra": 6,
+        "printed_number": 6
+    },
     "number": 6,
     "printed_number": 6,
     "text": "श॒तम॒हं दु॒र्णाम्नी॑नां गन्धर्वाप्स॒रसां॑ श॒तम्।\nश॒तम्श॑श्व॒न्वती॑नां श॒तवा॑रेण वारये ।।",

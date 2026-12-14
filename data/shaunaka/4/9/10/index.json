@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 4,
+        "sukta": 9,
+        "mantra": 10,
+        "printed_number": 10
+    },
     "number": 10,
     "printed_number": 10,
     "text": "यदि॒ वासि॑ त्रैककु॒दं यदि॑ यामु॒नमु॒च्यसे॑।\nउ॒भे ते॑ भ॒द्रे नाम्नी॒ ताभ्यां॑ नः पाह्याञ्जन ।।",

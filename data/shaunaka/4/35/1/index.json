@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 4,
+        "sukta": 35,
+        "mantra": 1,
+        "printed_number": 1
+    },
     "number": 1,
     "printed_number": 1,
     "text": "यमो॑द॒नं प्र॑थम॒जा ऋ॒तस्य॑ प्र॒जाप॑ति॒स्तप॑सा ब्र॒ह्मणे ऽप॑चत्।\nयो लो॒कानां॒ विधृ॑ति॒र्नाभि॒रेषा॒त्तेनौ॑द॒नेनाति॑ तराणि मृ॒त्युम् ।।",

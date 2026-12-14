@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 6,
+        "sukta": 111,
+        "mantra": 3,
+        "printed_number": 3
+    },
     "number": 3,
     "printed_number": 3,
     "text": "दे॑वैन॒सादुन्म॑दित॒मुन्म॑त्त॒म्रक्ष॑स॒स्परि॑।\nकृ॑णोमि वि॒द्वान्भे॑ष॒जं य॒दानु॑न्मदि॒तो ऽस॑ति ।।",

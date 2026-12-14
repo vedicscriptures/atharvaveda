@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 5,
+        "sukta": 14,
+        "mantra": 9,
+        "printed_number": 9
+    },
     "number": 9,
     "printed_number": 9,
     "text": "कृत॑व्यधनि॒ विद्य॒ तं यश्च॒कार॒ तमिज्ज॑हि।\nन त्वामच॑क्रुषे व॒यं व॒धाय॒ सं शि॑शीमहि ।।",

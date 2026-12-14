@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 12,
+        "sukta": 5,
+        "mantra": 63,
+        "printed_number": 63
+    },
     "number": 63,
     "printed_number": 63,
     "text": "ब्र॑ह्म॒ज्यं दे॑व्यघ्न्य॒ आ मूला॑दनु॒संद॑ह ।।",

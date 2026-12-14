@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 14,
+        "sukta": 1,
+        "mantra": 10,
+        "printed_number": 10
+    },
     "number": 10,
     "printed_number": 10,
     "text": "मनो॑ अस्या॒ अन॑ आसी॒द्द्यौरा॑सीदु॒त छ॒दिः।\nशु॒क्राव॑न॒ड्वाहा॑वास्तां॒ यदया॑त्सू॒र्या पति॑म् ।।",

@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 14,
+        "sukta": 2,
+        "mantra": 64,
+        "printed_number": 64
+    },
     "number": 64,
     "printed_number": 64,
     "text": "इ॒हेमावि॑न्द्र॒ सं नु॑द चक्रवा॒केव॒ दंप॑ती।\nप्र॒जयै॑नौ स्वस्त॒कौ विश्व॒मायु॒र्व्य॑श्नुताम् ।।",

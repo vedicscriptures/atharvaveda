@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 9,
+        "sukta": 1,
+        "mantra": 21,
+        "printed_number": 21
+    },
     "number": 21,
     "printed_number": 21,
     "text": "पृ॑थि॒वी द॒ण्डो ऽन्तरि॑क्षं॒ गर्भो॒ द्यौः कशा॑ वि॒द्युत्प्र॑क॒शो हि॑र॒ण्ययो॑ बि॒न्दुः ।।",

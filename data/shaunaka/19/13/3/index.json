@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 19,
+        "sukta": 13,
+        "mantra": 3,
+        "printed_number": 3
+    },
     "number": 3,
     "printed_number": 3,
     "text": "स॒म्क्रन्द॑नेनानिमि॒षेण॑ जि॒ष्णुना॑यो॒ध्येन॑ दुश्च्यव॒नेन॑ धृ॒स्नुना॑।\nतदिन्द्रे॑ण जयत॒ तत्स॑हध्वं॒ युधो॑ नर॒ इषु॑हस्तेन॒ वृष्णा॑ ।।",

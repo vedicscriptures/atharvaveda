@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 20,
+        "sukta": 41,
+        "mantra": 2,
+        "printed_number": 2
+    },
     "number": 2,
     "printed_number": 2,
     "text": "इ॒छनश्व॑स्य॒ यच्छिरः॒ पर्व॑ते॒ष्वप॑श्रितम्।\nतद्वि॑दच्छर्य॒णाव॑ति ।।",

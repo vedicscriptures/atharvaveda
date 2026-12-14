@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 2,
+        "sukta": 12,
+        "mantra": 7,
+        "printed_number": 7
+    },
     "number": 7,
     "printed_number": 7,
     "text": "स॒प्त प्रा॒णान॒ष्टौ म॒न्यस्तांस्ते॑ वृश्चामि॒ ब्रह्म॑णा।\nअया॑ य॒मस्य॒ साद॑नम॒ग्निदू॑तो॒ अरं॑कृतः ।।",

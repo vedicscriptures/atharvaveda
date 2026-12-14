@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 10,
+        "sukta": 6,
+        "mantra": 34,
+        "printed_number": 34
+    },
     "number": 34,
     "printed_number": 34,
     "text": "यस्मै॑ त्वा यज्ञवर्धन॒ मणे॑ प्र॒त्यमु॑चं शि॒वम्।\nतं त्वं श॑तदक्षिण॒ मणे॑ श्रैष्ठ्याय जिन्वतात् ।।",

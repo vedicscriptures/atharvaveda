@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 3,
+        "sukta": 1,
+        "mantra": 2,
+        "printed_number": 2
+    },
     "number": 2,
     "printed_number": 2,
     "text": "यू॒यमु॒ग्रा म॑रुत ई॒दृशे॑ स्था॒भि प्रेत॑ मृ॒णत॒ सह॑ध्वम्।\nअमी॑मृण॒न्वस॑वो नाथि॒ता इ॒मे अ॒ग्निर्ह्ये॑षां दू॒तः प्र॒त्येतु॑ वि॒द्वान् ।।",

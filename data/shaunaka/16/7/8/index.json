@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 16,
+        "sukta": 7,
+        "mantra": 8,
+        "printed_number": 8
+    },
     "number": 8,
     "printed_number": 8,
     "text": "इ॒दम॒हमा॑मुष्याय॒णे॑३ ऽमुष्याः॑ पु॒त्रे दु॒ष्वप्न्यं॑ मृजे ।।",

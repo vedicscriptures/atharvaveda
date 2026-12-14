@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 10,
+        "sukta": 9,
+        "mantra": 24,
+        "printed_number": 24
+    },
     "number": 24,
     "printed_number": 24,
     "text": "यत्ते॒ चर्म॑ शतौदने॒ यानि॒ लोमा॑न्यघ्न्ये।\nआ॒मिक्षां॑ दुह्रतां दा॒त्रे क्षी॒रं स॒र्पिरथो॒ मधु॑ ।।",

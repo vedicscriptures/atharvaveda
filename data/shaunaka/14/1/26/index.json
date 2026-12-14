@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 14,
+        "sukta": 1,
+        "mantra": 26,
+        "printed_number": 26
+    },
     "number": 26,
     "printed_number": 26,
     "text": "नी॑ललोहि॒तं भ॑वति कृ॒त्यास॒क्तिर्व्य॑ज्यते।\nएध॑न्ते अस्या ज्ञा॒तयः॒ पति॑र्ब॒न्धेषु॑ बध्यते ।।",

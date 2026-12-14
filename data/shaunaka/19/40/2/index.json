@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 19,
+        "sukta": 40,
+        "mantra": 2,
+        "printed_number": 2
+    },
     "number": 2,
     "printed_number": 2,
     "text": "मा न॑ आपो मे॒धां मा ब्रह्म॒ प्र म॑थिष्टन।\nसु॑ष्य॒दा यू॒यं स्य॑न्दध्व॒मुप॑हूतो॒ ऽहं सु॒मेधा॑ वर्च॒स्वी ।।",

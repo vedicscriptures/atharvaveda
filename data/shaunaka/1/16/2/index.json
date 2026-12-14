@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 1,
+        "sukta": 16,
+        "mantra": 2,
+        "printed_number": 2
+    },
     "number": 2,
     "printed_number": 2,
     "text": "सीसा॒याध्या॑ह॒ वरु॑णः॒ सीसा॑या॒ग्निरुपा॑वति।\nसीसं॑ म॒ इन्द्रः॒ प्राय॑छ॒त्तद॒ङ्ग या॑तु॒चात॑नम् ।।",

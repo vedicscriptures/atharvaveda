@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 19,
+        "sukta": 32,
+        "mantra": 6,
+        "printed_number": 6
+    },
     "number": 6,
     "printed_number": 6,
     "text": "सह॑स्व नो अ॒भिमा॑तिं॒ सह॑स्व पृतनाय॒तः।\nसह॑स्व॒ सर्वा॑न्दु॒र्हार्दः॑ सु॒हार्दो॑ मे ब॒हून्कृ॑धि ।।",

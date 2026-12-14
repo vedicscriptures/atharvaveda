@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 14,
+        "sukta": 1,
+        "mantra": 16,
+        "printed_number": 16
+    },
     "number": 16,
     "printed_number": 16,
     "text": "द्वे ते॑ च॒क्रे सूर्ये॑ ब्र॒ह्माण॑ ऋतु॒था वि॑दुः।\nअथैकं॑ च॒क्रं यद्गुहा॒ तद॑द्धा॒तय॒ इद्वि॒दुः ।।",

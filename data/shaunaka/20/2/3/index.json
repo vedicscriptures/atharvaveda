@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 20,
+        "sukta": 2,
+        "mantra": 3,
+        "printed_number": 3
+    },
     "number": 3,
     "printed_number": 3,
     "text": "इन्द्रो॑ ब्र॒ह्मा ब्राह्म॑णात्सु॒ष्टुभः॑ स्व॒र्कादृ॒तुना॒ सोमं॑ पिबतु ।।",

@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 20,
+        "sukta": 68,
+        "mantra": 8,
+        "printed_number": 8
+    },
     "number": 8,
     "printed_number": 8,
     "text": "अ॒स्य पी॒त्वा श॑तक्रतो घ॒नो वृ॒त्राणा॑मभवः।\nप्रावो॒ वाजे॑षु वा॒जिन॑म् ।।",

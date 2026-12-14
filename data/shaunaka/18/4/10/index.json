@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 18,
+        "sukta": 4,
+        "mantra": 10,
+        "printed_number": 10
+    },
     "number": 10,
     "printed_number": 10,
     "text": "यू॒यम॑ग्ने शंतमाभिस्त॒नूभि॑रीजा॒नम॒भि लो॒कं स्व॒र्गम्।\nअश्वा॑ भू॒त्वा पृ॑ष्टि॒वाहो॑ वहाथ॒ यत्र॑ दे॒वैः स॑ध॒मादं॒ मद॑न्ति ।।",

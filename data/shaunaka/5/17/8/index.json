@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 5,
+        "sukta": 17,
+        "mantra": 8,
+        "printed_number": 8
+    },
     "number": 8,
     "printed_number": 8,
     "text": "उ॒त यत्पत॑यो॒ दश॑ स्त्रि॒याः पूर्वे॒ अब्रा॑ह्मणाः।\nब्र॒ह्मा चे॒द्धस्त॒मग्र॑ही॒त्स ए॒व पति॑रेक॒धा ।।",

@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 5,
+        "sukta": 12,
+        "mantra": 3,
+        "printed_number": 3
+    },
     "number": 3,
     "printed_number": 3,
     "text": "आ॒जुह्वा॑न॒ ईड्यो॒ बन्द्य॒श्चा या॑ह्यग्ने॒ वसु॑भिः स॒जोषाः॑।\nत्वं दे॒वाना॑मसि यह्व॒ होता॒ स ए॑नान्यक्षीषि॒तो यजी॑यान् ।।",

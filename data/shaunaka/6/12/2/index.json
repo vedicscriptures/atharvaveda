@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 6,
+        "sukta": 12,
+        "mantra": 2,
+        "printed_number": 2
+    },
     "number": 2,
     "printed_number": 2,
     "text": "यद्ब्र॒ह्मभि॒र्यदृषि॑भि॒र्यद्दे॒वैर्वि॑दि॒तं पु॒रा।\nयद्भू॒तं भव्य॑मास॒न्वत्तेना॑ ते वारये वि॒षम् ।।",

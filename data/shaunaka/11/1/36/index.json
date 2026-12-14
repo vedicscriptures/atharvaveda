@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 11,
+        "sukta": 1,
+        "mantra": 36,
+        "printed_number": null
+    },
     "number": 36,
     "printed_number": null,
     "text": "स॒माचि॑नुष्वानुस॒म्प्रया॒ह्यग्ने॑ प॒थः क॑ल्पय देव॒याना॑न्।\nए॒तैः सु॑कृ॒तैरनु॑ गछेम य॒ज्ञं नाके॒ तिष्ठ॑न्त॒मधि॑ स॒प्तर॑श्मौ ।।",

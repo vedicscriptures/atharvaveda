@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 4,
+        "sukta": 14,
+        "mantra": 4,
+        "printed_number": 4
+    },
     "number": 4,
     "printed_number": 4,
     "text": "स्व॑१र्यन्तो॒ नापे॑क्षन्त॒ आ द्यां रो॑हन्ति॒ रोद॑सी।\nय॒ज्ञं ये वि॒श्वतो॑धारं॒ सुवि॑द्वांसो वितेनि॒रे ।।",

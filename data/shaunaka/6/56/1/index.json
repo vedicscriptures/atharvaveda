@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 6,
+        "sukta": 56,
+        "mantra": 1,
+        "printed_number": null
+    },
     "number": 1,
     "printed_number": null,
     "text": "मा नो॑ देवा॒ अहि॑र्वधी॒त्सतो॑कान्त्स॒हपु॑रुषान्।\nसम्य॑तं॒ न वि ष्प॑र॒द्व्यात्तं॒ न सं य॑म॒न्नमो॑ देवज॒नेभ्यः॑।",

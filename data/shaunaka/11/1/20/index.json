@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 11,
+        "sukta": 1,
+        "mantra": 20,
+        "printed_number": null
+    },
     "number": 20,
     "printed_number": null,
     "text": "स॒हस्र॑पृष्ठः श॒तधा॑रो॒ अक्षि॑तो ब्रह्मौद॒नो दे॑व॒यानः॑ स्व॒र्गः।\nअ॒मूंस्त॒ आ द॑धामि प्र॒जया॑ रेषयैनान्बलिहा॒राय॑ मृडता॒न्मह्य॑मे॒व ।।",

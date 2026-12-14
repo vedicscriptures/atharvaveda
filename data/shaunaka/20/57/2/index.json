@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 20,
+        "sukta": 57,
+        "mantra": 2,
+        "printed_number": 2
+    },
     "number": 2,
     "printed_number": 2,
     "text": "उप॑ नः॒ सव॒ना ग॑हि॒ सोम॑स्य सोमपाह्पिब।\nगो॒दा इद्रे॒वतो॒ मदः॑ ।।",

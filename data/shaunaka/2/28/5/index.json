@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 2,
+        "sukta": 28,
+        "mantra": 5,
+        "printed_number": 5
+    },
     "number": 5,
     "printed_number": 5,
     "text": "इ॒मम॒ग्ने आयु॑षे॒ वर्च॑से नय प्रि॒यं रेतो॑ वरुण मित्र राजन्।\nमा॒तेवा॑स्मा अदिते॒ शर्म॑ यछ॒ विश्वे॑ देवा ज॒रद॑ष्टि॒र्यथास॑त् ।।",

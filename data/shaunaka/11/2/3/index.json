@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 11,
+        "sukta": 2,
+        "mantra": 3,
+        "printed_number": null
+    },
     "number": 3,
     "printed_number": null,
     "text": "क्रन्दा॑य ते प्रा॒णाय॒ याश्च॑ ते भव॒ रोप॑यः।\nनम॑स्ते रुद्र कृण्मः सहस्रा॒क्षाया॑मर्त्य ।।",

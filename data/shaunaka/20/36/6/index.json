@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 20,
+        "sukta": 36,
+        "mantra": 6,
+        "printed_number": 6
+    },
     "number": 6,
     "printed_number": 6,
     "text": "अ॒या ह॒ त्यं मा॒यया॑ वावृधा॒नं म॑नो॒जुवा॑ स्वतवः॒ पर्व॑तेन।\nअच्यु॑ता चिद्वीलि॒ता स्वो॑जो रु॒जो वि दृ॒ल्हा धृ॑ष॒ता वि॑रप्शिन् ।।",

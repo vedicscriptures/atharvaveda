@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 10,
+        "sukta": 7,
+        "mantra": 38,
+        "printed_number": 38
+    },
     "number": 38,
     "printed_number": 38,
     "text": "म॒हद्य॒क्षं भुव॑नस्य॒ मध्ये॒ तप॑सि क्रा॒न्तं स॑लि॒लस्य॑ पृ॒ष्ठे।\nतस्मि॑न्छ्रयन्ते॒ य उ॒ के च॑ दे॒वा वृ॒क्षस्य॒ स्कन्धः॑ प॒रित॑ इव॒ शाखाः॑ ।।",

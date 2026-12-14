@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 7,
+        "sukta": 65,
+        "mantra": 2,
+        "printed_number": 2
+    },
     "number": 2,
     "printed_number": 2,
     "text": "यद्दु॑ष्कृ॒तं यच्छम॑लं॒ यद्वा॑ चेरिम पा॒पया॑।\nत्वया॒ तद्वि॑श्वतोमु॒खापा॑मा॒र्गाप॑ मृज्महे ।।",

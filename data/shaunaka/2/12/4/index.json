@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 2,
+        "sukta": 12,
+        "mantra": 4,
+        "printed_number": 4
+    },
     "number": 4,
     "printed_number": 4,
     "text": "अ॑शी॒तिभि॑स्ति॒सृभिः॑ साम॒गेभि॑रादि॒त्येभि॒र्वसु॑भि॒रङ्गि॑रोभिः।\nइ॑ष्टापू॒र्तम॑वतु नः पितॄ॒णामामुं द॑दे॒ हर॑सा॒ दैव्ये॑न ।।",

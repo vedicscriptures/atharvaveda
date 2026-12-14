@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 11,
+        "sukta": 2,
+        "mantra": 24,
+        "printed_number": null
+    },
     "number": 24,
     "printed_number": null,
     "text": "तुभ्य॑मार॒ण्याः प॒शवो॑ मृ॒गा वने॑ हि॒ता हं॒साः सु॑प॒र्णाः श॑कु॒ना वयां॑सि।\nतव॑ य॒क्षं प॑शुपते अ॒प्स्व॒न्तस्तुभ्यं॑ क्षरन्ति दि॒व्या आपो॑ वृ॒धे ।।",

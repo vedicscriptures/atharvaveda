@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 20,
+        "sukta": 128,
+        "mantra": 15,
+        "printed_number": 15
+    },
     "number": 15,
     "printed_number": 15,
     "text": "पृ॒ष्ठं धाव॑न्तं ह॒र्योरौच्चैः॑ श्रव॒सम॑ब्रुवन्।\nस्व॒स्त्यश्व॒ जैत्रा॒येन्द्र॒मा व॑ह सु॒स्रज॑म् ।।",

@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 10,
+        "sukta": 2,
+        "mantra": 7,
+        "printed_number": 7
+    },
     "number": 7,
     "printed_number": 7,
     "text": "हन्वो॒र्हि जि॒ह्वामद॑धात्पुरू॒चीमधा॑ म॒हीमधि॑ शिश्राय॒ वाच॑म्।\nस आ व॑रीवर्ति॒ भुव॑नेष्व॒न्तर॒पो वसा॑नः॒ क उ॒ तच्चि॑केत ।।",

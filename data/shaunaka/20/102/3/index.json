@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 20,
+        "sukta": 102,
+        "mantra": 3,
+        "printed_number": 3
+    },
     "number": 3,
     "printed_number": 3,
     "text": "वृष॑णं त्वा व॒यं वृ॑ष॒न्वृष॑णः॒ समि॑धीमहि।\nअग्ने॒ दीद्य॑तं बृ॒हत् ।।",

@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 4,
+        "sukta": 36,
+        "mantra": 6,
+        "printed_number": 6
+    },
     "number": 6,
     "printed_number": 6,
     "text": "तप॑नो अस्मि पिशा॒चाना॑म्व्या॒घ्रो गोम॑तामिव।\nश्वानः॑ सिं॒हमि॑व दृ॒ष्ट्वा ते न वि॑न्दन्ते॒ न्यञ्च॑नम् ।।",

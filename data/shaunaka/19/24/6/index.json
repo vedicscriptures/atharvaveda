@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 19,
+        "sukta": 24,
+        "mantra": 6,
+        "printed_number": 6
+    },
     "number": 6,
     "printed_number": 6,
     "text": "परी॒दं वासो॑ अधिथाः स्व॒स्तये ऽभू॑र्वापी॒नाम॑भिशस्ति॒पा उ॑।\nश॒तं च॒ जीव॑ श॒रदः॑ पुरू॒चीर्वसू॑नि॒ चारु॒र्वि भ॑जासि॒ जीव॑न् ।।",

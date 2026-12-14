@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 9,
+        "sukta": 5,
+        "mantra": 29,
+        "printed_number": 29
+    },
     "number": 29,
     "printed_number": 29,
     "text": "अ॑नुपू॒र्वव॑त्सां धे॒नुम॑न॒ड्वाह॑मुप॒बर्ह॑णम्।\nवासो॒ हिर॑ण्यं द॒त्त्वा ते य॑न्ति॒ दिव॑मुत्त॒माम् ।।",

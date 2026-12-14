@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 3,
+        "sukta": 14,
+        "mantra": 3,
+        "printed_number": 3
+    },
     "number": 3,
     "printed_number": 3,
     "text": "सं॑जग्मा॒ना अबि॑भ्युषीर॒स्मिन्गो॒ष्ठे क॑री॒षिणीः॑।\nबिभ्र॑तीः सो॒म्यं मध्व॑नमी॒वा उ॒पेत॑न ।।",

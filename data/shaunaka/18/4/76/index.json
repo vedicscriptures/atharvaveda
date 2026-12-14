@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 18,
+        "sukta": 4,
+        "mantra": 76,
+        "printed_number": 76
+    },
     "number": 76,
     "printed_number": 76,
     "text": "ए॒तत्ते॑ ततामह स्व॒धा ये च॒ त्वामनु॑ ।।",

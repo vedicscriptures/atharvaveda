@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 14,
+        "sukta": 2,
+        "mantra": 21,
+        "printed_number": 21
+    },
     "number": 21,
     "printed_number": 21,
     "text": "शर्म॒ वर्मै॒तदा ह॑रा॒स्यै नार्या॑ उप॒स्तिरे॑।\nसिनी॑वालि॒ प्र जा॑यतां॒ भग॑स्य सुम॒ताव॑सत् ।।",

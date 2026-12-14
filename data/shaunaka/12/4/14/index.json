@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 12,
+        "sukta": 4,
+        "mantra": 14,
+        "printed_number": 14
+    },
     "number": 14,
     "printed_number": 14,
     "text": "यथा॑ शेव॒धिर्निहि॑तो ब्राह्म॒णानां॒ तथा॑ व॒शा।\nतामे॒तद॒छाय॑न्ति॒ यस्मि॒न्कस्मिं॑श्च॒ जाय॑ते ।।",

@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 3,
+        "sukta": 17,
+        "mantra": 8,
+        "printed_number": 8
+    },
     "number": 8,
     "printed_number": 8,
     "text": "सीते॒ वन्दा॑महे त्वा॒र्वाची॑ सुभगे भव।\nयथा॑ नः सु॒मना॒ असो॒ यथा॑ नः सुप॒ला भुवः॑ ।।",

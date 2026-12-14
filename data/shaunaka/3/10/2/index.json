@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 3,
+        "sukta": 10,
+        "mantra": 2,
+        "printed_number": 2
+    },
     "number": 2,
     "printed_number": 2,
     "text": "यां दे॒वाः प्र॑ति॒नन्द॑न्ति॒ रात्रि॑म्धे॒नुमु॑पाय॒तीम्।\nसं॑वत्स॒रस्य॒ या पत्नी॒ सा नो॑ अस्तु सुमङ्ग॒ली ।।",

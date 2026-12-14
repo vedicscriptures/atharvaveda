@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 19,
+        "sukta": 8,
+        "mantra": 4,
+        "printed_number": 4
+    },
     "number": 4,
     "printed_number": 4,
     "text": "अ॑नुह॒वं प॑रिह॒वं प॑रिवा॒दं प॑रिक्ष॒वम्।\nसर्वै॑र्मे रिक्तकु॒म्भान्परा॒ तान्त्सवि॑तः सुव ।।",

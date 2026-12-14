@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 11,
+        "sukta": 8,
+        "mantra": 15,
+        "printed_number": null
+    },
     "number": 15,
     "printed_number": null,
     "text": "शिरो॒ हस्ता॒वथो॒ मुखं॑ जि॒ह्वां ग्री॒वाश्च॒ कीक॑साः।\nत्व॒चा प्रा॒वृत्य॒ सर्वं॒ तत्सं॒धा सम॑दधान्म॒ही ।।",

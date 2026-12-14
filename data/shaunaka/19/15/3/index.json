@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 19,
+        "sukta": 15,
+        "mantra": 3,
+        "printed_number": 3
+    },
     "number": 3,
     "printed_number": 3,
     "text": "इन्द्र॑स्त्रा॒तोत वृ॑त्र॒हा प॑र॒स्पानो॒ वरे॑ण्यः।\nस र॑क्षि॒ता च॑रम॒तः स म॑ध्य॒तः स प॒श्चात्स पु॒रस्ता॑न्नो अस्तु ।।",

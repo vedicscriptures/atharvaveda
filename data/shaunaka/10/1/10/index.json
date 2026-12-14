@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 10,
+        "sukta": 1,
+        "mantra": 10,
+        "printed_number": 10
+    },
     "number": 10,
     "printed_number": 10,
     "text": "यद्दु॒र्भगां॒ प्रस्न॑पितां मृ॒तव॑त्सामुपेयि॒म।\nअपै॑तु॒ सर्वं॒ मत्पा॒पं द्रवि॑णं॒ मोप॑ तिष्ठतु ।।",

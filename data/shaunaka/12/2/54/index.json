@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 12,
+        "sukta": 2,
+        "mantra": 54,
+        "printed_number": 54
+    },
     "number": 54,
     "printed_number": 54,
     "text": "इ॒षीकां॒ जर॑तीमि॒ष्ट्वा ति॒ल्पिञ्जं॒ दण्ड॑नं न॒डम्।\nतमिन्द्र॑ इ॒ध्मम्कृ॒त्वा य॒मस्या॒ग्निं नि॒राद॑धौ ।।",

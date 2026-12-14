@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 11,
+        "sukta": 7,
+        "mantra": 18,
+        "printed_number": null
+    },
     "number": 18,
     "printed_number": null,
     "text": "समृ॑द्धि॒रोज॒ आकु॑तिः क्ष॒त्रं रा॒ष्ट्रं षडु॒र्व्यः॑।\nसं॑वत्स॒रो ऽध्युच्छि॑स्त॒ इडा॑ प्रै॒षा ग्रहा॑ ह॒विः ।।",

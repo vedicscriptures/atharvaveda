@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 9,
+        "sukta": 6,
+        "mantra": 16,
+        "printed_number": 16
+    },
     "number": 16,
     "printed_number": 16,
     "text": "शूर्पं॑ प॒वित्रं॒ तुषा॑ ऋजी॒षाभि॒षव॑णी॒रापः॑ ।।",

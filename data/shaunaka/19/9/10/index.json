@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 19,
+        "sukta": 9,
+        "mantra": 10,
+        "printed_number": 10
+    },
     "number": 10,
     "printed_number": 10,
     "text": "शं नो॒ ग्रहा॑श्चान्द्रम॒साः शमा॑दि॒त्यश्च॑ राहु॒णा।\nशं नो॑ मृ॒त्युर्धू॒मके॑तुः॒ शं रु॒द्रास्ति॒ग्मते॑जसः ।।",

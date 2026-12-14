@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 13,
+        "sukta": 1,
+        "mantra": 23,
+        "printed_number": 23
+    },
     "number": 23,
     "printed_number": 23,
     "text": "इ॒दं सदो॒ रोहि॑णी॒ रोहि॑तस्या॒सौ पन्थाः॒ पृष॑ती॒ येन॒ याति॑।\nतां ग॑न्ध॒र्वाः क॒श्यपा॒ उन्न॑यन्ति॒ तां र॑क्षन्ति क॒वयो ऽप्र॑मादम् ।।",

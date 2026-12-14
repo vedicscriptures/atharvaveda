@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 19,
+        "sukta": 30,
+        "mantra": 1,
+        "printed_number": 1
+    },
     "number": 1,
     "printed_number": 1,
     "text": "यत्ते॑ दर्भ ज॒रामृ॑त्यु श॒तं वर्म॑सु॒ वर्म॑ ते।\nतेने॒मं व॒र्मिणं॑ कृ॒त्वा स॒पत्नां॑ ज॒हि वी॒र्यैः॑ ।।",

@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 11,
+        "sukta": 8,
+        "mantra": 20,
+        "printed_number": null
+    },
     "number": 20,
     "printed_number": null,
     "text": "स्तेयं॑ दुष्कृ॒तं वृ॑जि॒नं स॒त्यं य॒ज्ञो यशो॑ बृ॒हत्।\nबलं॑ च क्ष॒त्रमोज॑श्च॒ शरी॑र॒मनु॒ प्रावि॑शन् ।।",

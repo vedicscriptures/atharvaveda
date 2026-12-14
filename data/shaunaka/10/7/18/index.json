@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 10,
+        "sukta": 7,
+        "mantra": 18,
+        "printed_number": 18
+    },
     "number": 18,
     "printed_number": 18,
     "text": "यस्य॒ शिरो॑ वैश्वान॒रश्चक्षु॒रङ्गि॑र॒सो ऽभ॑वन्।\nअङ्गा॑नि॒ यस्य॑ या॒तवः॑ स्क॒म्भं तं ब्रू॑हि कत॒मः स्वि॑दे॒व सः ।।",

@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 4,
+        "sukta": 11,
+        "mantra": 6,
+        "printed_number": 6
+    },
     "number": 6,
     "printed_number": 6,
     "text": "येन॑ दे॒वाः स्व॑रारुरु॒हुर्हि॒त्वा शरी॑रम॒मृत॑स्य॒ नाभि॑म्।\nतेन॑ गेष्म सुकृ॒तस्य॑ लो॒कं घ॒र्मस्य॑ व्र॒तेन॒ तप॑सा यश॒स्यवः॑ ।।",

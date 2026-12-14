@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 8,
+        "sukta": 2,
+        "mantra": 11,
+        "printed_number": 11
+    },
     "number": 11,
     "printed_number": 11,
     "text": "कृ॒णोमि॑ ते प्राणापा॒नौ ज॒रां मृ॒त्युं दी॒र्घमायुः॑ स्व॒स्ति।\nवै॑वस्व॒तेन॒ प्रहि॑तान्यमदू॒तांश्च॑र॒तो ऽप॑ सेधामि॒ सर्वा॑न् ।।",

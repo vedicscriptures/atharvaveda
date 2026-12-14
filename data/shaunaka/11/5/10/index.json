@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 11,
+        "sukta": 5,
+        "mantra": 10,
+        "printed_number": null
+    },
     "number": 10,
     "printed_number": null,
     "text": "अ॒र्वाग॒न्यः प॒रो अ॒न्यो दि॒वस्पृ॒ष्ठाद्गुहा॑ नि॒धी निहि॑तौ॒ ब्राह्म॑णस्य।\nतौ र॑क्षति॒ तप॑सा ब्रह्मचा॒री तत्केव॑लं कृणुते॒ ब्रह्म॑ वि॒द्वान् ।।",

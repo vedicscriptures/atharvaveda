@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 8,
+        "sukta": 8,
+        "mantra": 10,
+        "printed_number": 10
+    },
     "number": 10,
     "printed_number": 10,
     "text": "मृ॒त्यवे॒ ऽमून्प्र य॑छामि मृत्युपा॒शैर॒मी सि॒ताः।\nमृ॒त्योर्ये अ॑घा॒ला दू॒तास्तेभ्य॑ एना॒न्प्रति॑ नयामि ब॒द्ध्वा ।।",

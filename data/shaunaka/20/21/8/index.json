@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 20,
+        "sukta": 21,
+        "mantra": 8,
+        "printed_number": 8
+    },
     "number": 8,
     "printed_number": 8,
     "text": "त्वं कर॑ञ्जमु॒त प॒र्णयं॑ वधी॒स्तेजि॑ष्ठयातिथि॒ग्वस्य॑ वर्त॒नी।\nत्वं श॒ता वङ्गृ॑दस्याभिन॒त्पुरो॑ ऽनानु॒दः परि॑षूता ऋ॒जिश्व॑ना ।।",

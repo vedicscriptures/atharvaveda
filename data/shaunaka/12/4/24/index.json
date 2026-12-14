@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 12,
+        "sukta": 4,
+        "mantra": 24,
+        "printed_number": 24
+    },
     "number": 24,
     "printed_number": 24,
     "text": "दे॒वा व॒शाम॑याच॒न्यस्मि॒न्नग्रे॒ अजा॑यत।\nतामे॒तां वि॑द्या॒न्नार॑दः स॒ह दे॒वैरुदा॑जत ।।",

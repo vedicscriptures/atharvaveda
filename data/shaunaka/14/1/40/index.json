@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 14,
+        "sukta": 1,
+        "mantra": 40,
+        "printed_number": 40
+    },
     "number": 40,
     "printed_number": 40,
     "text": "शं ते॒ हिर॑ण्यं॒ शमु॑ स॒न्त्वापः॒ शं मे॒थिर्भ॑वतु॒ शं यु॒गस्य॒ तर्द्म॑।\nशं त॒ आपः॑ श॒तप॑वित्रा भवन्तु॒ शमु॒ पत्या॑ त॒न्व॑१ं॒ सं स्पृ॑शस्व ।।",

@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 12,
+        "sukta": 1,
+        "mantra": 48,
+        "printed_number": 48
+    },
     "number": 48,
     "printed_number": 48,
     "text": "म॒ल्वं बिभ्र॑ती गुरु॒भृद्भ॑द्रपा॒पस्य॑ नि॒धनं॑ तिति॒क्षुः।\nव॑रा॒हेण॑ पृथि॒वी सं॑विदा॒ना सू॑क॒राय॒ वि जि॑हीते मृ॒गाय॑ ।।",

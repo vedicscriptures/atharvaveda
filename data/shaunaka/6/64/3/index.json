@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 6,
+        "sukta": 64,
+        "mantra": 3,
+        "printed_number": 3
+    },
     "number": 3,
     "printed_number": 3,
     "text": "स॑मा॒नी व॒ आकू॑तिः समा॒ना हृद॑यानि वः।\nस॑मा॒नम॑स्तु वो॒ मनः॒ यथा॑ वः॒ सुस॒हास॑ति ।।",

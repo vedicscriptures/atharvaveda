@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 20,
+        "sukta": 12,
+        "mantra": 2,
+        "printed_number": 2
+    },
     "number": 2,
     "printed_number": 2,
     "text": "अया॑मि॒ घोष॑ इन्द्र दे॒वजा॑मिरिर॒ज्यन्त॒ यच्छु॒रुधो॒ विवा॑चि।\nन॒हि स्वमायु॑श्चिकि॒ते जने॑षु॒ तानीदंहां॒स्यति॑ पर्ष्य॒स्मान् ।।",

@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 2,
+        "sukta": 32,
+        "mantra": 1,
+        "printed_number": 1
+    },
     "number": 1,
     "printed_number": 1,
     "text": "उ॒द्यन्ना॑दि॒त्यः क्रिमी॑न्हन्तु नि॒म्रोच॑न्हन्तु र॒श्मिभिः॑।\nये अ॒न्तः क्रिम॑यो॒ गवि॑ ।।",

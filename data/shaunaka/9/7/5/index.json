@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 9,
+        "sukta": 7,
+        "mantra": 5,
+        "printed_number": 5
+    },
     "number": 5,
     "printed_number": 5,
     "text": "श्ये॒नः क्रो॒तो ऽन्तरि॑क्षं पाज॒स्य॑१ं॒ बृह॒स्पतिः॑ क॒कुद्बृ॑ह॒तीः कीक॑साः ।।",

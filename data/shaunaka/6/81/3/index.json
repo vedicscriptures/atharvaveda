@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 6,
+        "sukta": 81,
+        "mantra": 3,
+        "printed_number": 3
+    },
     "number": 3,
     "printed_number": 3,
     "text": "यं प॑रिह॒स्तमबि॑भ॒रदि॑तिः पुत्रका॒म्या।\nत्वष्टा॒ तम॑स्या॒ आ ब॑ध्ना॒द्यथा॑ पु॒त्रं जना॑द् ।।",

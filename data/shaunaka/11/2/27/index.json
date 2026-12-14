@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 11,
+        "sukta": 2,
+        "mantra": 27,
+        "printed_number": null
+    },
     "number": 27,
     "printed_number": null,
     "text": "भ॒वो दि॒वो भ॒व ई॑शे पृथि॒व्या भ॒व आ प॑प्र उ॒र्व॒न्तरि॑क्षम्।\nतस्मै॒ नमो॑ यत॒मस्यां॑ दि॒शीतः ।।",

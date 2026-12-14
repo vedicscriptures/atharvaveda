@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 15,
+        "sukta": 13,
+        "mantra": 2,
+        "printed_number": 2
+    },
     "number": 2,
     "printed_number": 2,
     "text": "ये पृ॑थि॒व्यां पुन्या॑ लो॒कास्ताने॒व तेनाव॑ रुन्द्धे ।।",

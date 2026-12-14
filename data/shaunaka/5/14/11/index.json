@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 5,
+        "sukta": 14,
+        "mantra": 11,
+        "printed_number": 11
+    },
     "number": 11,
     "printed_number": 11,
     "text": "उदे॒णीव॑ वार॒ण्य॑भि॒स्कन्धं॑ मृ॒गीव॑।\nकृ॒त्या क॒र्तार॑मृछतु ।।",

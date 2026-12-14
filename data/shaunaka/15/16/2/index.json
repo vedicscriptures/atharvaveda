@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 15,
+        "sukta": 16,
+        "mantra": 2,
+        "printed_number": null
+    },
     "number": 2,
     "printed_number": null,
     "text": "तस्य॒ व्रात्य॑स्य।\nयो ऽस्य॑ द्वि॒तीयो॑ ऽपा॒नः साष्ट॑का।",

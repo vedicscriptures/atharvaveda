@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 4,
+        "sukta": 32,
+        "mantra": 1,
+        "printed_number": 1
+    },
     "number": 1,
     "printed_number": 1,
     "text": "यस्ते॑ म॒न्यो ऽवि॑धद्वज्र सायक॒ सह॒ ओजः॑ पुष्यति॒ विश्व॑मानु॒षक्।\nसा॒ह्याम॒ दास॒मार्यं॒ त्वया॑ यु॒जा व॒यं सह॑स्कृतेन॒ सह॑सा॒ सह॑स्वता ।।",

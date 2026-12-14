@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 20,
+        "sukta": 68,
+        "mantra": 3,
+        "printed_number": 3
+    },
     "number": 3,
     "printed_number": 3,
     "text": "अथा॑ ते॒ अन्त॑मानां वि॒द्याम॑ सुमती॒नाम्।\nमा नो॒ अति॑ ख्य॒ आ ग॑हि ।।",

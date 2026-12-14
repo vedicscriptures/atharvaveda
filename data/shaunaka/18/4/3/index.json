@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 18,
+        "sukta": 4,
+        "mantra": 3,
+        "printed_number": 3
+    },
     "number": 3,
     "printed_number": 3,
     "text": "ऋ॒तस्य॒ पन्था॒मनु॑ पश्य सा॒ध्वङ्गि॑रसः सु॒कृतो॒ येन॒ यन्ति॑।\nतेभि॒र्याहि॑ प॒थिभिः॑ स्व॒र्गं यत्रा॑दि॒त्या मधु॑ भ॒क्षय॑न्ति तृ॒तीये॒ नाके॒ अधि॒ वि श्र॑यस्व ।।",

@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 20,
+        "sukta": 70,
+        "mantra": 2,
+        "printed_number": 2
+    },
     "number": 2,
     "printed_number": 2,
     "text": "दे॑व॒यन्तो॒ यथा॑ म॒तिमछा॑ वि॒दद्व॑सुं॒ गिरः॑।\nम॒हाम॑नूषत श्रु॒तम् ।।",

@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 20,
+        "sukta": 142,
+        "mantra": 3,
+        "printed_number": 3
+    },
     "number": 3,
     "printed_number": 3,
     "text": "यदु॑षो॒ यासि॑ भा॒नुना॒ सं सूर्ये॑ण रोचसे।\nआ हा॒यम॒श्विनो॒ रथो॑ व॒र्तिर्या॑ति नृ॒पाय्य॑म् ।।",

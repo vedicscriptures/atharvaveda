@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 12,
+        "sukta": 4,
+        "mantra": 34,
+        "printed_number": 34
+    },
     "number": 34,
     "printed_number": 34,
     "text": "यथाज्यं॒ प्रगृ॑हीतमालु॒म्पेत्स्रु॒चो अ॒ग्नये॑।\nए॒वा ह॑ ब्र॒ह्मभ्यो॑ व॒शाम॒ग्नय॒ आ वृ॑श्च॒ते ऽद॑दत् ।।",

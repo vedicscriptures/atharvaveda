@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 5,
+        "sukta": 14,
+        "mantra": 3,
+        "printed_number": 3
+    },
     "number": 3,
     "printed_number": 3,
     "text": "रि॑श्यस्येव परीशा॒सं प॑रि॒कृत्य॒ परि॑ त्व॒चः।\nकृ॒त्यां कृ॑त्या॒कृते॑ देवा नि॒ष्कमि॑व॒ प्रति॑ मुञ्चत ।।",

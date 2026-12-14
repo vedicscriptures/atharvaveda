@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 20,
+        "sukta": 46,
+        "mantra": 2,
+        "printed_number": 2
+    },
     "number": 2,
     "printed_number": 2,
     "text": "स नः॒ पप्रिः॑ पारयाति स्व॒स्ति ना॒वा पु॑रुहू॒तः।\nइन्द्रो॒ विश्वा॒ अति॒ द्विषः॑ ।।",

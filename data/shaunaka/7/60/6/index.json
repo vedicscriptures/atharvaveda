@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 7,
+        "sukta": 60,
+        "mantra": 6,
+        "printed_number": 6
+    },
     "number": 6,
     "printed_number": 6,
     "text": "सू॒नृता॑वन्तः सु॒भगा॒ इरा॑वन्तो हसामु॒दाः।\nअ॑तृ॒ष्या अ॑क्सु॒ध्या स्त॒ गृहा॒ मास्मद्बि॑भीतन ।।",

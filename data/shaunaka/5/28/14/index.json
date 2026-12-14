@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 5,
+        "sukta": 28,
+        "mantra": 14,
+        "printed_number": 14
+    },
     "number": 14,
     "printed_number": 14,
     "text": "घृ॒तादुल्लु॑प्त॒म्मधु॑ना॒ सम॑क्तं भूमिदृं॒हमच्यु॑तम्पारयि॒ष्णु।\nभि॒न्दत्स॒पत्ना॒नध॑रांश्च कृ॒ण्वदा मा॑ रोह मह॒ते सौभ॑गाय ।।",

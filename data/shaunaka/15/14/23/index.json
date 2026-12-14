@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 15,
+        "sukta": 14,
+        "mantra": 23,
+        "printed_number": 23
+    },
     "number": 23,
     "printed_number": 23,
     "text": "स यत्सर्वा॑न्नन्तर्दे॒शाननु॒ व्यच॑लत्परमे॒ष्ठी भू॒त्वानु॒व्य॑चल॒द्ब्रह्मा॑न्ना॒दं कृ॒त्वा ।।",

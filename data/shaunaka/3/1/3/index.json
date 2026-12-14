@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 3,
+        "sukta": 1,
+        "mantra": 3,
+        "printed_number": 3
+    },
     "number": 3,
     "printed_number": 3,
     "text": "अ॑मित्रसे॒नां म॑घवन्न॒स्मान्छ॑त्रूय॒तीम॒भि।\nयु॒वं तामि॑न्द्र वृत्रहन्न॒ग्निश्च॑ दहतं॒ प्रति॑ ।।",

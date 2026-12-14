@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 19,
+        "sukta": 18,
+        "mantra": 7,
+        "printed_number": 7
+    },
     "number": 7,
     "printed_number": 7,
     "text": "वि॒श्वक॑र्माणं॒ ते स॑प्तऋ॒षिव॑न्तमृछन्तु।\nये मा॑ ऽघा॒यव॒ उदी॑च्या दि॒शो ऽभि॒दासा॑न् ।।",

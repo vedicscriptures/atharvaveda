@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 10,
+        "sukta": 8,
+        "mantra": 39,
+        "printed_number": 39
+    },
     "number": 39,
     "printed_number": 39,
     "text": "यद॑न्त॒रा द्यावा॑पृथि॒वी अ॒ग्निरैत्प्र॒दह॑न्विश्वदा॒व्यः॑।\nयत्राति॑ष्ठ॒न्नेक॑पत्नीः प॒रस्ता॒त्क्वे॑वासीन्मात॒रिश्वा॑ त॒दानी॑म् ।।",

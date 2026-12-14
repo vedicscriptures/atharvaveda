@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 3,
+        "sukta": 26,
+        "mantra": 2,
+        "printed_number": 2
+    },
     "number": 2,
     "printed_number": 2,
     "text": "ये॑३ ऽस्यां स्थ दक्षि॑णायां दि॒श्य॑वि॒ष्यवो॒ नाम॑ दे॒वास्तेषां॑ वः॒ काम॒ इष॑वः।\nते नो॑ मृडत॒ ते नो ऽधि॑ ब्रूत॒ तेभ्यो॑ वो॒ नम॒स्तेभ्यो॑ वः॒ स्वाहा॑ ।।",

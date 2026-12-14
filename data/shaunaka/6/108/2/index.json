@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 6,
+        "sukta": 108,
+        "mantra": 2,
+        "printed_number": 2
+    },
     "number": 2,
     "printed_number": 2,
     "text": "मे॒धाम॒हं प्र॑थ॒मां ब्रह्म॑ण्वतीं॒ ब्रह्म॑जूता॒मृषि॑ष्टुताम्।\nप्रपी॑तां ब्रह्मचा॒रिभि॑र्दे॒वाना॒मव॑से हुवे ।।",

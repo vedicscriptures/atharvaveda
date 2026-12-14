@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 9,
+        "sukta": 1,
+        "mantra": 10,
+        "printed_number": 10
+    },
     "number": 10,
     "printed_number": 10,
     "text": "स्त॑नयि॒त्नुस्ते॒ वाक्प्र॑जापते॒ वृषा॒ शुष्मं॑ क्षिपसि॒ भूम्या॒मधि॑।\nअ॒ग्नेर्वाता॑न्मधुक॒शा हि ज॒ज्ञे म॒रुता॑मु॒ग्रा न॒प्तिः ।।",

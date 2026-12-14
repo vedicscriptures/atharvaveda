@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 11,
+        "sukta": 7,
+        "mantra": 7,
+        "printed_number": null
+    },
     "number": 7,
     "printed_number": null,
     "text": "रा॑ज॒सूयं॑ वाज॒पेय॑मग्निष्टो॒मः तद॑ध्व॒रः।\nअ॑र्काश्वमे॒धावुच्छि॑ष्टे जी॒वब॑र्हिर्म॒दिन्त॑मः ।।",

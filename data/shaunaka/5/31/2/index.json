@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 5,
+        "sukta": 31,
+        "mantra": 2,
+        "printed_number": 2
+    },
     "number": 2,
     "printed_number": 2,
     "text": "यां ते॑ च॒क्रुः कृ॑क॒वाका॑व॒जे वा॒ यां कु॑री॒रिणि॑।\nअव्यां॑ ते कृ॒त्यां याम्च॒क्रुः पुनः॒ प्रति॑ हरामि॒ ताम् ।।",

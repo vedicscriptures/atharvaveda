@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 4,
+        "sukta": 33,
+        "mantra": 6,
+        "printed_number": 6
+    },
     "number": 6,
     "printed_number": 6,
     "text": "त्वं हि वि॑श्वतोमुख वि॒श्वतः॑ परि॒भूर॑सि।\nअप॑ नः॒ शोशु॑चद॒घम् ।।",

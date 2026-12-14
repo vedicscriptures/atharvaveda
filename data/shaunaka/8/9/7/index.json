@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 8,
+        "sukta": 9,
+        "mantra": 7,
+        "printed_number": 7
+    },
     "number": 7,
     "printed_number": 7,
     "text": "षट्त्वा॑ पृछाम॒ ऋष॑यः कश्यपे॒मे त्वं हि यु॒क्तं यु॑यु॒क्षे योग्यं॑ च।\nवि॒राज॑माहु॒र्ब्रह्म॑णः पि॒तरं॒ तां नो॒ वि धे॑हि यति॒धा सखि॑भ्यः ।।",

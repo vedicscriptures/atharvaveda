@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 20,
+        "sukta": 141,
+        "mantra": 2,
+        "printed_number": 2
+    },
     "number": 2,
     "printed_number": 2,
     "text": "यदिन्द्रे॑ण स॒रथं॑ या॒थो अ॑श्विना॒ यद्वा॑ वा॒युना॒ भव॑थः॒ समो॑कसा।\nयदा॑दि॒त्येभि॑रृ॒भुभिः॑ स॒जोष॑सा॒ यद्वा॒ विष्णो॑र्वि॒क्रम॑णेषु॒ तिष्ठ॑थः ।।",

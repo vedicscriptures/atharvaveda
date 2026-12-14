@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 11,
+        "sukta": 8,
+        "mantra": 22,
+        "printed_number": null
+    },
     "number": 22,
     "printed_number": null,
     "text": "नि॒न्दाश्च॒ वा अनि॑न्दाश्च॒ यच्च॒ हन्तेति॒ नेति॑ च।\nशरी॑रं श्र॒द्धा दक्षि॒णाश्र॑द्धा॒ चानु॒ प्रावि॑शन् ।।",

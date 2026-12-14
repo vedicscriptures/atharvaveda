@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 11,
+        "sukta": 6,
+        "mantra": 1,
+        "printed_number": null
+    },
     "number": 1,
     "printed_number": null,
     "text": "अ॒ग्निम्ब्रू॑मो॒ वन॒स्पती॒नोष॑धीरु॒त वी॒रुधः॑।\nइन्द्रं॒ बृह॒स्पतिं॒ सूर्यं॒ ते नो॑ मुञ्च॒न्त्वंह॑सः ।।",

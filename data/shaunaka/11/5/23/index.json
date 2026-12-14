@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 11,
+        "sukta": 5,
+        "mantra": 23,
+        "printed_number": null
+    },
     "number": 23,
     "printed_number": null,
     "text": "दे॒वाना॑मे॒तत्प॑रिषू॒तमन॑भ्यारूढं चरति॒ रोच॑मानम्।\nतस्मा॑ज्जा॒तं ब्राह्म॑णं॒ ब्रह्म॑ ज्ये॒ष्ठं दे॒वाश्च॒ सर्वे॑ अ॒मृते॑न सा॒कम् ।।",

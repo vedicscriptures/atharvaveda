@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 7,
+        "sukta": 5,
+        "mantra": 3,
+        "printed_number": 3
+    },
     "number": 3,
     "printed_number": 3,
     "text": "यद्दे॒वा दे॒वान्ह॒विषा॑ ऽयज॒न्ताम॑र्त्या॒न्मन॒सा म॑र्त्येन।\nमदे॑म॒ तत्र॑ पर॒मे व्यो॑म॒न्पश्ये॑म॒ तदुदि॑तौ॒ सूर्य॑स्य ।।",

@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 20,
+        "sukta": 66,
+        "mantra": 3,
+        "printed_number": 3
+    },
     "number": 3,
     "printed_number": 3,
     "text": "वेत्था॒ हि निरृ॑तीनां॒ वज्र॑हस्त परि॒वृज॑म्।\nअह॑रहः शु॒न्ध्युः प॑रि॒पदा॑मिव ।।",

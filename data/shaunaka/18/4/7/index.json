@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 18,
+        "sukta": 4,
+        "mantra": 7,
+        "printed_number": 7
+    },
     "number": 7,
     "printed_number": 7,
     "text": "ती॒र्थैस्त॑रन्ति प्र॒वतो॑ म॒हीरिति॑ यज्ञ॒कृतः॑ सु॒कृतो॒ येन॒ यन्ति॑।\nअत्रा॑दधु॒र्यज॑मानाय लो॒कं दिशो॑ भू॒तानि॒ यदक॑ल्पयन्त ।।",

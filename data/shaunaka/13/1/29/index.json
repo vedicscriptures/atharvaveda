@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 13,
+        "sukta": 1,
+        "mantra": 29,
+        "printed_number": 29
+    },
     "number": 29,
     "printed_number": 29,
     "text": "हन्त्वे॑ना॒न्प्र द॑ह॒त्वरि॒र्यो नः॑ पृत॒न्यति॑।\nक्र॒व्यादा॒ग्निना॑ व॒यं स॒पत्ना॒न्प्र द॑हामसि ।।",

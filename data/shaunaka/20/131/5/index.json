@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 20,
+        "sukta": 131,
+        "mantra": 5,
+        "printed_number": 5
+    },
     "number": 5,
     "printed_number": 5,
     "text": "श॒तमा॒श्वा हि॑र॒ण्ययाः॑।\nश॒तं र॒थ्या हि॑र॒ण्ययाः॑।\nश॒तं कु॒था हि॑र॒ण्ययाः॑।\nश॒तं नि॒ष्का हि॑र॒ण्ययाः॑ ।।",

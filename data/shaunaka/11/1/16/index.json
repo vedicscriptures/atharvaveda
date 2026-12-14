@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 11,
+        "sukta": 1,
+        "mantra": 16,
+        "printed_number": null
+    },
     "number": 16,
     "printed_number": null,
     "text": "अग्ने॑ च॒रुर्य॒ज्ञिय॒स्त्वाध्य॑रुक्ष॒च्छुचि॒स्तपि॑ष्ठ॒स्तप॑सा तपैनम्।\nआ॑र्षे॒या दै॒वा अ॑भिसं॒गत्य॑ भा॒गमेमं तपि॑ष्ठा ऋ॒तुभि॑स्तपन्तु ।।",

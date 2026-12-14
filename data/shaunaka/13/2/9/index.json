@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 13,
+        "sukta": 2,
+        "mantra": 9,
+        "printed_number": 9
+    },
     "number": 9,
     "printed_number": 9,
     "text": "उत्के॒तुना॑ बृह॒ता दे॒व आग॒न्नपा॑वृ॒क्तमो॒ ऽभि ज्योति॑रश्रैत्।\nदि॒व्यः सु॑प॒र्णः स वी॒रो व्य॑ख्य॒ददि॑तेः पु॒त्रो भुव॑नानि॒ विश्वा॑ ।।",

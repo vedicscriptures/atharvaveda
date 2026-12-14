@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 18,
+        "sukta": 2,
+        "mantra": 16,
+        "printed_number": 16
+    },
     "number": 16,
     "printed_number": 16,
     "text": "तप॑सा॒ ये अ॑नाधृ॒ष्यास्तप॑सा॒ ये स्व॑र्य॒युः।\nतपो॒ ये च॑क्रि॒रे मह॒स्तांश्चि॑दे॒वापि॑ गछतात् ।।",

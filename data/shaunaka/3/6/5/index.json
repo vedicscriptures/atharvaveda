@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 3,
+        "sukta": 6,
+        "mantra": 5,
+        "printed_number": 5
+    },
     "number": 5,
     "printed_number": 5,
     "text": "सि॒नात्वे॑ना॒न्निरृ॑तिर्मृ॒त्योः पाशै॑रमो॒क्यैः।\nअश्व॑त्थ॒ शत्रू॑न्माम॒कान्यान॒हं द्वेष्मि॒ ये च॒ माम् ।।",

@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 20,
+        "sukta": 136,
+        "mantra": 11,
+        "printed_number": 11
+    },
     "number": 11,
     "printed_number": 11,
     "text": "म॑हान॒ग्नी म॑हान॒ग्नं धाव॑न्त॒मनु॑ धावति।\nइ॒मास्तद॑स्य॒ गा र॑क्ष॒ यभ॒ माम॑द्ध्यौद॒नम् ।।",

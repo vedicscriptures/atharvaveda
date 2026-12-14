@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 19,
+        "sukta": 35,
+        "mantra": 5,
+        "printed_number": 5
+    },
     "number": 5,
     "printed_number": 5,
     "text": "य ऋ॒ष्णवो॑ दे॒वकृ॑ता॒ य उ॒तो व॑वृ॒ते ऽन्यः।\nसर्वां॒ स्तान्वि॒श्वभे॑षजो ऽर॒सां ज॑ङ्गि॒डस्क॑रत् ।।",

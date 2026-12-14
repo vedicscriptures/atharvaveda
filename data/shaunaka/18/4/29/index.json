@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 18,
+        "sukta": 4,
+        "mantra": 29,
+        "printed_number": 29
+    },
     "number": 29,
     "printed_number": 29,
     "text": "श॒तधा॑रं वा॒युम॒र्कं स्व॒र्विदं॑ नृ॒चक्ष॑स॒स्ते अ॒भि च॑क्षते र॒यिम्।\nये पृ॒नन्ति॒ प्र च॒ यछ॑न्ति सर्व॒दा ते दु॑ह्रते॒ दक्सि॑णां स॒प्तमा॑तरम् ।।",

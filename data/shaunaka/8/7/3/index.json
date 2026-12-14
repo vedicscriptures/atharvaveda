@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 8,
+        "sukta": 7,
+        "mantra": 3,
+        "printed_number": 3
+    },
     "number": 3,
     "printed_number": 3,
     "text": "आपो॒ अग्रं॑ दि॒व्या ओष॑धयः।\nतास्ते॒ यक्ष्म॑मेन॒स्य॑१मङ्गा॑दङ्गादनीनशन् ।।",

@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 19,
+        "sukta": 6,
+        "mantra": 11,
+        "printed_number": 11
+    },
     "number": 11,
     "printed_number": 11,
     "text": "तं य॒ज्ञं प्रा॒वृषा॒ प्रौक्ष॒न्पुरु॑षं जा॒तम॑ग्र॒शः।\nतेन॑ दे॒वा अ॑यजन्त सा॒ध्या वस॑वश्च॒ ये ।।",

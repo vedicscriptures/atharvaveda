@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 10,
+        "sukta": 2,
+        "mantra": 24,
+        "printed_number": 24
+    },
     "number": 24,
     "printed_number": 24,
     "text": "केने॒यं भूमि॒र्विहि॑ता॒ केन॒ द्यौरुत्त॑रा हि॒ता।\nकेने॒दमू॒र्ध्वं ति॒र्यक्चा॒न्तरि॑क्ष॒म्व्यचो॑ हि॒तम् ।।",

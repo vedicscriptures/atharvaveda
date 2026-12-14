@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 12,
+        "sukta": 5,
+        "mantra": 12,
+        "printed_number": 12
+    },
     "number": 12,
     "printed_number": 12,
     "text": "सैषा भी॒मा ब्र॑ह्मग॒व्य॑१घवि॑षा सा॒क्षात्कृ॒त्या कूल्ब॑ज॒मावृ॑ता ।।",

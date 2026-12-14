@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 19,
+        "sukta": 9,
+        "mantra": 5,
+        "printed_number": 5
+    },
     "number": 5,
     "printed_number": 5,
     "text": "इ॒मानि॒ यानि॒ पञ्चे॑न्द्रि॒यानि॒ मनः॑षष्ठानि मे हृ॒दि ब्रह्म॑णा॒ संशि॑तानि।\nयैरे॒व स॑सृ॒जे घो॒रं तैरे॒व शान्ति॑रस्तु नः ।।",

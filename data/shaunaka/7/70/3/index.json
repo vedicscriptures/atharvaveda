@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 7,
+        "sukta": 70,
+        "mantra": 3,
+        "printed_number": 3
+    },
     "number": 3,
     "printed_number": 3,
     "text": "अ॑जिराधिरा॒जौ श्ये॒नौ सं॑पा॒तिना॑विव।\nआज्यं॑ पृतन्य॒तो ह॑तां॒ यो नः॒ कश्चा॑भ्यघा॒यति॑ ।।",

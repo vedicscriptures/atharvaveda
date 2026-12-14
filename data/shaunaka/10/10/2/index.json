@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 10,
+        "sukta": 10,
+        "mantra": 2,
+        "printed_number": 2
+    },
     "number": 2,
     "printed_number": 2,
     "text": "यो वि॒द्यात्स॒प्त प्र॒वतः॑ स॒प्त वि॒द्यात्प॑रा॒वतः॑।\nशिरो॑ य॒ज्ञस्य॒ यो वि॒द्यात्स व॒शां प्रति॑ गृह्णीयात् ।।",

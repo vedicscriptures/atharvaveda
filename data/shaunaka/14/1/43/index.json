@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 14,
+        "sukta": 1,
+        "mantra": 43,
+        "printed_number": 43
+    },
     "number": 43,
     "printed_number": 43,
     "text": "यथा॒ सिन्धु॑र्न॒दीनां॒ साम्रा॑ज्यं सुषु॒वे वृषा॑।\nए॒वा त्वं॑ स॒म्राज्ञ्ये॑धि॒ पत्यु॒रस्तं॑ प॒रेत्य॑ ।।",

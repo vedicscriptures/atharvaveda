@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 10,
+        "sukta": 7,
+        "mantra": 19,
+        "printed_number": 19
+    },
     "number": 19,
     "printed_number": 19,
     "text": "यस्य॒ ब्रह्म॒ मुख॑मा॒हुर्जि॒ह्वां म॑धुक॒शामु॒त।\nवि॒राज॒मूधो॒ यस्या॒हुः स्क॒म्भं तं ब्रू॑हि कत॒मः स्वि॑दे॒व सः ।।",

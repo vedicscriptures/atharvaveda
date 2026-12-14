@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 19,
+        "sukta": 28,
+        "mantra": 10,
+        "printed_number": 10
+    },
     "number": 10,
     "printed_number": 10,
     "text": "विध्य॑ दर्भ स॒पत्ना॑न्मे॒ विध्य॑ मे पृतनाय॒तः।\nविध्य॑ मे॒ सर्वा॑न्दु॒र्हार्दो॒ विध्य॑ मे द्विष॒तो म॑णे ।।",

@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 20,
+        "sukta": 128,
+        "mantra": 8,
+        "printed_number": 8
+    },
     "number": 8,
     "printed_number": 8,
     "text": "अप्र॑पा॒णा च॑ वेश॒न्ता रे॒वाँ अप्रति॑दिश्ययः।\nअय॑भ्या क॒न्या॑ कल्या॒णी तो॒ता कल्पे॑षु सं॒मिता॑ ।।",

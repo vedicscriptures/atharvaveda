@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 18,
+        "sukta": 4,
+        "mantra": 35,
+        "printed_number": 35
+    },
     "number": 35,
     "printed_number": 35,
     "text": "वै॑श्वान॒रे ह॒विरि॒दं जु॑होमि साह॒स्रं श॒तधा॑र॒मुत्स॑म्।\nस बि॑भर्ति पि॒तरं॑ पिताम॒हान्प्र॑पिताम॒हान्बि॑भर्ति॒ पिन्व॑मानः ।।",

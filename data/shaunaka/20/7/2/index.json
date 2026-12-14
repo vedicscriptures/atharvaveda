@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 20,
+        "sukta": 7,
+        "mantra": 2,
+        "printed_number": 2
+    },
     "number": 2,
     "printed_number": 2,
     "text": "नव॒ यो न॑व॒तिं पुरो॑ बि॒भेद॑ बा॒ह्वो॑जसा।\nअहिं॑ च वृत्र॒हाव॑धीत् ।।",

@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 20,
+        "sukta": 117,
+        "mantra": 2,
+        "printed_number": 2
+    },
     "number": 2,
     "printed_number": 2,
     "text": "यस्ते॒ मदो॒ युज॒स्चारु॒रस्ति॒ येन॑ वृ॒त्राणि॑ हर्यश्व॒ हंसि॑।\nस त्वामि॑न्द्र प्रभूवसो ममत्तु ।।",

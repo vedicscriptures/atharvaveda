@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 12,
+        "sukta": 2,
+        "mantra": 46,
+        "printed_number": 46
+    },
     "number": 46,
     "printed_number": 46,
     "text": "सर्वा॑नग्ने॒ सह॑मानः स॒पत्ना॒नैषा॒मूर्जं॑ र॒यिम॒स्मासु॑ धेहि ।।",

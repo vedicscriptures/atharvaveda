@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 13,
+        "sukta": 2,
+        "mantra": 43,
+        "printed_number": 43
+    },
     "number": 43,
     "printed_number": 43,
     "text": "अ॒भ्य॑१न्यदे॑ति॒ पर्य॒न्यद॑स्यते ऽहोरा॒त्राभ्यां॑ महि॒षः कल्प॑मानः।\nसूर्यं॑ व॒यं रज॑सि क्षि॒यन्तं॑ गातु॒विदं॑ हवामहे॒ नाध॑मानाः ।।",

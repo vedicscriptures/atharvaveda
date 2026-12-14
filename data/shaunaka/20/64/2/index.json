@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 20,
+        "sukta": 64,
+        "mantra": 2,
+        "printed_number": 2
+    },
     "number": 2,
     "printed_number": 2,
     "text": "अ॒भि हि स॑त्य सोमपा उ॒भे ब॒भूथ॒ रोद॑सी।\nइन्द्रासि॑ सुन्व॒तो वृ॒धः पति॑र्दि॒वः ।।",

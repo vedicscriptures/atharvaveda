@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 7,
+        "sukta": 109,
+        "mantra": 4,
+        "printed_number": 4
+    },
     "number": 4,
     "printed_number": 4,
     "text": "आ॑दिन॒वं प्र॑ति॒दीव्ने॑ घृ॒तेना॒स्माँ अ॒भि क्ष॑र।\nवृ॒क्षमि॑वा॒शन्या॑ जहि॒ यो अ॒स्मान्प्र॑ति॒दीव्य॑ति ।।",

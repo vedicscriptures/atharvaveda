@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 4,
+        "sukta": 16,
+        "mantra": 9,
+        "printed_number": 9
+    },
     "number": 9,
     "printed_number": 9,
     "text": "तैस्त्वा॒ सर्वै॑र॒भि ष्या॑मि॒ पाशै॑रसावामुष्यायणामुष्याः पुत्र।\nतानु॑ ते॒ सर्वा॑ननु॒संदि॑शामि ।।",

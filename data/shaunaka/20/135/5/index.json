@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 20,
+        "sukta": 135,
+        "mantra": 5,
+        "printed_number": 5
+    },
     "number": 5,
     "printed_number": 5,
     "text": "प॒त्नी यदृ॑श्यते प॒त्नी यक्ष्य॑माणा जरित॒रोथामो॑ दै॒व।\nहो॒ता वि॑ष्टीमे॒न ज॑रित॒रोथामो॑ दै॒व ।।",

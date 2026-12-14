@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 7,
+        "sukta": 56,
+        "mantra": 5,
+        "printed_number": 5
+    },
     "number": 5,
     "printed_number": 5,
     "text": "अ॑र॒सस्य॑ श॒र्कोत॑स्य नी॒चीन॑स्योप॒सर्प॑तः।\nवि॒षं ह्य॒स्यादि॒ष्यथो॑ एनमजीजभम् ।।",

@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 5,
+        "sukta": 22,
+        "mantra": 12,
+        "printed_number": 12
+    },
     "number": 12,
     "printed_number": 12,
     "text": "तक्म॒न्भ्रात्रा॑ ब॒लासे॑न॒ स्वस्रा॒ कासि॑कया स॒ह।\nपा॒प्मा भ्रातृ॑व्येण स॒ह गछा॒मुमर॑णं॒ जन॑म् ।।",

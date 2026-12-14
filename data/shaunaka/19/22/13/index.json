@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 19,
+        "sukta": 22,
+        "mantra": 13,
+        "printed_number": 13
+    },
     "number": 13,
     "printed_number": 13,
     "text": "उ॑त्त॒रेभ्यः॒ स्वाहा॑ ।।",

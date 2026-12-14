@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 8,
+        "sukta": 8,
+        "mantra": 20,
+        "printed_number": 20
+    },
     "number": 20,
     "printed_number": 20,
     "text": "अव॑ पद्यन्तामेषा॒मायु॑धानि॒ मा श॑कन्प्रति॒धामिषु॑म्।\nअथै॑षां ब॒हु बिभ्य॑ता॒मिष॑वः घ्नन्तु॒ मर्म॑णि ।।",

@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 19,
+        "sukta": 53,
+        "mantra": 10,
+        "printed_number": 10
+    },
     "number": 10,
     "printed_number": 10,
     "text": "का॒लह्प्र॒जा अ॑सृजत का॒लो अग्रे॑ प्र॒जाप॑तिम्।\nस्व॑यं॒भूः क॒श्यपः॑ का॒लात्तपः॑ का॒लाद॑जायत ।।",

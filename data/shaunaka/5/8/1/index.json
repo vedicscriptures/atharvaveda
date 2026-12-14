@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 5,
+        "sukta": 8,
+        "mantra": 1,
+        "printed_number": 1
+    },
     "number": 1,
     "printed_number": 1,
     "text": "वै॑कङ्क॒तेने॒ध्मेन॑ दे॒वेभ्य॒ आज्यं॑ वह।\nअग्ने॒ तामि॒ह मा॑दय॒ सर्व॒ आ य॑न्तु मे॒ हव॑म् ।।",

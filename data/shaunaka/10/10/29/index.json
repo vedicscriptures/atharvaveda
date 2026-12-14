@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 10,
+        "sukta": 10,
+        "mantra": 29,
+        "printed_number": 29
+    },
     "number": 29,
     "printed_number": 29,
     "text": "च॑तु॒र्धा रेतो॑ अभवद्व॒शायाः॑।\nआप॒स्तुरी॑यम॒मृतं॒ तुरी॑यं य॒ज्ञस्तुरी॑यं प॒शव॒स्तुरी॑यम् ।।",

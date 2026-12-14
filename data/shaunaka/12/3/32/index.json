@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 12,
+        "sukta": 3,
+        "mantra": 32,
+        "printed_number": 32
+    },
     "number": 32,
     "printed_number": 32,
     "text": "नवं॑ ब॒र्हिरो॑द॒नाय॑ स्तृणीत प्रि॒यं हृ॒दश्चक्षु॑षो व॒ल्ग्व॑स्तु।\nतस्मि॑न्दे॒वाः स॒ह दै॒वीर्वि॑शन्त्वि॒मं प्राश्न॑न्त्वृ॒तुभि॑र्नि॒षद्य॑ ।।",

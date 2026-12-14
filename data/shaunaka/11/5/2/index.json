@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 11,
+        "sukta": 5,
+        "mantra": 2,
+        "printed_number": null
+    },
     "number": 2,
     "printed_number": null,
     "text": "ब्र॑ह्मचा॒रिणं॑ पि॒तरो॑ देवज॒नाः पृथ॑ग्दे॒वा अ॑नु॒संय॑न्ति॒ सर्वे॑।\nग॑न्ध॒र्वा ए॑न॒मन्वा॑य॒न्त्रय॑स्त्रिंशत्त्रिश॒ताह्ष॑ट्सह॒स्राः सर्वा॒न्त्स दे॒वांस्तप॑सा पिपर्ति ।।",

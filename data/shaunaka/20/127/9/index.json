@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 20,
+        "sukta": 127,
+        "mantra": 9,
+        "printed_number": 9
+    },
     "number": 9,
     "printed_number": 9,
     "text": "क॑त॒रत्त॒ आ ह॑राणि॒ दधि॒ मन्थां॒ परि॒ श्रुत॑म्।\nजा॒याह्पतिं॒ वि पृ॑छति रा॒ष्ट्रे राज्ञः॑ परि॒क्षितः॑ ।।",

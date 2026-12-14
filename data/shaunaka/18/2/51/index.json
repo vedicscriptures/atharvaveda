@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 18,
+        "sukta": 2,
+        "mantra": 51,
+        "printed_number": 51
+    },
     "number": 51,
     "printed_number": 51,
     "text": "इ॒दमिद्वा उ॒ नाप॑रं ज॒रस्य॒न्यदि॒तो ऽप॑रम्।\nजा॒या पति॑मिव॒ वास॑सा॒भ्ये॑नं भूम ऊर्णुहि ।।",

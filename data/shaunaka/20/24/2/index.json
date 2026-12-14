@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 20,
+        "sukta": 24,
+        "mantra": 2,
+        "printed_number": 2
+    },
     "number": 2,
     "printed_number": 2,
     "text": "तमि॑न्द्र॒ मद॒मा ग॑हि बर्हि॒ष्ठां ग्राव॑भिः सु॒तम्।\nकु॒विन्न्व॑स्य तृ॒प्णवः॑ ।।",

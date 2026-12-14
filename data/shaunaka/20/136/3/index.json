@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 20,
+        "sukta": 136,
+        "mantra": 3,
+        "printed_number": 3
+    },
     "number": 3,
     "printed_number": 3,
     "text": "यद॑ल्पिका॒स्व॑ल्पिका॒ कर्क॑धू॒केव॒षद्य॑ते।\nवा॑सन्ति॒कमि॑व॒ तेज॑नं॒ यन्त्य॒वाता॑य॒ वित्प॑ति ।।",

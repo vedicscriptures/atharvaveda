@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 4,
+        "sukta": 23,
+        "mantra": 3,
+        "printed_number": 3
+    },
     "number": 3,
     "printed_number": 3,
     "text": "याम॑न्यम॒न्नुप॑युक्तं॒ वहि॑ष्ठं॒ कर्म॑ङ्कर्म॒न्नाभ॑गम॒ग्निमी॑डे।\nर॑क्षो॒हणं॑ यज्ञ॒वृधं॑ घृ॒ताहु॑तं॒ स नो॑ मुञ्च॒न्त्वंह॑सः ।।",

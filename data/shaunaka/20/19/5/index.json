@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 20,
+        "sukta": 19,
+        "mantra": 5,
+        "printed_number": 5
+    },
     "number": 5,
     "printed_number": 5,
     "text": "इन्द्रं॑ वृ॒त्राय॒ हन्त॑वे पुरुहू॒तमुप॑ ब्रुवे।\nभरे॑षु॒ वाज॑सातये ।।",

@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 10,
+        "sukta": 8,
+        "mantra": 34,
+        "printed_number": 34
+    },
     "number": 34,
     "printed_number": 34,
     "text": "यत्र॑ दे॒वाश्च॑ मनु॒ष्या॑श्चा॒रा नाभा॑विव श्रि॒ताः।\nअ॒पां त्वा॒ पुष्पं॑ पृछामि॒ यत्र॒ तन्मा॒यया॑ हि॒तम् ।।",

@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 18,
+        "sukta": 2,
+        "mantra": 35,
+        "printed_number": 35
+    },
     "number": 35,
     "printed_number": 35,
     "text": "ये अ॑ग्निद॒ग्धा ये अन॑ग्निदग्धा॒ मध्ये॑ दि॒वः स्व॒धया॑ मा॒दय॑न्ते।\nत्वं तान्वे॑त्थ॒ यदि॒ ते जा॑तवेदः स्व॒धया॑ य॒ज्ञं स्वधि॑तिं जुषन्ताम् ।।",

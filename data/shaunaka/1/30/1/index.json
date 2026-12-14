@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 1,
+        "sukta": 30,
+        "mantra": 1,
+        "printed_number": 1
+    },
     "number": 1,
     "printed_number": 1,
     "text": "विश्वे॑ देवा॒ वस॑वो॒ रक्ष॑ते॒ममु॒तादि॒त्या जा॑गृ॒त यू॒यम॒स्मिन्।\nमेमं सना॑भिरु॒त वान्यना॑भि॒र्मेमं प्राप॒त्पौरु॑षेयो व॒धो यः ।।",

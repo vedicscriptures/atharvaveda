@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 12,
+        "sukta": 4,
+        "mantra": 5,
+        "printed_number": 5
+    },
     "number": 5,
     "printed_number": 5,
     "text": "प॒दोर॑स्या अधि॒ष्ठाना॑द्वि॒क्लिन्दु॒र्नाम॑ विन्दति।\nअ॑नाम॒नात्सं शी॑र्यन्ते॒ या मुखे॑नोप॒जिघ्र॑ति ।।",

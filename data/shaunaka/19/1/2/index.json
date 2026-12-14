@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 19,
+        "sukta": 1,
+        "mantra": 2,
+        "printed_number": 2
+    },
     "number": 2,
     "printed_number": 2,
     "text": "इ॒मं हो॑मा य॒ज्ञम॑वते॒मं सं॑स्रावणा उ॒त य॒ज्ञमि॒मं व॑र्धयता गिरः संस्रा॒व्ये॑ण ह॒विषा॑ जुहोमि ।।",

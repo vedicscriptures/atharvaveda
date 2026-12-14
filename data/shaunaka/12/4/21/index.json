@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 12,
+        "sukta": 4,
+        "mantra": 21,
+        "printed_number": 21
+    },
     "number": 21,
     "printed_number": 21,
     "text": "हेडं॑ पशू॒नां न्ये॑ति ब्राह्म॒णेभ्यो ऽद॑दद्व॒शाम्।\nदे॒वानां॒ निहि॑तं भा॒गं मर्त्य॒श्चेन्नि॑प्रिया॒यते॑ ।।",

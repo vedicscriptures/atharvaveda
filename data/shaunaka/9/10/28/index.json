@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 9,
+        "sukta": 10,
+        "mantra": 28,
+        "printed_number": 28
+    },
     "number": 28,
     "printed_number": 28,
     "text": "इन्द्रं॑ मि॒त्रं वरु॑णम॒ग्निमा॑हु॒रथो॑ दि॒व्यः स सु॑प॒र्णो ग॒रुत्मा॑न्।\nए॒कं सद्विप्रा॑ बहु॒धा व॑दन्त्य॒ग्निं य॒मं मा॑तरिश्वानमाहुः ।।",

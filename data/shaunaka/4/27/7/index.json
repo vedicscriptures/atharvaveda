@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 4,
+        "sukta": 27,
+        "mantra": 7,
+        "printed_number": 7
+    },
     "number": 7,
     "printed_number": 7,
     "text": "ति॒ग्ममनी॑कम्विदि॒तं सह॑स्व॒न्मारु॑तं॒ शर्धः॒ पृत॑नासू॒ग्रम्।\nस्तौमि॑ म॒रुतो॑ नाथि॒तो जो॑हवीमि॒ ते नो॑ मुञ्च॒न्त्वंह॑सः ।।",

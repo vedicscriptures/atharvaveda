@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 18,
+        "sukta": 4,
+        "mantra": 70,
+        "printed_number": 70
+    },
     "number": 70,
     "printed_number": 70,
     "text": "प्रास्मत्पाशा॑न्वरुण मुञ्च॒ सर्वा॒न्यैह्स॑मा॒मे ब॒ध्यते॒ यैर्व्या॒मे।\nअधा॑ जीवेम श॒रदं॑ शतानि॒ त्वया॑ राजन्गुपि॒ता रक्ष॑माणाः ।।",

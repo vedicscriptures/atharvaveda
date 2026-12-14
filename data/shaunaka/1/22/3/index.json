@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 1,
+        "sukta": 22,
+        "mantra": 3,
+        "printed_number": 3
+    },
     "number": 3,
     "printed_number": 3,
     "text": "या रोहि॑णीर्देव॒त्या॑३ गावो॒ या उ॒त रोहि॑णीः।\nरू॒पंरू॑पं॒ वयो॑वय॒स्ताभि॑ष्ट्वा॒ परि॑ दध्मसि ।।",

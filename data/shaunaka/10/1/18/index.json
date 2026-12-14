@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 10,
+        "sukta": 1,
+        "mantra": 18,
+        "printed_number": 18
+    },
     "number": 18,
     "printed_number": 18,
     "text": "यां ते॑ ब॒र्हिषि॒ यां श्म॑शा॒ने क्षेत्रे॑ कृ॒त्यां व॑ल॒गं वा॑ निच॒ख्नुः।\nअ॒ग्नौ वा॑ त्वा॒ गार्ह॑पत्ये ऽभिचे॒रुः पाकं॒ सन्तं॒ धीर॑तरा अना॒गस॑म् ।।",

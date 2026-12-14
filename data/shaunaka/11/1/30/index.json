@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 11,
+        "sukta": 1,
+        "mantra": 30,
+        "printed_number": null
+    },
     "number": 30,
     "printed_number": null,
     "text": "श्राम्य॑तः॒ पच॑तो विद्धि सुन्व॒तः पन्थां॑ स्व॒र्गमधि॑ रोहयैनम्।\nयेन॒ रोहा॒त्पर॑मा॒पद्य॒ यद्वय॑ उत्त॒मं नाकं॑ पर॒मं व्यो॑म ।।",

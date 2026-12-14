@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 11,
+        "sukta": 9,
+        "mantra": 10,
+        "printed_number": null
+    },
     "number": 10,
     "printed_number": null,
     "text": "अथो॒ सर्वं॒ श्वाप॑दं॒ मक्षि॑का तृप्यतु॒ क्रिमिः॑।\nपौरु॑षे॒ये ऽधि॒ कुण॑पे रदि॒ते अ॑र्बुदे॒ तव॑ ।।",

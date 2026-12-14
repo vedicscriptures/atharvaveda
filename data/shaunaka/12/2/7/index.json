@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 12,
+        "sukta": 2,
+        "mantra": 7,
+        "printed_number": 7
+    },
     "number": 7,
     "printed_number": 7,
     "text": "यो अ॒ग्निः क्र॒व्यात्प्र॑वि॒वेश॑ नो गृ॒हमि॒मं पश्य॒न्नित॑रं जा॒तवे॑दसम्।\nतं ह॑रामि पितृय॒ज्ञाय॑ दू॒रं स घ॒र्ममि॑न्धां पर॒मे स॒धस्थे॑ ।।",

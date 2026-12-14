@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 20,
+        "sukta": 70,
+        "mantra": 10,
+        "printed_number": 10
+    },
     "number": 10,
     "printed_number": 10,
     "text": "इन्द्र॒ वाजे॑षु नो ऽव स॒हस्र॑प्रधनेषु च।\nउ॒ग्र उ॒ग्राभि॑रू॒तिभिः॑ ।।",

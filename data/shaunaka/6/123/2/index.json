@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 6,
+        "sukta": 123,
+        "mantra": 2,
+        "printed_number": 2
+    },
     "number": 2,
     "printed_number": 2,
     "text": "जा॑नी॒त स्मै॑नं पर॒मे व्यो॑म॒न्देवाः॒ सध॑स्था वि॒द लो॒कमत्र॑।\nअ॑न्वाग॒न्ता यज॑मानः स्व॒स्तीष्टा॑पू॒र्तं स्म॑ कृणुता॒विर॑स्मै ।।",

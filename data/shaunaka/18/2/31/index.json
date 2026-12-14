@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 18,
+        "sukta": 2,
+        "mantra": 31,
+        "printed_number": 31
+    },
     "number": 31,
     "printed_number": 31,
     "text": "अश्वा॑वतीं॒ प्र त॑र॒ या सु॒शेवा॒ र्क्षाकं॑ वा प्रत॒रं नवी॑यः।\nयस्त्वा॑ ज॒घान॒ वध्यः॒ सो अ॑स्तु॒ मा सो अ॒न्यद्वि॑दत भाग॒धेय॑म् ।।",

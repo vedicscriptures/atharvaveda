@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 20,
+        "sukta": 127,
+        "mantra": 6,
+        "printed_number": 6
+    },
     "number": 6,
     "printed_number": 6,
     "text": "प्र रे॑भ॒ धीम्भ॑रस्व गो॒विदं॑ वसु॒विद॑म्।\nदे॑व॒त्रेमां॒ वाचं॑ स्रीणी॒हीषु॒र्नावी॑र॒स्तार॑म् ।।",

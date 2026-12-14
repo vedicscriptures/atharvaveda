@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 10,
+        "sukta": 7,
+        "mantra": 25,
+        "printed_number": 25
+    },
     "number": 25,
     "printed_number": 25,
     "text": "बृ॒हन्तो॒ नाम॒ ते दे॒वा ये ऽस॑तः॒ परि॑ जज्ञि॒रे।\nएकं॒ तदङ्गं॑ स्क॒म्भस्यास॑दाहुः प॒रो जनाः॑ ।।",

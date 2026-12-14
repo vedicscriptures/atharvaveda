@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 14,
+        "sukta": 2,
+        "mantra": 30,
+        "printed_number": 30
+    },
     "number": 30,
     "printed_number": 30,
     "text": "रु॒क्मप्र॑स्तरणं व॒ह्यं विश्वा॑ रू॒पाणि॒ बिभ्र॑तम्।\nआरो॑हत्सू॒र्या सा॑वि॒त्री बृ॑ह॒ते सौभ॑गाय॒ कम् ।।",

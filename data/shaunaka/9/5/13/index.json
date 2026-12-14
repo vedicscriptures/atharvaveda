@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 9,
+        "sukta": 5,
+        "mantra": 13,
+        "printed_number": 13
+    },
     "number": 13,
     "printed_number": 13,
     "text": "अ॒जो ह्य॑१ग्नेरज॑निष्ट॒ शोका॒द्विप्रो॒ विप्र॑स्य॒ सह॑सो विप॒श्चित्।\nइ॒ष्टं पू॒र्तम॒भिपू॑र्तं॒ वष॑ट्कृतं॒ तद्दे॒वा ऋ॑तु॒शः क॑ल्पयन्तु ।।",

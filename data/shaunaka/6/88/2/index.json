@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 6,
+        "sukta": 88,
+        "mantra": 2,
+        "printed_number": 2
+    },
     "number": 2,
     "printed_number": 2,
     "text": "ध्रु॒वं ते॒ राजा॒ वरु॑णो ध्रु॒वम्दे॒वो बृह॒स्पतिः॑।\nध्रु॒वं त॒ इन्द्र॒श्चाग्निश्च॑ रा॒ष्ट्रं धा॑रयतां ध्रु॒वम् ।।",

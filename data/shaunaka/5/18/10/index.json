@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 5,
+        "sukta": 18,
+        "mantra": 10,
+        "printed_number": 10
+    },
     "number": 10,
     "printed_number": 10,
     "text": "ये स॒हस्र॒मरा॑ज॒न्नास॑न्दशश॒ता उ॒त।\nते ब्रा॑ह्म॒णस्य॒ गां ज॒ग्ध्वा वै॑तह॒व्याः परा॑भवन् ।।",

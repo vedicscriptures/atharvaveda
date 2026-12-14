@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 6,
+        "sukta": 112,
+        "mantra": 3,
+        "printed_number": 3
+    },
     "number": 3,
     "printed_number": 3,
     "text": "येभिः॒ पाशैः॒ परि॑वित्तो॒ विब॒द्धो ऽङ्गेअ॑ङ्ग॒ आर्पि॑त॒ उत्सि॑तश्च।\nवि ते मु॑च्यन्तं वि॒मुचो॒ हि सन्ति॑ भ्रूण॒घ्नि पू॑षन्दुरि॒तानि॑ मृक्ष्व ।।",

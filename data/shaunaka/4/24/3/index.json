@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 4,
+        "sukta": 24,
+        "mantra": 3,
+        "printed_number": 3
+    },
     "number": 3,
     "printed_number": 3,
     "text": "यश्च॑र्षणि॒प्रो वृ॑ष॒भः स्व॒र्विद्यस्मै॒ ग्रावा॑णः प्र॒वद॑न्ति नृ॒म्णम्।\nयस्या॑ध्व॒रः स॒प्तहो॑ता॒ मदि॑ष्ठः॒ स नो॑ मुञ्च॒न्त्वंह॑सः ।।",

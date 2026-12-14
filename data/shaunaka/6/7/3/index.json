@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 6,
+        "sukta": 7,
+        "mantra": 3,
+        "printed_number": 3
+    },
     "number": 3,
     "printed_number": 3,
     "text": "येन॑ देवा॒ असु॑राणा॒मोजां॒स्यवृ॑णीध्वम्।\nतेना॑ नः॒ शर्म॑ यछत ।।",

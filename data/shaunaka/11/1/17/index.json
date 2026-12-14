@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 11,
+        "sukta": 1,
+        "mantra": 17,
+        "printed_number": null
+    },
     "number": 17,
     "printed_number": null,
     "text": "शु॒द्धाः पु॒ता यो॒षितो॑ य॒ज्ञिया॑ इ॒मा आप॑श्च॒रुमव॑ सर्पन्तु शु॒भ्राः।\nअदुः॑ प्र॒जां ब॑हु॒लान्प॒शून्नः॑ प॒क्तौद॒नस्य॑ सु॒कृता॑मेतु लो॒कम् ।।",

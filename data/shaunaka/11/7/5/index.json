@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 11,
+        "sukta": 7,
+        "mantra": 5,
+        "printed_number": null
+    },
     "number": 5,
     "printed_number": null,
     "text": "ऋक्साम॒ यजु॒रुच्छि॑ष्ट उद्गी॒थः प्रस्तु॑तम्स्तु॒तम्।\nहि॑ङ्का॒र उच्छि॑ष्टे॒ स्वरः॒ साम्नो॑ मे॒दिश्च॒ तन्मयि॑ ।।",

@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 7,
+        "sukta": 70,
+        "mantra": 1,
+        "printed_number": 1
+    },
     "number": 1,
     "printed_number": 1,
     "text": "यत्किं चा॒सौ मन॑सा॒ यच्च॑ वा॒चा य॒ज्ञैर्जु॒होति॑ ह॒विषा॒ यजु॑षा।\nतन्मृ॒त्युना॒ निरृ॑तिः संविदा॒ना पु॒रा स॒त्यादाहु॑तिं हन्त्वस्य ।।",

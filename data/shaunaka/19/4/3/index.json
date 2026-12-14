@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 19,
+        "sukta": 4,
+        "mantra": 3,
+        "printed_number": 3
+    },
     "number": 3,
     "printed_number": 3,
     "text": "आकू॑त्या नो बृहस्पत॒ आकू॑त्या न॒ उपा ग॑हि।\nअथो॒ भग॑स्य नो धे॒ह्यथो॑ नः सु॒हवो॑ भव ।।",

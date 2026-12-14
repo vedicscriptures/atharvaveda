@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 12,
+        "sukta": 4,
+        "mantra": 17,
+        "printed_number": 17
+    },
     "number": 17,
     "printed_number": 17,
     "text": "य ए॑ना॒मव॑शा॒माह॑ दे॒वानां॒ निहि॑तं नि॒धिम्।\nउ॒भौ तस्मै॑ भवाश॒र्वौ प॑रि॒क्रम्येषु॑मस्यतह् ।।",

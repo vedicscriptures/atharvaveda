@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 11,
+        "sukta": 7,
+        "mantra": 16,
+        "printed_number": null
+    },
     "number": 16,
     "printed_number": null,
     "text": "पि॒ता ज॑नि॒तुरुच्छि॒स्टो ऽसोः॒ पौत्रः॑ पिताम॒हः।\nस क्षि॑यति॒ विश्व॒स्येशा॑नो॒ वृषा॒ भूम्या॑मति॒घ्न्यः॑ ।।",

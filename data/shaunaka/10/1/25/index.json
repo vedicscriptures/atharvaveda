@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 10,
+        "sukta": 1,
+        "mantra": 25,
+        "printed_number": 25
+    },
     "number": 25,
     "printed_number": 25,
     "text": "अ॒भ्य॒क्ताक्ता॒ स्व॑रंकृता॒ सर्वं॒ भर॑न्ती दुरि॒तं परे॑हि।\nजा॑नीहि कृत्ये क॒र्तारं॑ दुहि॒तेव॑ पि॒तरं॒ स्वम् ।।",

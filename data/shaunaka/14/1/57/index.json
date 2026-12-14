@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 14,
+        "sukta": 1,
+        "mantra": 57,
+        "printed_number": 57
+    },
     "number": 57,
     "printed_number": 57,
     "text": "अ॒हं वि ष्या॑मि॒ मयि॑ रू॒पम॑स्या॒ वेद॒दित्प॑श्य॒न्मन॑सः कु॒लाय॑म्।\nन स्तेय॑मद्मि॒ मन॒सोद॑मुच्ये स्व॒यं श्र॑थ्ना॒नो वरु॑णस्य॒ पाशा॑न् ।।",

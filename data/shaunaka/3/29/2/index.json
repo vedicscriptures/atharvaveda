@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 3,
+        "sukta": 29,
+        "mantra": 2,
+        "printed_number": 2
+    },
     "number": 2,
     "printed_number": 2,
     "text": "सर्वा॒न्कामा॑न्पूरयत्या॒भव॑न्प्र॒भव॒न्भव॑न्।\nआ॑कूति॒प्रो ऽवि॑र्द॒त्तः शि॑ति॒पान्न्नोप॑ दस्यति ।।",

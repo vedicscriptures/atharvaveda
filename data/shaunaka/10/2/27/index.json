@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 10,
+        "sukta": 2,
+        "mantra": 27,
+        "printed_number": 27
+    },
     "number": 27,
     "printed_number": 27,
     "text": "तद्वा अथ॑र्वणः॒ शिरो॑ देवको॒शः समु॑ब्जितः।\nतत्प्रा॒णो अ॒भि र॑क्षति॒ शिरो॒ अन्न॒मथो॒ मनः॑ ।।",

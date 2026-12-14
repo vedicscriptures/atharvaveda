@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 12,
+        "sukta": 1,
+        "mantra": 21,
+        "printed_number": 21
+    },
     "number": 21,
     "printed_number": 21,
     "text": "अ॒ग्निवा॑साः पृथि॒व्य॑सित॒ज्ञूस्त्विषी॑मन्तं॒ संशि॑तं मा कृणोतु ।।",

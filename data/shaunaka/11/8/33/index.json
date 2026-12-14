@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 11,
+        "sukta": 8,
+        "mantra": 33,
+        "printed_number": null
+    },
     "number": 33,
     "printed_number": null,
     "text": "प्र॑थ॒मेन॑ प्रमा॒रेण॑ त्रे॒धा विष्व॒ङ्वि ग॑छति।\nअ॒द एके॑न॒ गछ॑त्य॒द एके॑न गछत्यि॒हैके॑न॒ नि षे॑वते ।।",

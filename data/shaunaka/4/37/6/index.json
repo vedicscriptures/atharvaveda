@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 4,
+        "sukta": 37,
+        "mantra": 6,
+        "printed_number": 6
+    },
     "number": 6,
     "printed_number": 6,
     "text": "एयम॑ग॒न्नोष॑धीनां वी॒रुधा॑म्वी॒र्या॑वती।\nअ॑जशृ॒ङ्ग्य॑राट॒की ती॑क्ष्णशृ॒ङ्गी व्यृ॑षतु ।।",

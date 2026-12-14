@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 4,
+        "sukta": 9,
+        "mantra": 6,
+        "printed_number": 6
+    },
     "number": 6,
     "printed_number": 6,
     "text": "अ॑सन्म॒न्त्राद्दु॒ष्वप्न्या॑द्दुष्कृ॒ताच्छम॑लादु॒त।\nदु॒र्हार्द॒श्चक्षु॑षो घो॒रात्तस्मा॑न्नः पाह्याञ्जन ।।",

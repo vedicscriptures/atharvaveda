@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 14,
+        "sukta": 1,
+        "mantra": 34,
+        "printed_number": 34
+    },
     "number": 34,
     "printed_number": 34,
     "text": "अ॑नृक्ष॒रा ऋ॒जवः॑ सन्तु॒ पन्थ॑नो॒ येभिः॒ सखा॑यो॒ यन्ति॑ नो वरे॒यम्।\nसं भगे॑न॒ सम॑र्य॒म्णा सं धा॒ता सृ॑जतु॒ वर्च॑सा ।।",

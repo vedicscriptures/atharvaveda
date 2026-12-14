@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 18,
+        "sukta": 4,
+        "mantra": 83,
+        "printed_number": 83
+    },
     "number": 83,
     "printed_number": 83,
     "text": "नमो॑ वः पितरो॒ यद्घो॒रं तस्मै॒ नमो॑ वः पितरो॒ यत्क्रू॒रं तस्मै॑ ।।",

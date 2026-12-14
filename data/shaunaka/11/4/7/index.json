@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 11,
+        "sukta": 4,
+        "mantra": 7,
+        "printed_number": null
+    },
     "number": 7,
     "printed_number": null,
     "text": "नम॑स्ते अस्त्वाय॒ते नमो॑ अस्तु पराय॒ते।\nनम॑स्ते प्राण॒ तिष्ठ॑त॒ आसी॑नायो॒त ते॒ नमः॑ ।।",

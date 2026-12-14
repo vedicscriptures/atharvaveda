@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 13,
+        "sukta": 1,
+        "mantra": 21,
+        "printed_number": 21
+    },
     "number": 21,
     "printed_number": 21,
     "text": "यं त्वा॒ पृष॑ती॒ रथे॒ प्रष्टि॒र्वह॑ति रोहित।\nशु॒भा या॑सि रि॒णन्न॒पः ।।",

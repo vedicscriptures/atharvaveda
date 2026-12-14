@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 11,
+        "sukta": 1,
+        "mantra": 9,
+        "printed_number": null
+    },
     "number": 9,
     "printed_number": null,
     "text": "ए॒तौ ग्रावा॑णौ स॒युजा॑ युङ्ग्धि॒ चर्म॑णि॒ निर्बि॑न्ध्यं॒शून्यज॑मानाय सा॒धु।\nनिर॑वघ्न॒ती नि ज॑हि॒ य इ॒मां पृ॑त॒न्यव॑ ऊ॒र्ध्वं प्र॒जामु॑द्भर॒न्त्युदू॑ह ।।",

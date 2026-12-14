@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 5,
+        "sukta": 29,
+        "mantra": 15,
+        "printed_number": 15
+    },
     "number": 15,
     "printed_number": 15,
     "text": "ता॑र्ष्टा॒घीर॑ग्ने स॒मिधः॒ प्रति॑ गृह्णाह्य॒र्चिषा॑।\nजहा॑तु क्र॒व्याद्रू॒पं यो अ॑स्य मां॒सं जिही॑र्षति ।।",

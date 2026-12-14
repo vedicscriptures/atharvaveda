@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 11,
+        "sukta": 10,
+        "mantra": 9,
+        "printed_number": null
+    },
     "number": 9,
     "printed_number": null,
     "text": "यामिन्द्रे॑ण सं॒धां स॒मध॑त्था॒ ब्रह्म॑णा च बृहस्पते।\nतया॒हमि॑न्द्रसं॒धया॒ सर्वा॑न्दे॒वानि॒ह हु॑व इ॒तो ज॑यत॒ मामुतः॑ ।।",

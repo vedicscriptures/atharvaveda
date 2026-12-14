@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 17,
+        "sukta": 1,
+        "mantra": 23,
+        "printed_number": 23
+    },
     "number": 23,
     "printed_number": 23,
     "text": "अ॑स्तंय॒ते नमो॑ ऽस्तमेष्य॒ते नमो॑ ऽस्तमिताय॒ नमः॑।\nवि॒राजे॒ नमः॑ स्व॒राजे॒ नम॑ह्स॒म्राजे॒ नमः॑ ।।",

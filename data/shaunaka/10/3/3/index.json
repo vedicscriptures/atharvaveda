@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 10,
+        "sukta": 3,
+        "mantra": 3,
+        "printed_number": 3
+    },
     "number": 3,
     "printed_number": 3,
     "text": "अ॒यं म॒णिर्व॑र॒णो वि॒श्वभे॑षजः सहस्रा॒क्षो हरि॑तो हिर॒ण्ययः॑।\nस ते॒ शत्रू॒नध॑रान्पादयाति॒ पूर्व॒स्तान्द॑भ्नुहि॒ ये त्वा॑ द्वि॒षन्ति॑ ।।",

@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 19,
+        "sukta": 8,
+        "mantra": 3,
+        "printed_number": 3
+    },
     "number": 3,
     "printed_number": 3,
     "text": "स्वस्ति॑तं मे सुप्रा॒तः सु॑सा॒यं सु॑दि॒वं सु॑मृ॒गं सु॑शकु॒नं मे॑ अस्तु।\nसु॒हव॑मग्ने स्व॒स्त्य॑१म॒र्त्यं ग॒त्वा पुन॒राया॑भि॒नन्द॑न् ।।",

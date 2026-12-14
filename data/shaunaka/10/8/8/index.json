@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 10,
+        "sukta": 8,
+        "mantra": 8,
+        "printed_number": 8
+    },
     "number": 8,
     "printed_number": 8,
     "text": "प॑ञ्चवा॒ही व॑ह॒त्यग्र॑मेषां॒ प्रष्ट॑यो यु॒क्ता अ॑नु॒संव॑हन्ति।\nअया॑तमस्य ददृ॒शे न या॒तं परं॒ नेदी॒यो ऽव॑रं॒ दवी॑यः ।।",

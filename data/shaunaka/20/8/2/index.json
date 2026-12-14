@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 20,
+        "sukta": 8,
+        "mantra": 2,
+        "printed_number": 2
+    },
     "number": 2,
     "printed_number": 2,
     "text": "अ॒र्वाङेहि॒ सोम॑कामं त्वाहुर॒यं सु॒तस्तस्य॑ पिबा॒ मदा॑य।\nउ॑रु॒व्यचा॑ ज॒ठर॒ आ वृ॑षस्व पि॒तेव॑ नः शृणुहि हू॒यमा॑नः ।।",

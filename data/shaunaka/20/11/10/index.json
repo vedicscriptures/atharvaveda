@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 20,
+        "sukta": 11,
+        "mantra": 10,
+        "printed_number": 10
+    },
     "number": 10,
     "printed_number": 10,
     "text": "इन्द्र॒ ओष॑धीरसनो॒दहा॑नि॒ वन॒स्पतीँ॑रसनोद॒न्तरि॑क्षम्।\nबि॒भेद॑ ब॒लं नु॑नु॒दे विवा॒चो ऽथा॑भवद्दमि॒ताभिक्र॑तूनाम् ।।",

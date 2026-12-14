@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 10,
+        "sukta": 10,
+        "mantra": 33,
+        "printed_number": 33
+    },
     "number": 33,
     "printed_number": 33,
     "text": "ब्रा॑ह्म॒णेभ्यो॑ व॒शां द॒त्त्वा सर्वां॑ल्लो॒कान्त्सम॑श्नुते।\nऋ॒तं ह्य॑स्या॒मार्पि॑त॒मपि॒ ब्रह्मा॑थो॒ तपः॑ ।।",

@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 20,
+        "sukta": 34,
+        "mantra": 16,
+        "printed_number": 16
+    },
     "number": 16,
     "printed_number": 16,
     "text": "जा॒तो व्य॑ख्यत्पि॒त्रोरु॒पस्थे॒ भुवो॒ न वे॑द जनि॒तुः पर॑स्य।\nस्त॑वि॒ष्यमा॑णो॒ नो यो अ॒स्मद्व्र॒ता दे॒वानां॒ स ज॑नास॒ इन्द्रः॑ ।।",

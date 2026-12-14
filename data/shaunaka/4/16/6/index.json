@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 4,
+        "sukta": 16,
+        "mantra": 6,
+        "printed_number": 6
+    },
     "number": 6,
     "printed_number": 6,
     "text": "ये ते॒ पाशा॑ वरुण स॒प्तस॑प्त त्रे॒धा तिष्ठ॑न्ति॒ विषि॑ता॒ रुष॑न्तः।\nछि॒नन्तु॒ सर्वे॒ अनृ॑तं॒ वद॑न्तं॒ यः स॑त्यवा॒द्यति॒ तं सृ॑जन्तु ।।",

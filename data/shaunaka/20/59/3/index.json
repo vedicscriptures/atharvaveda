@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 20,
+        "sukta": 59,
+        "mantra": 3,
+        "printed_number": 3
+    },
     "number": 3,
     "printed_number": 3,
     "text": "उदिन्न्व॑स्य रिच्य॒ते ऽं॑शो॒ धनं॒ न जि॒ग्युसः॑।\nय इन्द्रो॒ हरि॑वा॒न्न द॑भन्ति॒ तं रि॑पो॒ दक्सं॑ दधाति सो॒मिनि॑ ।।",

@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 15,
+        "sukta": 8,
+        "mantra": 2,
+        "printed_number": 2
+    },
     "number": 2,
     "printed_number": 2,
     "text": "स विशः॒ सब॑न्धू॒नन्न॑म॒न्नाद्य॑म॒भ्युद॑तिष्ठत् ।।",

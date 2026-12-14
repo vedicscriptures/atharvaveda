@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 18,
+        "sukta": 4,
+        "mantra": 40,
+        "printed_number": 40
+    },
     "number": 40,
     "printed_number": 40,
     "text": "आपो॑ अ॒ग्निं प्र हि॑णुत पि॒तॄँरुपे॒मं य॒ज्ञं पि॒तरो॑ मे जुषन्ताम्।\nआसी॑ना॒मूर्ज॒मुप॒ ये सच॑न्ते॒ ते नो॑ र॒यिं सर्व॑वीरं॒ नि य॑छान् ।।",

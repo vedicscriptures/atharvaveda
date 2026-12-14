@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 20,
+        "sukta": 55,
+        "mantra": 2,
+        "printed_number": 2
+    },
     "number": 2,
     "printed_number": 2,
     "text": "या इ॑न्द्र॒ भुज॒ आभ॑रः॒ स्वर्वाँ॒ असु॑रेभ्यः।\nस्तो॒तार॒मिन्म॑घवन्नस्य वर्धय॒ ये च॒ त्वे वृ॒क्तब॑र्हिषः ।।",

@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 20,
+        "sukta": 96,
+        "mantra": 5,
+        "printed_number": 5
+    },
     "number": 5,
     "printed_number": 5,
     "text": "अ॑श्वा॒यन्तो॑ ग॒व्यन्तो॑ वा॒जय॑न्तो॒ हवा॑महे॒ त्वोप॑गन्त॒वा उ॑।\nआ॒भूष॑न्तस्ते सुम॒तौ नवा॑यां व॒यमि॑न्द्र त्वा शु॒नं हु॑वेम ।।",

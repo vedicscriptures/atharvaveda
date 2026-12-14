@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 13,
+        "sukta": 3,
+        "mantra": 26,
+        "printed_number": 26
+    },
     "number": 26,
     "printed_number": 26,
     "text": "कृ॒ष्णायः॑ पु॒त्रो अर्जु॑नो॒ रात्र्या॑ व॒त्सो ऽजा॑यत।\nस ह॒ द्यामधि॑ रोहति॒ रुहो॑ रुरोह॒ रोहि॑तः ।।",

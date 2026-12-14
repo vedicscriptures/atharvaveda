@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 8,
+        "sukta": 1,
+        "mantra": 18,
+        "printed_number": 18
+    },
     "number": 18,
     "printed_number": 18,
     "text": "अ॒यं दे॑वा इ॒हैवास्त्व॒यं मामुत्र॑ गादि॒तः।\nइ॒मं स॒हस्र॑वीर्येण मृ॒त्योरुत्पा॑रयामसि ।।",

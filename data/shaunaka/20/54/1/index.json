@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 20,
+        "sukta": 54,
+        "mantra": 1,
+        "printed_number": 1
+    },
     "number": 1,
     "printed_number": 1,
     "text": "विश्वाः॒ पृत॑ना अभि॒भूत॑रं॒ नरं॑ स॒जूस्त॑तक्षु॒रिन्द्रं॑ जज॒नुश्च॑ रा॒जसे॑।\nक्रत्वा॒ वरि॑ष्ठं॒ वर॑ आ॒मुरि॑मु॒तोग्रमोजि॑ष्ठं त॒वसं॑ तर॒स्विन॑म् ।।",

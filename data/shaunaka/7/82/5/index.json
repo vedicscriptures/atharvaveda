@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 7,
+        "sukta": 82,
+        "mantra": 5,
+        "printed_number": 5
+    },
     "number": 5,
     "printed_number": 5,
     "text": "प्रत्य॒ग्निरु॒षसा॒मग्र॑मख्य॒त्प्रति॒ अहा॑नि प्रथ॒मो जा॒तवे॑दाः।\nप्रति॒ सूर्य॑स्य पुरु॒धा च॑ र॒श्मीन्प्रति॒ द्यावा॑पृथि॒वी आ त॑तान ।।",

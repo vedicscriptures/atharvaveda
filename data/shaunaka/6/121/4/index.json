@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 6,
+        "sukta": 121,
+        "mantra": 4,
+        "printed_number": 4
+    },
     "number": 4,
     "printed_number": 4,
     "text": "वि जि॑हीष्व लो॒कम्कृ॑णु ब॒न्धान्मु॑ञ्चासि॒ बद्ध॑कम्।\nयोन्या॑ इव॒ प्रच्यु॑तो॒ गर्भः॑ प॒थः सर्वाँ॒ अनु॑ क्षिय ।।",

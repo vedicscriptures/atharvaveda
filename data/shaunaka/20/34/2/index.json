@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 20,
+        "sukta": 34,
+        "mantra": 2,
+        "printed_number": 2
+    },
     "number": 2,
     "printed_number": 2,
     "text": "यः पृ॑थि॒वीं व्यथ॑माना॒मदृं॑ह॒द्यः पर्व॑ता॒न्प्रकु॑पिताँ॒ अर॑म्णात्।\nयो अ॒न्तरि॑क्षं विम॒मे वरी॑यो॒ यो द्या॒मस्त॑भ्ना॒त्स ज॑नास॒ इन्द्रः॑ ।।",

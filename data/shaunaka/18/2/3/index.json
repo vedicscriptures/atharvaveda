@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 18,
+        "sukta": 2,
+        "mantra": 3,
+        "printed_number": 3
+    },
     "number": 3,
     "printed_number": 3,
     "text": "य॑माय घृ॒तव॒त्पयो॒ राज्ञे॑ ह॒विर्जु॑होतन।\nस नो॑ जी॒वेष्वा य॑मेद्दी॒र्घमायुः॒ प्र जी॒वसे॑ ।।",

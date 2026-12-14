@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 19,
+        "sukta": 17,
+        "mantra": 4,
+        "printed_number": 4
+    },
     "number": 4,
     "printed_number": 4,
     "text": "वरु॑णो मादि॒त्यैरे॒तस्या॑ दि॒शः पा॑तु॒ तस्मि॑न्क्रमे॒ तस्मिं॑ छ्रये॒ तां पुरं॒ प्रैमि॑।\nस मा॑ रक्षतु॒ स मा॑ गोपायतु॒ तस्मा॑ आ॒त्मान॒म्परि॑ ददे॒ स्वाह॑ ।।",

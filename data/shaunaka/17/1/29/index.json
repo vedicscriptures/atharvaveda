@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 17,
+        "sukta": 1,
+        "mantra": 29,
+        "printed_number": 29
+    },
     "number": 29,
     "printed_number": 29,
     "text": "ऋ॒तेन॑ गु॒प्त ऋ॒तुभि॑श्च॒ सर्वै॑र्भू॒तेन॑ गु॒प्तो भव्ये॑न चा॒हम्।\nमा मा॒ प्राप॑त्पा॒प्मा मोत मृ॒त्युर॒न्तर्द॑धे॒ ऽहं स॑लि॒लेन॑ वा॒चः ।।",

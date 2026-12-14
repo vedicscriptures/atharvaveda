@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 20,
+        "sukta": 33,
+        "mantra": 3,
+        "printed_number": 3
+    },
     "number": 3,
     "printed_number": 3,
     "text": "ऊ॒ती श॑चीव॒स्तव॑ वी॒र्ये॑ण॒ वयो॒ दधा॑ना उ॒शिज॑ ऋत॒ज्ञाः।\nप्र॒जाव॑दिन्द्र॒ मंसो॑ दुरो॒णे त॒स्थुर्गृ॒णन्तः॑ सध॒माद्या॑सः ।।",

@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 2,
+        "sukta": 28,
+        "mantra": 3,
+        "printed_number": 3
+    },
     "number": 3,
     "printed_number": 3,
     "text": "त्वमी॑शिषे पशू॒नाम्पार्थि॑वानां॒ ये जा॒ता उ॒त वा॒ ये ज॒नित्राः॑।\nमेमं प्रा॒णो हा॑सीन्मो अपा॒नो मेमं मि॒त्रा व॑धिषु॒र्मो अ॒मित्राः॑ ।।",

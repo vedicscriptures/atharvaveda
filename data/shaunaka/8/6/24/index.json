@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 8,
+        "sukta": 6,
+        "mantra": 24,
+        "printed_number": 24
+    },
     "number": 24,
     "printed_number": 24,
     "text": "ये सूर्या॑त्परि॒सर्प॑न्ति स्नु॒षेव॒ श्वशु॑रा॒दधि॑।\nब॒जश्च॒ तेषां॑ पि॒ङ्गश्च॒ हृद॒ये ऽधि॒ नि वि॑ध्यताम् ।।",

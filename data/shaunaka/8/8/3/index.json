@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 8,
+        "sukta": 8,
+        "mantra": 3,
+        "printed_number": 3
+    },
     "number": 3,
     "printed_number": 3,
     "text": "अ॒मून॑श्वत्थ॒ निः शृ॑णीहि॒ खादा॒मून्ख॑दिराजि॒रम्।\nता॒जद्भङ्ग॑ इव भजन्तां॒ हन्त्वे॑ना॒न्वध॑को व॒धैः ।।",

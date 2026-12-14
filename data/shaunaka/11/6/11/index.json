@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 11,
+        "sukta": 6,
+        "mantra": 11,
+        "printed_number": null
+    },
     "number": 11,
     "printed_number": null,
     "text": "सप्त॒र्षीन्वा इ॒दं ब्रू॑मो॒ ऽपो दे॒वीः प्र॒जाप॑तिम्।\nपि॒तॄन्य॒मश्रे॑ष्ठान्ब्रूम॒स्ते नो॑ मुञ्च॒न्त्वंह॑सः ।।",

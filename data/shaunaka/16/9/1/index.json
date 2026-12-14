@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 16,
+        "sukta": 9,
+        "mantra": 1,
+        "printed_number": 1
+    },
     "number": 1,
     "printed_number": 1,
     "text": "जि॒तम॒स्माक॒मुद्भि॑न्नम॒स्माक॑म॒भ्य॑ष्ठां॒ विश्वाः॒ पृत॑ना॒ अरा॑तीः ।।",

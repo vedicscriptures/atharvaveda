@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 4,
+        "sukta": 16,
+        "mantra": 7,
+        "printed_number": 7
+    },
     "number": 7,
     "printed_number": 7,
     "text": "श॒तेन॒ पाशै॑र॒भि धे॑हि वरुणैनं॒ मा ते॑ मोच्यनृत॒वाङ्नृ॑चक्षः।\nआस्तां॑ जा॒ल्म उ॒दरं॑ श्रंशयि॒त्वा कोश॑ इवाब॒न्धः प॑रिकृ॒त्यमा॑नः ।।",

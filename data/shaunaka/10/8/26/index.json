@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 10,
+        "sukta": 8,
+        "mantra": 26,
+        "printed_number": 26
+    },
     "number": 26,
     "printed_number": 26,
     "text": "इ॒यं क॑ल्या॒ण्य॑१जरा॒ मर्त्य॑स्या॒मृता॑ गृ॒हे।\nयस्मै॑ कृ॒ता शये॒ स यश्च॒कार॑ ज॒जार॒ सः ।।",

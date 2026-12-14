@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 1,
+        "sukta": 7,
+        "mantra": 5,
+        "printed_number": 5
+    },
     "number": 5,
     "printed_number": 5,
     "text": "पश्या॑म ते वी॒र्यं॑ जातवेदः॒ प्र णो॑ ब्रूहि यातु॒धाना॑न्नृचक्षः।\nत्वया॒ सर्वे॒ परि॑तप्ताः पु॒रस्ता॒त्त आ य॑न्तु प्रब्रुवा॒णा उपे॒दम् ।।",

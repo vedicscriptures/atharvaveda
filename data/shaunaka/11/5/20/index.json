@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 11,
+        "sukta": 5,
+        "mantra": 20,
+        "printed_number": null
+    },
     "number": 20,
     "printed_number": null,
     "text": "ओष॑धयो भूतभ॒व्यम॑होरा॒त्रे वन॒स्पतिः॑।\nसं॑वत्स॒रः स॒ह र्तुभि॒स्ते जा॒ता ब्र॑ह्मचा॒रिणः॑ ।।",

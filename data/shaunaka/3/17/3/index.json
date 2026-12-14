@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 3,
+        "sukta": 17,
+        "mantra": 3,
+        "printed_number": 3
+    },
     "number": 3,
     "printed_number": 3,
     "text": "लाङ्ग॑लं पवी॒रव॑त्सु॒शीमं॑ सोम॒सत्स॑रु।\nउदिद्व॑पतु॒ गामविं॑ प्र॒स्थाव॑द्रथ॒वाह॑नं॒ पीब॑रीं च प्रप॒र्व्य॑म् ।।",

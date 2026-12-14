@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 3,
+        "sukta": 15,
+        "mantra": 5,
+        "printed_number": 5
+    },
     "number": 5,
     "printed_number": 5,
     "text": "येन॒ धने॑न प्रप॒णं चरा॑मि॒ धने॑न देवा॒ धन॑मि॒छमा॑नः।\nतन्मे॒ भूयो॑ भवतु॒ मा कनी॒यो ऽग्ने॑ सात॒घ्नो दे॒वान्ह॒विषा॒ नि षे॑ध ।।",

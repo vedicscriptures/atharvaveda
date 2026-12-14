@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 20,
+        "sukta": 103,
+        "mantra": 1,
+        "printed_number": 1
+    },
     "number": 1,
     "printed_number": 1,
     "text": "अ॒ग्निमी॑लि॒ष्वाव॑से॒ गाथा॑भिः शी॒रशो॑चिषम्।\nअ॒ग्निं रा॒ये पु॑रुमील्ह श्रु॒तं नरो॒ ऽग्निं सु॑दी॒तये॑ छ॒र्दिः ।।",

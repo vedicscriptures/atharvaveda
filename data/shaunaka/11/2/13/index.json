@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 11,
+        "sukta": 2,
+        "mantra": 13,
+        "printed_number": null
+    },
     "number": 13,
     "printed_number": null,
     "text": "यो॒ ऽभिया॑तो नि॒लय॑ते॒ त्वां रु॑द्र नि॒चिकी॑र्षति।\nप॒श्चाद॑नु॒प्रयु॑ङ्क्षे॒ तं वि॒द्धस्य॑ पद॒नीरि॑व ।।",

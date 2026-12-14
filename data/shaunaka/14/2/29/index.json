@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 14,
+        "sukta": 2,
+        "mantra": 29,
+        "printed_number": 29
+    },
     "number": 29,
     "printed_number": 29,
     "text": "या दु॒र्हार्दो॑ युव॒तयो॒ याश्चे॒ह जर॑ती॒रपि॑।\nवर्चो॒ न्व॒स्यै सं द॒त्ताथास्तं॑ वि॒परे॑तन ।।",

@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 20,
+        "sukta": 20,
+        "mantra": 3,
+        "printed_number": 3
+    },
     "number": 3,
     "printed_number": 3,
     "text": "अग॑न्निन्द्र॒ श्रवो॑ बृ॒हद्द्यु॒म्नं द॑धिष्व दु॒ष्टर॑म्।\nउत्ते॒ शुष्मं॑ तिरामसि ।।",

@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 9,
+        "sukta": 5,
+        "mantra": 24,
+        "printed_number": 24
+    },
     "number": 24,
     "printed_number": 24,
     "text": "इ॒दमि॑दमे॒वास्य॑ रू॒पं भ॑वति॒ तेनै॑नं॒ सं ग॑मयति।\nइषं॒ मह॒ ऊर्ज॑मस्मै दुहे॒ यो॑३ ऽजं पञ्चौ॑दन॒म्दक्षि॑णाज्योतिषं॒ ददा॑ति ।।",

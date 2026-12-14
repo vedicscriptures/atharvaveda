@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 20,
+        "sukta": 136,
+        "mantra": 10,
+        "printed_number": 10
+    },
     "number": 10,
     "printed_number": 10,
     "text": "म॑हान॒ग्नी कृ॑कवाकं॒ शम्य॑या॒ परि॑ धावति।\nअ॒यं न॑ वि॒द्म यो मृ॒गः शी॒र्ष्णा ह॑रति॒ धाणि॑काम् ।।",

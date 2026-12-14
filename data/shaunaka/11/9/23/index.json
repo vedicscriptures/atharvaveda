@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 11,
+        "sukta": 9,
+        "mantra": 23,
+        "printed_number": null
+    },
     "number": 23,
     "printed_number": null,
     "text": "अर्बु॑दिश्च॒ त्रिष॑न्धिश्चा॒मित्रा॑न्नो॒ वि वि॑ध्यताम्।\nयथै॑षामिन्द्र वृत्रह॒न्हना॑म शचीपते॒ ऽमित्रा॑णां सहस्र॒शः ।।",

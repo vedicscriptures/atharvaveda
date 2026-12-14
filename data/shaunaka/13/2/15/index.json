@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 13,
+        "sukta": 2,
+        "mantra": 15,
+        "printed_number": 15
+    },
     "number": 15,
     "printed_number": 15,
     "text": "तं समा॑प्नोति जू॒तिभि॒स्ततो॒ नाप॑ चिकित्सति।\nतेना॒मृत॑स्य भ॒क्षं दे॒वानां॒ नाव॑ रुन्धते ।।",

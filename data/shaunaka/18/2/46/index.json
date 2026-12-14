@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 18,
+        "sukta": 2,
+        "mantra": 46,
+        "printed_number": 46
+    },
     "number": 46,
     "printed_number": 46,
     "text": "प्रा॒णो अ॑पा॒नो व्या॒न आयु॒श्चक्षु॑र्दृ॒शये॒ सूर्या॑य।\nअप॑रिपरेण प॒था य॒मरा॑ज्ञः पि॒तॄन्ग॑छ ।।",

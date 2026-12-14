@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 20,
+        "sukta": 91,
+        "mantra": 4,
+        "printed_number": 4
+    },
     "number": 4,
     "printed_number": 4,
     "text": "अ॒वो द्वाभ्यां॑ प॒र एक॑या॒ गा गुहा॒ तिष्ठ॑न्ती॒रनृ॑तस्य॒ सेतौ॑।\nबृह॒स्पति॒स्तम॑सि॒ ज्योति॑रि॒छनुदु॒स्रा आक॒र्वि हि ति॒स्र आवः॑ ।।",

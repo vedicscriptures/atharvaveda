@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 4,
+        "sukta": 14,
+        "mantra": 6,
+        "printed_number": 6
+    },
     "number": 6,
     "printed_number": 6,
     "text": "अ॒जम॑नज्मि॒ पय॑सा घृ॒तेन॑ दि॒व्यं सु॑प॒र्णं प॑य॒सं बृ॒हन्त॑म्।\nतेन॑ गेष्म सुकृ॒तस्य॑ लो॒कं स्व॑रा॒रोह॑न्तो अ॒भि नाक॑मुत्त॒मम् ।।",

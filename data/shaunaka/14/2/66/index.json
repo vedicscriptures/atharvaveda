@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 14,
+        "sukta": 2,
+        "mantra": 66,
+        "printed_number": 66
+    },
     "number": 66,
     "printed_number": 66,
     "text": "यद्दु॑ष्कृ॒तं यच्छम॑लं विवा॒हे व॑ह॒तौ च॒ यत्।\nतत्सं॑भ॒लस्य॑ कम्ब॒ले मृ॒ज्महे॑ दुरि॒तं व॒यम् ।।",

@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 7,
+        "sukta": 56,
+        "mantra": 4,
+        "printed_number": 4
+    },
     "number": 4,
     "printed_number": 4,
     "text": "अ॒यं यो व॒क्रो विप॑रु॒र्व्य॑ङ्गो॒ मुखा॑नि व॒क्रा वृ॑जि॒ना कृ॒णोषि॑।\nतानि॒ त्वं ब्र॑ह्मणस्पते इ॒षीका॑मिव॒ सं न॑मः ।।",

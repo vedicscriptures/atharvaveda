@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 5,
+        "sukta": 13,
+        "mantra": 4,
+        "printed_number": 4
+    },
     "number": 4,
     "printed_number": 4,
     "text": "चक्षु॑षा ते॒ चक्षु॑र्हन्मि वि॒षेण॑ हन्मि ते वि॒षम्।\nअहे॑ म्रि॒यस्व॒ मा जी॑वीः प्र॒त्यग॒भ्ये॑तु त्वा वि॒षम् ।।",

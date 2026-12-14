@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 12,
+        "sukta": 2,
+        "mantra": 50,
+        "printed_number": 50
+    },
     "number": 50,
     "printed_number": 50,
     "text": "ते दे॒वेभ्य॒ आ वृ॑श्चन्ते पा॒पं जी॑वन्ति सर्व॒दा।\nक्र॒व्याद्यान॒ग्निर॑न्ति॒कादश्व॑ इवानु॒वप॑ते न॒डम् ।।",

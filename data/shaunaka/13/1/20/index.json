@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 13,
+        "sukta": 1,
+        "mantra": 20,
+        "printed_number": 20
+    },
     "number": 20,
     "printed_number": 20,
     "text": "परि॑ त्वा धात्सवि॒ता दे॒वो अ॒ग्निर्वर्च॑सा मि॒त्रावरु॑णाव॒भि त्वा॑।\nसर्वा॒ अरा॑तीरव॒क्राम॒न्नेही॒दं रा॒ष्ट्रम॑करः सु॒नृता॑वत् ।।",

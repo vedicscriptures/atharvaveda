@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 20,
+        "sukta": 37,
+        "mantra": 6,
+        "printed_number": 6
+    },
     "number": 6,
     "printed_number": 6,
     "text": "सना॒ ता त॑ इन्द्र॒ भोज॑नानि रा॒तह॑व्याय दा॒शुषे॑ सु॒दासे॑।\nवृष्णे॑ ते॒ हरी॒ वृष॑णा युनज्मि॒ व्यन्तु॒ ब्रह्मा॑णि पुरुशाक॒ वाज॑म् ।।",

@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 11,
+        "sukta": 10,
+        "mantra": 23,
+        "printed_number": null
+    },
     "number": 23,
     "printed_number": null,
     "text": "ये व॒र्मिणो॒ ये ऽव॒र्माणो॑ अ॒मित्रा॒ ये च॑ व॒र्मिणः॑।\nसर्वां॒स्ताँ अ॑र्बुदे ह॒तां छ्वानो॑ ऽदन्तु॒ भूम्या॑म् ।।",

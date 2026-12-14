@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 3,
+        "sukta": 11,
+        "mantra": 5,
+        "printed_number": 5
+    },
     "number": 5,
     "printed_number": 5,
     "text": "प्र वि॑शतं प्राणापानावन॒ड्वाहा॑विव व्र॒जम्।\nव्य॒न्ये य॑न्तु मृ॒त्यवो॒ याना॒हुरित॑रान्छ॒तम् ।।",

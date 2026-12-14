@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 11,
+        "sukta": 4,
+        "mantra": 21,
+        "printed_number": null
+    },
     "number": 21,
     "printed_number": null,
     "text": "एकं॒ पादं॒ नोत्खि॑दति सलि॒लाद्धं॒स उ॒च्चर॑न्।\nयद॒ङ्ग स तमु॑त्खि॒देन्नैवाद्य न श्वः स्या॑त्।\nन रात्री॒ नाहः॑ स्या॒न्न व्यु॑छेत्क॒दा च॒न ।।",

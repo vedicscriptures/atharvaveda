@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 11,
+        "sukta": 1,
+        "mantra": 34,
+        "printed_number": null
+    },
     "number": 34,
     "printed_number": null,
     "text": "य॒ज्ञं दुहा॑नं॒ सद॒मित्प्रपी॑नं॒ पुमां॑सं धे॒नुं सद॑नं रयी॒णाम्।\nप्र॑जामृत॒त्वमु॒त दी॒र्घमायु॑ रा॒यश्च॒ पोषै॒रुप॑ त्वा सदेम ।।",

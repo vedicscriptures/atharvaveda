@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 18,
+        "sukta": 1,
+        "mantra": 42,
+        "printed_number": 42
+    },
     "number": 42,
     "printed_number": 42,
     "text": "सर॑स्वतीं पि॒तरो॑ हवन्ते दक्षि॒ना य॒ज्ञम॑भि॒नक्ष॑माणाः।\nआ॒सद्या॒स्मिन्ब॒र्हिषि॑ मादयध्वमनमी॒वा इष॒ आ धे॑ह्य॒स्मे ।।",

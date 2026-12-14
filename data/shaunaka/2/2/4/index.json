@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 2,
+        "sukta": 2,
+        "mantra": 4,
+        "printed_number": 4
+    },
     "number": 4,
     "printed_number": 4,
     "text": "अभ्रि॑ये॒ दिद्यु॒न्नक्ष॑त्रिये॒ या वि॒श्वाव॑सुं गन्ध॒र्वं सच॑ध्वे।\nताभ्यो॑ वो देवी॒र्नम॒ इत्कृ॑णोमि ।।",

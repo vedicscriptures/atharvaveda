@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 10,
+        "sukta": 7,
+        "mantra": 39,
+        "printed_number": 39
+    },
     "number": 39,
     "printed_number": 39,
     "text": "यस्मै॒ हस्ता॑भ्यां॒ पादा॑भ्यां वा॒चा श्रोत्रे॑ण॒ चक्षु॑षा।\nयस्मै॑ दे॒वाः सदा॑ ब॒लिं प्र॒यछ॑न्ति॒ विमि॒ते ऽमि॑तं स्क॒म्भं तं ब्रू॑हि कत॒मः स्वि॑दे॒व सः ।।",

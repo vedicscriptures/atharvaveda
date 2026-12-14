@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 5,
+        "sukta": 8,
+        "mantra": 9,
+        "printed_number": 9
+    },
     "number": 9,
     "printed_number": 9,
     "text": "अत्रै॑नानिन्द्र वृत्रहन्नु॒ग्रो मर्म॑णि विध्य।\nअत्रै॒वैना॑न॒भि ति॒ष्ठेन्द्र॑ मे॒द्य॑१हं तव॑।\nअनु॑ त्वे॒न्द्रा र॑भामहे॒ स्याम॑ सुम॒तौ तव॑ ।।",

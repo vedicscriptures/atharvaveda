@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 10,
+        "sukta": 7,
+        "mantra": 4,
+        "printed_number": 4
+    },
     "number": 4,
     "printed_number": 4,
     "text": "क्व॑१ प्रेप्स॑न्दीप्यत ऊ॒र्ध्वो अ॒ग्निः क्व॑१ प्रेप्स॑न्पवते मात॒रिश्वा॑।\nयत्र॒ प्रेप्स॑न्तीरभि॒यन्त्या॒वृतः॑ स्क॒म्भं तं ब्रू॑हि कत॒मः स्वि॑दे॒व सः ।।",

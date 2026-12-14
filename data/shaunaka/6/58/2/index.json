@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 6,
+        "sukta": 58,
+        "mantra": 2,
+        "printed_number": 2
+    },
     "number": 2,
     "printed_number": 2,
     "text": "यथेन्द्रो॒ द्यावा॑पृथि॒व्योर्यश॑स्वा॒न्यथाप॒ ओष॑धीषु॒ यश॑स्वतीः।\nए॒वा विश्वे॑षु दे॒वेषु॑ व॒यं सर्वे॑षु य॒शसः॑ स्याम ।।",

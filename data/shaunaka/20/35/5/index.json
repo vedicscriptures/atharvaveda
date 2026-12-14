@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 20,
+        "sukta": 35,
+        "mantra": 5,
+        "printed_number": 5
+    },
     "number": 5,
     "printed_number": 5,
     "text": "अ॒स्मा इदु॒ सप्ति॑मिव श्रव॒स्येन्द्रा॑या॒र्कं जु॒ह्वा॑३ सम॑ञ्जे।\nवी॒रम्दा॒नौक॑सं व॒न्दध्यै॑ पु॒रां गू॒र्तश्र॑वसं द॒र्माण॑म् ।।",

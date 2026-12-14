@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 14,
+        "sukta": 2,
+        "mantra": 27,
+        "printed_number": 27
+    },
     "number": 27,
     "printed_number": 27,
     "text": "स्यो॒ना भ॑व॒ श्वशु॑रेभ्यः स्यो॒ना पत्ये॑ गृ॒हेभ्यः॑।\nस्यो॒नास्यै॒ सर्व॑स्यै वि॒शे स्यो॒ना पु॒ष्टायै॑षां भव ।।",

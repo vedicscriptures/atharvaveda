@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 18,
+        "sukta": 2,
+        "mantra": 47,
+        "printed_number": 47
+    },
     "number": 47,
     "printed_number": 47,
     "text": "ये अग्र॑वः शशमा॒नाह्प॑रे॒युर्हि॒त्वा द्वेषां॒स्यन॑पत्यवन्तः।\nते द्यामु॒दित्या॑विदन्त लो॒कं नाक॑स्य पृ॒ष्ठे अधि॒ दीध्या॑नाः ।।",

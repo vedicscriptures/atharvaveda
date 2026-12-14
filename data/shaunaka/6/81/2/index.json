@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 6,
+        "sukta": 81,
+        "mantra": 2,
+        "printed_number": 2
+    },
     "number": 2,
     "printed_number": 2,
     "text": "परि॑हस्त॒ वि धा॑रय॒ योनिं॒ गर्भा॑य॒ धात॑वे।\nमर्या॑दे पु॒त्रमा धे॑हि॒ तं त्वमा ग॑मयागमे ।।",

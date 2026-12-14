@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 11,
+        "sukta": 8,
+        "mantra": 18,
+        "printed_number": null
+    },
     "number": 18,
     "printed_number": null,
     "text": "य॒दा त्वष्टा॒ व्यतृ॑णत्पि॒ता त्वष्टु॒र्य उत्त॑रः।\nगृ॒हं कृ॒त्वा मर्त्यं॑ दे॒वाः पुरु॑ष॒मावि॑शन् ।।",

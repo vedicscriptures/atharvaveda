@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 3,
+        "sukta": 9,
+        "mantra": 6,
+        "printed_number": 6
+    },
     "number": 6,
     "printed_number": 6,
     "text": "एक॑शतं॒ विष्क॑न्धानि॒ विष्ठि॑ता पृथि॒वीमनु॑।\nतेषां॒ त्वामग्रे॒ उज्ज॑हरुर्म॒णिं वि॑ष्कन्ध॒दूष॑णम् ।।",

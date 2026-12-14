@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 18,
+        "sukta": 4,
+        "mantra": 68,
+        "printed_number": 68
+    },
     "number": 68,
     "printed_number": 68,
     "text": "ये अ॒स्माकं॑ पि॒तर॒स्तेषां॑ ब॒र्हिर॑सि ।।",

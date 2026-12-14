@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 20,
+        "sukta": 137,
+        "mantra": 7,
+        "printed_number": 7
+    },
     "number": 7,
     "printed_number": 7,
     "text": "अव॑ द्र॒प्सो अं॑शु॒मती॑मतिष्ठदिया॒नः कृ॒ष्णो द॒शभिः॑ स॒हस्रैः॑।\nआव॒त्तमिन्द्रः॒ शच्या॒ धम॑न्त॒मप॒ स्नेहि॑तीर्नृ॒मणा॑ अधत्त ।।",

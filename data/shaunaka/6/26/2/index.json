@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 6,
+        "sukta": 26,
+        "mantra": 2,
+        "printed_number": 2
+    },
     "number": 2,
     "printed_number": 2,
     "text": "यो नः॑ पाप्म॒न्न जहा॑सि॒ तमु॑ त्वा जहिमो व॒यम्।\nप॒थामनु॑ व्या॒वर्त॑ने॒ ऽन्यं पा॒प्मानु॑ पद्यताम् ।।",

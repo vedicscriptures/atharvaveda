@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 11,
+        "sukta": 1,
+        "mantra": 32,
+        "printed_number": null
+    },
     "number": 32,
     "printed_number": null,
     "text": "बभ्रे॒ रक्षः॑ स॒मद॒मा व॑पै॒भ्यो ऽब्रा॑ह्मणा यत॒मे त्वो॑प॒सीदा॑न्।\nपु॑री॒षिणः॒ प्रथ॑मानाः पु॒रस्ता॑दार्षे॒यास्ते॒ मा रि॑षन्प्राशि॒तारः॑ ।।",

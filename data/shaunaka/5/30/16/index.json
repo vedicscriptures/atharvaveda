@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 5,
+        "sukta": 30,
+        "mantra": 16,
+        "printed_number": 16
+    },
     "number": 16,
     "printed_number": 16,
     "text": "इ॒वम॒न्तर्व॑दति जि॒ह्वा ब॒द्धा प॑निष्प॒दा।\nत्वया॒ यक्ष्म॒म्निर॑वोचं श॒तं रोपी॑श्च त॒क्मनः॑ ।।",

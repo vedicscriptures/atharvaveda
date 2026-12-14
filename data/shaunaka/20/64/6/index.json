@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 20,
+        "sukta": 64,
+        "mantra": 6,
+        "printed_number": 6
+    },
     "number": 6,
     "printed_number": 6,
     "text": "तं वो॒ वाजा॑नां॒ पति॒महू॑महि श्रव॒स्यवः॑।\nअप्रा॑युभिर्य॒ज्ञेभि॑र्वावृ॒धेन्य॑म् ।।",

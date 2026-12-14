@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 5,
+        "sukta": 29,
+        "mantra": 5,
+        "printed_number": 5
+    },
     "number": 5,
     "printed_number": 5,
     "text": "यद॑स्य हृ॒तं विहृ॑तं॒ यत्परा॑भृतमा॒त्मनो॑ ज॒ग्धं य॑त॒मत्पि॑शा॒चैः।\nतद॑ग्ने वि॒द्वान्पुन॒रा भ॑र॒ त्वं शरी॑रे मां॒समसु॒मेर॑यामः ।।",

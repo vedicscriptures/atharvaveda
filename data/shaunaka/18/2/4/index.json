@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 18,
+        "sukta": 2,
+        "mantra": 4,
+        "printed_number": 4
+    },
     "number": 4,
     "printed_number": 4,
     "text": "मैन॑मग्ने॒ वि द॑हो॒ माभि॑ शूशुचो॒ मास्य॒ त्वचं॑ चिक्षिपो॒ मा शरी॑रम्।\nशृ॒तं य॒दा कर॑सि जातवे॒दो ऽथे॑मेनं॒ प्र हि॑णुतात्पि॒तॄँरुप॑ ।।",

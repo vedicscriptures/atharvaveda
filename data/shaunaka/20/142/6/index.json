@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 20,
+        "sukta": 142,
+        "mantra": 6,
+        "printed_number": 6
+    },
     "number": 6,
     "printed_number": 6,
     "text": "यन्नू॒नं धी॒भिर॑श्विना पि॒तुर्योना॑ नि॒षीद॑थः।\nयद्वा॑ सु॒म्नेभि॑रुक्थ्या ।।",

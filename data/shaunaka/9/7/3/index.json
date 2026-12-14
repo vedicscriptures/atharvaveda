@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 9,
+        "sukta": 7,
+        "mantra": 3,
+        "printed_number": 3
+    },
     "number": 3,
     "printed_number": 3,
     "text": "वि॒द्युज्जि॒ह्वा म॒रुतो॒ दन्ता॑ रे॒वति॑र्ग्री॒वाः कृत्ति॑का स्क॒न्धा घ॒र्मो वहः॑ ।।",

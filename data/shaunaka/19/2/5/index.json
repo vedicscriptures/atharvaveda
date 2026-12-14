@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 19,
+        "sukta": 2,
+        "mantra": 5,
+        "printed_number": 5
+    },
     "number": 5,
     "printed_number": 5,
     "text": "ता अ॒पः शि॒वा अ॒पो ऽय॑क्ष्मं॒कर॑णीर॒पः।\nयथै॒व तृ॑प्यते॒ मय॒स्तास्त॒ आ द॑त्त भेस॒जीः ।।",

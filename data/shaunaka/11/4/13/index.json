@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 11,
+        "sukta": 4,
+        "mantra": 13,
+        "printed_number": null
+    },
     "number": 13,
     "printed_number": null,
     "text": "प्रा॑णापा॒नौ व्री॑हिय॒वाव॑न॒ड्वान्प्रा॒ण उ॑च्यते।\nयवे॑ ह प्रा॒ण आहि॑तो ऽपा॒नो व्री॒हिरु॑च्यते ।।",

@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 19,
+        "sukta": 50,
+        "mantra": 6,
+        "printed_number": 6
+    },
     "number": 6,
     "printed_number": 6,
     "text": "यद॒द्य रा॑त्रि सुभगे वि॒भज॒न्त्ययो॒ वसु॑।\nयदे॒तद॒स्मान्भोज॑य॒ यथेद॒न्यानु॒पाय॑सि ।।",

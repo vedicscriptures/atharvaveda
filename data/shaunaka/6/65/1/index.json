@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 6,
+        "sukta": 65,
+        "mantra": 1,
+        "printed_number": 1
+    },
     "number": 1,
     "printed_number": 1,
     "text": "अव॑ म॒न्युरवाय॒ताव॑ बा॒हू म॑नो॒युजा॑।\nपरा॑शर॒ त्वं तेषा॒म्परा॑ञ्चं॒ शुष्म॑मर्द॒याधा॑ नो र॒यिमा कृ॑धि ।।",

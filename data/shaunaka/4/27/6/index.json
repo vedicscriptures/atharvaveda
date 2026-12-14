@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 4,
+        "sukta": 27,
+        "mantra": 6,
+        "printed_number": 6
+    },
     "number": 6,
     "printed_number": 6,
     "text": "यदीदि॒दं म॑रुतो॒ मारु॑तेन॒ यदि॑ देवा॒ दैव्ये॑ने॒दृगार॑।\nयू॒यमी॑शिध्वे वसव॒स्तस्य॒ निष्कृ॑ते॒स्ते नो॑ मुञ्च॒न्त्वंह॑सः ।।",

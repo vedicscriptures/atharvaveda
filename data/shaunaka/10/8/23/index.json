@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 10,
+        "sukta": 8,
+        "mantra": 23,
+        "printed_number": 23
+    },
     "number": 23,
     "printed_number": 23,
     "text": "स॑ना॒तन॑मेनमाहुरु॒ताद्य स्या॒त्पुन॑र्णवः।\nअ॑होरा॒त्रे प्र जा॑येते अ॒न्यो अ॒न्यस्य॑ रू॒पयोः॑ ।।",

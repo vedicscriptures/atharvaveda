@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 8,
+        "sukta": 8,
+        "mantra": 6,
+        "printed_number": 6
+    },
     "number": 6,
     "printed_number": 6,
     "text": "बृ॒हद्धि जालं॑ बृह॒तः श॒क्रस्य॑ वा॒जिनी॑वतः।\nतेन॒ शत्रू॑न॒भि सर्वा॒न्न्यु॑ब्ज॒ यथा॒ न मुच्या॑तै कत॒मश्च॒नैषा॑म् ।।",

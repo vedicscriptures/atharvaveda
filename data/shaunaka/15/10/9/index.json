@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 15,
+        "sukta": 10,
+        "mantra": 9,
+        "printed_number": 9
+    },
     "number": 9,
     "printed_number": 9,
     "text": "यः पृ॑थि॒वीं बृह॒स्पति॑म॒ग्निं ब्र॑ह्म॒ वेद॑ ।।",

@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 15,
+        "sukta": 14,
+        "mantra": 7,
+        "printed_number": 7
+    },
     "number": 7,
     "printed_number": 7,
     "text": "स यदुदी॑चीं॒ दिश॒मनु॒ व्यच॑ल॒द्वरु॑णो॒ राजा॑ भू॒त्वानु॒व्य॑चलद्सप्त॒र्षिभि॑र्हु॒त आहु॑तिमन्ना॒दीं कृ॒त्वा ।।",

@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 6,
+        "sukta": 45,
+        "mantra": 3,
+        "printed_number": 3
+    },
     "number": 3,
     "printed_number": 3,
     "text": "यदि॑न्द्र ब्रह्मणस्प॒ते ऽपि॒ मृषा॒ चरा॑मसि।\nप्रचे॑ता न आङ्गिर॒सो दु॑रि॒तात्पा॒त्वंह॑सः ।।",

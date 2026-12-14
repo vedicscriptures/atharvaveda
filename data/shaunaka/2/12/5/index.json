@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 2,
+        "sukta": 12,
+        "mantra": 5,
+        "printed_number": 5
+    },
     "number": 5,
     "printed_number": 5,
     "text": "द्यावा॑पृथिवी॒ अनु॒ मा दी॑धीथां॒ विश्वे॑ देवासो॒ अनु॒ मा र॑भध्वम्।\nअङ्गि॑रसः॒ पित॑रः॒ सोम्या॑सः पा॒पमा ऋ॑छत्वपका॒मस्य॑ क॒र्ता ।।",

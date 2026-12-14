@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 10,
+        "sukta": 7,
+        "mantra": 15,
+        "printed_number": 15
+    },
     "number": 15,
     "printed_number": 15,
     "text": "यत्रा॒मृतं॑ च मृ॒त्युश्च॒ पुरु॒षे ऽधि॑ स॒माहि॑ते।\nस॑मु॒द्रो यस्य॑ ना॒ड्य॑१ः॒ पुरु॒षे ऽधि॑ स॒माहि॑ताः स्क॒म्भं तं ब्रू॑हि कत॒मः स्वि॑दे॒व सः ।।",

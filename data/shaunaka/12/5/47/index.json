@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 12,
+        "sukta": 5,
+        "mantra": 47,
+        "printed_number": 47
+    },
     "number": 47,
     "printed_number": 47,
     "text": "क्षि॒प्रं वै तस्या॒हन॑ने॒ गृध्राः॑ कुर्वत अैल॒बम् ।।",

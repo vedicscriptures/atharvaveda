@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 19,
+        "sukta": 56,
+        "mantra": 2,
+        "printed_number": 2
+    },
     "number": 2,
     "printed_number": 2,
     "text": "ब॒न्धस्त्वाग्रे॑ वि॒श्वच॑या अपश्यत्पु॒रा रात्र्या॒ जनि॑तो॒रेके॒ अह्नि॑।\nततः॑ स्वप्ने॒दमध्या ब॑भूविथ भि॒षग्भ्यो॑ रू॒पम॑प॒गूह॑मानः ।।",

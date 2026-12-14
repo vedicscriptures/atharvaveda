@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 18,
+        "sukta": 1,
+        "mantra": 31,
+        "printed_number": 31
+    },
     "number": 31,
     "printed_number": 31,
     "text": "अर्चा॑मि वां॒ वर्धा॒यापो॑ घृतस्नू॒ द्यावा॑भूमी शृणु॒तं रो॑दसी मे।\nअहा॒ यद्दे॒वा असु॑नीति॒माय॒न्मध्वा॑ नो॒ अत्र॑ पि॒तरा॑ शिशीताम् ।।",

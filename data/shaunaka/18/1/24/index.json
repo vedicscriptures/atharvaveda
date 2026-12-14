@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 18,
+        "sukta": 1,
+        "mantra": 24,
+        "printed_number": 24
+    },
     "number": 24,
     "printed_number": 24,
     "text": "यस्ते॑ अग्ने सुम॒तिं मर्तो॒ अख्य॒त्सह॑सः सूनो॒ अति॒ स प्र शृ॑ण्वे।\nइषं॒ दधा॑नो॒ वह॑मानो॒ अश्वै॒रा स द्यु॒माँ अम॑वान्भूषति॒ द्यून् ।।",

@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 18,
+        "sukta": 4,
+        "mantra": 13,
+        "printed_number": 13
+    },
     "number": 13,
     "printed_number": 13,
     "text": "य॒ज्ञ ए॑ति॒ वित॑तः॒ कल्प॑मान ईजा॒नम॒भि लो॒कं स्व॒र्गम्।\nतम॒ग्नयः॒ सर्व॑हुतं जुषन्तां प्राजाप॒त्यं मेध्यं॑ जा॒तवे॑दसः ।।",

@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 19,
+        "sukta": 10,
+        "mantra": 10,
+        "printed_number": 10
+    },
     "number": 10,
     "printed_number": 10,
     "text": "शं नो॑ दे॒वः स॑वि॒ता त्राय॑माणः॒ शं नो॑ भवन्तू॒षसो॑ विभा॒तीः।\nशं नः॑ प॒र्जन्यो॑ भवतु प्र॒जाभ्यः॒ शं नः॒ क्षेत्र॑स्य॒ पति॑रस्तु शं॒भुः ।।",

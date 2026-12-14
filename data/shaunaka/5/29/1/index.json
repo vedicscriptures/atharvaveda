@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 5,
+        "sukta": 29,
+        "mantra": 1,
+        "printed_number": 1
+    },
     "number": 1,
     "printed_number": 1,
     "text": "पु॒रस्ता॑द्यु॒क्तो व॑ह जातवे॒दो ऽग्ने॑ वि॒द्धि क्रि॒यमा॑ण॒म्यथे॒दम्।\nत्वं भि॒षग्भे॑ष॒जस्या॑सि क॒र्ता त्वया॒ गामश्वं॒ पुरु॑षं सनेम ।।",

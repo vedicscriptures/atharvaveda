@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 10,
+        "sukta": 4,
+        "mantra": 14,
+        "printed_number": 14
+    },
     "number": 14,
     "printed_number": 14,
     "text": "कै॑राति॒का कु॑मारि॒का स॒का खन॑ति भेष॒जम्।\nहि॑र॒ण्ययी॑भि॒रभ्रि॑भिर्गिरी॒नामुप॒ सानु॑षु ।।",

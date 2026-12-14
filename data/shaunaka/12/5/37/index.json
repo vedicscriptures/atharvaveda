@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 12,
+        "sukta": 5,
+        "mantra": 37,
+        "printed_number": 37
+    },
     "number": 37,
     "printed_number": 37,
     "text": "अव॑र्तिर॒श्यमा॑ना॒ निरृ॑तिरशि॒ता ।।",

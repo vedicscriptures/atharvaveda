@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 20,
+        "sukta": 124,
+        "mantra": 5,
+        "printed_number": 5
+    },
     "number": 5,
     "printed_number": 5,
     "text": "आ॑दि॒त्यैरिन्द्रः॒ सग॑णो म॒रुद्भि॑र॒स्माकं॑ भूत्ववि॒ता त॒नूना॑म्।\nह॒त्वाय॑ दे॒वा असु॑रा॒न्यदाय॑न्दे॒वा दे॑व॒त्वम॑भि॒रक्ष॑माणाः ।।",

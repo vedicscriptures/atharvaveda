@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 12,
+        "sukta": 4,
+        "mantra": 31,
+        "printed_number": 31
+    },
     "number": 31,
     "printed_number": 31,
     "text": "मन॑सा॒ सं क॑ल्पयति॒ तद्दे॒वाँ अपि॑ गछति।\nततो॑ ह ब्र॒ह्माणो॑ व॒शामु॑प॒प्रय॑न्ति॒ याचि॑तुम् ।।",

@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 20,
+        "sukta": 99,
+        "mantra": 2,
+        "printed_number": 2
+    },
     "number": 2,
     "printed_number": 2,
     "text": "अ॒स्येदिन्द्रो॑ वावृधे॒ वृष्ण्यं॒ शवो॒ मदे॑ सु॒तस्य॒ विष्ण॑वि।\nअ॒द्या तम॑स्य महि॒मान॑मा॒यवो ऽनु॑ ष्टुवन्ति पू॒र्वथा॑ ।।",

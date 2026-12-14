@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 19,
+        "sukta": 26,
+        "mantra": 4,
+        "printed_number": 4
+    },
     "number": 4,
     "printed_number": 4,
     "text": "यद्वेद॒ राजा॒ वरु॑णो॒ वेद॑ दे॒वो बृह॒स्पतिः॑।\nइन्द्रो॒ यद्वृ॑त्र॒हा वेद॒ तत्त॑ आयु॒ष्यं॑ भुव॒त्तत्ते॑ वर्च॒स्यं॑ भुवत् ।।",

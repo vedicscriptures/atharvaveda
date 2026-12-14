@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 13,
+        "sukta": 1,
+        "mantra": 27,
+        "printed_number": 27
+    },
     "number": 27,
     "printed_number": 27,
     "text": "वि मि॑मीष्व॒ पय॑स्वतीं घृ॒ताचीं॑ दे॒वानां॑ धे॒नुरन॑पस्पृगे॒षा।\nइन्द्रः॒ सोमं॑ पिबतु॒ क्षेमो॑ अस्त्व॒ग्निः प्र स्तौ॑तु॒ वि मृधो॑ नुदस्व ।।",

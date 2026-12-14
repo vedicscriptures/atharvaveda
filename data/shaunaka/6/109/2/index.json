@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 6,
+        "sukta": 109,
+        "mantra": 2,
+        "printed_number": 2
+    },
     "number": 2,
     "printed_number": 2,
     "text": "पि॑प्प॒ल्य॑१ः॒ सम॑वदन्ताय॒तीर्जन॑ना॒दधि॑।\nयं जी॒वम॒श्नवा॑महै॒ न स रि॑ष्याति॒ पूरु॑षः ।।",

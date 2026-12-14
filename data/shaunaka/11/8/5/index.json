@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 11,
+        "sukta": 8,
+        "mantra": 5,
+        "printed_number": null
+    },
     "number": 5,
     "printed_number": null,
     "text": "अजा॑ता आसन्नृ॒तवो ऽथो॑ धा॒ता बृह॒स्पतिः॑।\nइ॑न्द्रा॒ग्नी अ॒श्विना॒ तर्हि॒ कं ते ज्ये॒ष्ठमुपा॑सत ।।",

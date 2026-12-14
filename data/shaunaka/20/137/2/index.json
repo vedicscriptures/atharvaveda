@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 20,
+        "sukta": 137,
+        "mantra": 2,
+        "printed_number": 2
+    },
     "number": 2,
     "printed_number": 2,
     "text": "कपृ॑न्नरः कपृ॒थमुद्द॑धातन चो॒दय॑त खु॒दत॒ वाज॑सातये।\nनि॑ष्टि॒ग्र्यः॑ पु॒त्रमा च्या॑वयो॒तय॒ इन्द्रं॑ स॒बाध॑ इ॒ह सोम॑पीतये ।।",

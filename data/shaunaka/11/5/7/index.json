@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 11,
+        "sukta": 5,
+        "mantra": 7,
+        "printed_number": null
+    },
     "number": 7,
     "printed_number": null,
     "text": "ब्र॑ह्मचा॒री ज॒नय॒न्ब्रह्मा॒पो लो॒कं प्र॒जाप॑तिं परमे॒ष्ठिन॑म्वि॒राज॑म्।\nगर्भो॑ भू॒त्वामृत॑स्य॒ योना॒विन्द्रो॑ ह भू॒त्वासु॑रांस्ततर्ह ।।",

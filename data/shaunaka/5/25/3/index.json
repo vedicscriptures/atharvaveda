@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 5,
+        "sukta": 25,
+        "mantra": 3,
+        "printed_number": 3
+    },
     "number": 3,
     "printed_number": 3,
     "text": "गर्भं॑ धेहि सिनीवालि॒ गर्भं॑ धेहि सरस्वति।\nगर्भं॑ ते अ॒श्विनो॒भा ध॑त्तां॒ पुष्क॑रस्रजा ।।",

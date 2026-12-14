@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 3,
+        "sukta": 20,
+        "mantra": 6,
+        "printed_number": 6
+    },
     "number": 6,
     "printed_number": 6,
     "text": "इ॑न्द्रवा॒यू उ॒भावि॒ह सु॒हवे॒ह ह॑वामहे।\nयथा॑ नः॒ सर्व॒ इज्जनः॒ संग॑त्यां सु॒मना॑ अस॒द्दान॑कामश्च नो॒ भुव॑त् ।।",

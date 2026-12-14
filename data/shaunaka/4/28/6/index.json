@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 4,
+        "sukta": 28,
+        "mantra": 6,
+        "printed_number": 6
+    },
     "number": 6,
     "printed_number": 6,
     "text": "यः कृ॑त्या॒कृन्मू॑ल॒कृद्या॑तु॒धानो॒ नि तस्मि॑न्धत्तं॒ वज्र॑मु॒ग्रौ।\nयाव॒स्येश॑थे द्वि॒पदो॒ यौ चतु॑ष्पद॒स्तौ नो॑ मुञ्चत॒मंह॑सः ।।",

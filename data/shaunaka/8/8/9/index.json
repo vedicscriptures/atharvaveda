@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 8,
+        "sukta": 8,
+        "mantra": 9,
+        "printed_number": 9
+    },
     "number": 9,
     "printed_number": 9,
     "text": "से॒दिरु॒ग्रा व्यृ॑द्धि॒रार्ति॑श्चानपवाच॒ना।\nश्रम॑स्त॒न्द्रीश्च॒ मोह॑श्च॒ तैर॒मून॒भि द॑धामि॒ सर्वा॑न् ।।",

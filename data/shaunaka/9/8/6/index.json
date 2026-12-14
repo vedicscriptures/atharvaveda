@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 9,
+        "sukta": 8,
+        "mantra": 6,
+        "printed_number": 6
+    },
     "number": 6,
     "printed_number": 6,
     "text": "यस्य॑ भी॒मः प्र॑तीका॒श उ॑द्वे॒पय॑ति॒ पूरु॑षम्।\nत॒क्मानं॑ वि॒श्वशा॑रदं ब॒हिर्निर्म॑न्त्रयामहे ।।",

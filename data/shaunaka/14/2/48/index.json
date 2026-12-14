@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 14,
+        "sukta": 2,
+        "mantra": 48,
+        "printed_number": 48
+    },
     "number": 48,
     "printed_number": 48,
     "text": "अपा॒स्मत्तम॑ उछतु॒ नीलं॑ पि॒शङ्ग॑मु॒त लोहि॑तं॒ यत्।\nनि॑र्दह॒नी या पृ॑षात॒क्य॒स्मिन्तां स्था॒णावध्या स॑जामि ।।",

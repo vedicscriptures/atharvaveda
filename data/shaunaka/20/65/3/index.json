@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 20,
+        "sukta": 65,
+        "mantra": 3,
+        "printed_number": 3
+    },
     "number": 3,
     "printed_number": 3,
     "text": "यस्यामि॑तानि वी॒र्या॑३ न राधः॒ पर्ये॑तवे।\nज्योति॒र्न विश्व॑म॒भ्यस्ति॒ दक्षि॑णा ।।",

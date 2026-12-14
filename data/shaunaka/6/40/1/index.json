@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 6,
+        "sukta": 40,
+        "mantra": 1,
+        "printed_number": 1
+    },
     "number": 1,
     "printed_number": 1,
     "text": "अभ॑यं द्यावापृथिवी इ॒हास्तु॒ नो ऽभ॑यं॒ सोमः॑ सवि॒ता नः॑ कृणोतु।\nअभ॑यं नो ऽस्तू॒र्व॒न्तरि॑क्षं सप्तऋषी॒णां च॑ ह॒विषाभ॑यं नो अस्तु ।।",

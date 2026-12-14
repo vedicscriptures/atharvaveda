@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 13,
+        "sukta": 1,
+        "mantra": 57,
+        "printed_number": 57
+    },
     "number": 57,
     "printed_number": 57,
     "text": "यो मा॑भिछा॒यम॒त्येषि॒ मां चा॒ग्निं चा॑न्त॒रा।\nतस्य॑ वृश्चामि ते॒ मूलं॒ न छा॒यां क॑र॒वो ऽप॑रम् ।।",

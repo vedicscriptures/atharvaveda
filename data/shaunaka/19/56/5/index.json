@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 19,
+        "sukta": 56,
+        "mantra": 5,
+        "printed_number": 5
+    },
     "number": 5,
     "printed_number": 5,
     "text": "यस्य॑ क्रू॒रमभ॑जन्त दु॒ष्कृतो॒ ऽस्वप्ने॑न सु॒कृतः॒ पुण्य॒मायुः॑।\nस्व॑र्मदसि पर॒मेण॑ ब॒न्धुना॑ त॒प्यमा॑नस्य॒ मन॒सो ऽधि॑ जज्ञिषे ।।",

@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 10,
+        "sukta": 8,
+        "mantra": 17,
+        "printed_number": 17
+    },
     "number": 17,
     "printed_number": 17,
     "text": "ये अ॒र्वाङ्मध्य॑ उ॒त वा॑ पुरा॒णं वेदं॑ वि॒द्वांस॑म॒भितो॒ वद॑न्ति।\nआ॑दि॒त्यमे॒व ते परि॑ वदन्ति॒ सर्वे॑ अ॒ग्निं द्वि॒तीयं॑ त्रि॒वृतं॑ च हं॒सम् ।।",

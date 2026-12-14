@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 13,
+        "sukta": 1,
+        "mantra": 5,
+        "printed_number": 5
+    },
     "number": 5,
     "printed_number": 5,
     "text": "आ ते॑ रा॒ष्ट्रमि॒ह रोहि॑तो ऽहार्षी॒द्व्या॑स्थ॒न्मृधो॒ अभ॑यं ते अभूत्।\nतस्मै॑ ते द्यावापृथि॒वी रे॒वती॑भिः॒ कामं॑ दुहातामि॒ह शक्व॑रीभिः ।।",

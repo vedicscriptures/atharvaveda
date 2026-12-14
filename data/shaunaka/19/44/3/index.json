@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 19,
+        "sukta": 44,
+        "mantra": 3,
+        "printed_number": 3
+    },
     "number": 3,
     "printed_number": 3,
     "text": "आञ्ज॑नं पृथि॒व्यां जा॒तं भ॒द्रं पु॑रुष॒जीव॑नम्।\nकृ॒णोत्वप्र॑मायुकं॒ रथ॑जूति॒मना॑गसम् ।।",

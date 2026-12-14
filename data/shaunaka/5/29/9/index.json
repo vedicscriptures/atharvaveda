@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 5,
+        "sukta": 29,
+        "mantra": 9,
+        "printed_number": 9
+    },
     "number": 9,
     "printed_number": 9,
     "text": "दिवा॑ मा॒ नक्तं॑ यत॒मो द॒दम्भ॑ क्र॒व्याद्या॑तू॒नाम्शय॑ने॒ शया॑नम्।\nतदा॒त्मना॑ प्र॒जया॑ पिशा॒चा वि या॑तयन्तामग॒दो ऽयम॑स्तु ।।",

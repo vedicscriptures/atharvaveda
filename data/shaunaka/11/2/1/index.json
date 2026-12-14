@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 11,
+        "sukta": 2,
+        "mantra": 1,
+        "printed_number": null
+    },
     "number": 1,
     "printed_number": null,
     "text": "भवा॑शर्वौ मृ॒डतं॒ माभि या॑तं॒ भूत॑पती॒ पशु॑पती॒ नमो॑ वाम्।\nप्रति॑हिता॒माय॑तां॒ मा वि स्रा॑ष्ट॒म्मा नो॑ हिंसिष्टं द्वि॒पदो॒ मा चतु॑ष्पदः ।।",

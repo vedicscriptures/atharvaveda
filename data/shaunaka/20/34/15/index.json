@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 20,
+        "sukta": 34,
+        "mantra": 15,
+        "printed_number": 15
+    },
     "number": 15,
     "printed_number": 15,
     "text": "यः सु॒न्वन्त॒मव॑ति॒ यः पच॑न्तं॒ यः शंस॑न्तं॒ यः श॑शमा॒नमू॒ती।\nयस्य॒ ब्रह्म॒ वर्ध॑नं॒ यस्य॒ सोमो॒ यस्ये॒दं राधः॒ स ज॑नास॒ इन्द्रः॑ ।।",

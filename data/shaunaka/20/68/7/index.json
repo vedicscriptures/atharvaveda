@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 20,
+        "sukta": 68,
+        "mantra": 7,
+        "printed_number": 7
+    },
     "number": 7,
     "printed_number": 7,
     "text": "एमाशुमा॒शवे॑ भर यज्ञ॒श्रियं॑ नृ॒माद॑नम्।\nप॑त॒यन्म॑न्द॒यत्स॑खम् ।।",

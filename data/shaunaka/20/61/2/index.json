@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 20,
+        "sukta": 61,
+        "mantra": 2,
+        "printed_number": 2
+    },
     "number": 2,
     "printed_number": 2,
     "text": "येन॒ ज्योती॑म्ष्या॒यवे॒ मन॑वे च वि॒वेदि॑थ।\nम॑न्दा॒नो अ॒स्य ब॒र्हिषो॒ वि रा॑जसि ।।",

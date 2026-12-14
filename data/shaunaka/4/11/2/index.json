@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 4,
+        "sukta": 11,
+        "mantra": 2,
+        "printed_number": 2
+    },
     "number": 2,
     "printed_number": 2,
     "text": "अ॑न॒ड्वानिन्द्रः॒ स प॒शुभ्यो॒ वि च॑ष्टे त्र॒यां छ॒क्रो वि मि॑मीते॒ अध्व॑नः।\nभू॒तं भ॑वि॒ष्यद्भुव॑ना॒ दुहा॑नः॒ सर्वा॑ दे॒वाना॑म्चरति व्र॒तानि॑ ।।",

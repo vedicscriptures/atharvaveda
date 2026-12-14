@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 19,
+        "sukta": 55,
+        "mantra": 5,
+        "printed_number": 5
+    },
     "number": 5,
     "printed_number": 5,
     "text": "अप॑श्चा द॒ग्धान्न॑स्य भूयासम्।\nअ॑न्ना॒दाया॑न्नपतये रु॒द्राय॒ नमो॑ अ॒ग्नये॑।\nस॒भ्यः स॒भां मे॑ पाहि॒ ये च॑ स॒भ्याः स॑भा॒सदः॑ ।।",

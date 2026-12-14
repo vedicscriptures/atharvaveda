@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 7,
+        "sukta": 55,
+        "mantra": 1,
+        "printed_number": 2
+    },
     "number": 1,
     "printed_number": 2,
     "text": "ये ते॒ पन्था॑नो ऽव दि॒वो येभि॒र्विश्व॒मैर॑यः।\nतेभिः॑ सुम्न॒या धे॑हि नो वसो ।।",

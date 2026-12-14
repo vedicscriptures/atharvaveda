@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 19,
+        "sukta": 9,
+        "mantra": 2,
+        "printed_number": 2
+    },
     "number": 2,
     "printed_number": 2,
     "text": "शा॒न्तानि॑ पूर्वरू॒पाणि॑ शा॒न्तं नो॑ अस्तु कृताकृ॒तम्।\nशा॒न्तं भू॒तं च॒ भव्यं॑ च॒ सर्व॑मे॒व शम॑स्तु नः ।।",

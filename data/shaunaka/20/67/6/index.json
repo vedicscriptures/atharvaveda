@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 20,
+        "sukta": 67,
+        "mantra": 6,
+        "printed_number": 6
+    },
     "number": 6,
     "printed_number": 6,
     "text": "ए॒ष स्य ते॑ त॒न्वो॑ नृम्ण॒वर्ध॑नः॒ सह॒ ओजः॑ प्र॒दिवि॑ बा॒ह्वोर्हि॒तः।\nतुभ्यं॑ सु॒तो म॑घव॒न्तुभ्य॒माभृ॑त॒स्त्वम॑स्य॒ ब्राह्म॑णा॒दा तृ॒पत्पि॑ब ।।",

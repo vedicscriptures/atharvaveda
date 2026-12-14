@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 20,
+        "sukta": 31,
+        "mantra": 5,
+        "printed_number": 5
+    },
     "number": 5,
     "printed_number": 5,
     "text": "उ॒त स्म॒ सद्न॑ हर्य॒तस्य॑ प॒स्त्यो॑३रत्यो॒ न वाजं॒ हरि॑वाँ अचिक्रदत्।\nम॒ही चि॒द्धि धि॒षणाह॑र्य॒दोज॑सा बृ॒हद्वयो॑ दधिषे हर्य॒तस्चि॒दा ।।",

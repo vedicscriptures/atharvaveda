@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 10,
+        "sukta": 1,
+        "mantra": 15,
+        "printed_number": 15
+    },
     "number": 15,
     "printed_number": 15,
     "text": "अ॒यं पन्थाः॑ कृ॒त्येति॑ त्वा नयामो ऽभि॒प्रहि॑तां॒ प्रति॑ त्वा॒ प्र हि॑ण्मः।\nतेना॒भि या॑हि भञ्ज॒त्यन॑स्वतीव वा॒हिनी॑ वि॒श्वरू॑पा कुरू॒तिनी॑ ।।",

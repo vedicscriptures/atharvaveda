@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 20,
+        "sukta": 48,
+        "mantra": 1,
+        "printed_number": 1
+    },
     "number": 1,
     "printed_number": 1,
     "text": "अ॒भि त्वा॒ वर्च॑सा॒ गिरः॑ सि॒ञ्चन्त्या च॑र॒ण्युवः॑।\nअ॒भि व॒त्सं न धे॒नवः॑ ।।",

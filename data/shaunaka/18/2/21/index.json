@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 18,
+        "sukta": 2,
+        "mantra": 21,
+        "printed_number": 21
+    },
     "number": 21,
     "printed_number": 21,
     "text": "ह्वया॑मि ते॒ मन॑सा॒ मन॑ इ॒हेमान्गृ॒हामुप॑ जुजुषा॒ण एहि॑।\nसं ग॑छस्व पि॒तृभिः॒ सं य॒मेन॑ स्यो॒नास्त्वा॒ वाता॒ उप॑ वान्तु श॒ग्माः ।।",

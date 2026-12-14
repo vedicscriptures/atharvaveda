@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 17,
+        "sukta": 1,
+        "mantra": 21,
+        "printed_number": 21
+    },
     "number": 21,
     "printed_number": 21,
     "text": "रुचि॑रसि रो॒चो ऽसि॑।\nस यथा॒ त्वं रुच्या॑ रो॒चो ऽस्ये॒वाहं प॒शुभि॑श्च ब्राह्मणवर्च॒सेन॑ च रुचिषीय ।।",

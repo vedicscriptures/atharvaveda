@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 20,
+        "sukta": 98,
+        "mantra": 2,
+        "printed_number": 2
+    },
     "number": 2,
     "printed_number": 2,
     "text": "स त्वं न॑श्चित्र वज्रहस्त धृष्णु॒या म॒ह स्त॑वा॒नो अ॑द्रिवः।\nगामश्वं॑ र॒थ्य॑मिन्द्र॒ सं कि॑र स॒त्रा वाजं॒ न जि॒ग्युषे॑ ।।",

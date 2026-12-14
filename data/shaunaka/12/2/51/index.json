@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 12,
+        "sukta": 2,
+        "mantra": 51,
+        "printed_number": 51
+    },
     "number": 51,
     "printed_number": 51,
     "text": "ये ऽश्र॒द्धा ध॑नका॒म्या क्र॒व्यादा॑ स॒मास॑ते।\nते वा अ॒न्येषां॑ कु॒म्भीं प॒र्याद॑धति सर्व॒दा ।।",

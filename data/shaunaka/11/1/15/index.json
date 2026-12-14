@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 11,
+        "sukta": 1,
+        "mantra": 15,
+        "printed_number": null
+    },
     "number": 15,
     "printed_number": null,
     "text": "ऊ॒र्जो भा॒गो निहि॑तो॒ यः पु॒रा व॒ ऋषि॑प्रशिष्टा॒प आ भ॑रै॒ताः।\nअ॒यं य॒जो गा॑तु॒विन्ना॑थ॒वित्प्र॑जा॒विदु॒ग्रः प॑शु॒विद्वी॑र॒विद्वो॑ अस्तु ।।",

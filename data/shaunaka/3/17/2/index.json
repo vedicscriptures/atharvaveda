@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 3,
+        "sukta": 17,
+        "mantra": 2,
+        "printed_number": 2
+    },
     "number": 2,
     "printed_number": 2,
     "text": "यु॒नक्त॒ सीरा॒ वि यु॒गा त॑नोत कृ॒ते योनौ॑ वपते॒ह बीज॑म्।\nवि॒राजः॒ श्नुष्टिः॒ सभ॑रा असन्नो॒ नेदी॑य॒ इत्सृ॒ण्यः॑ प॒क्वमा य॑वन् ।।",

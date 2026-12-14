@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 6,
+        "sukta": 14,
+        "mantra": 2,
+        "printed_number": 2
+    },
     "number": 2,
     "printed_number": 2,
     "text": "निर्ब॒लासं॑ बला॒सिनः॑ क्षि॒णोमि॑ मुष्क॒रं य॑था।\nछि॒नद्म्य॑स्य॒ बन्ध॑नं॒ मूल॑मुर्वा॒र्वा इ॑व ।।",

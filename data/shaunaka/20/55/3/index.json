@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 20,
+        "sukta": 55,
+        "mantra": 3,
+        "printed_number": 3
+    },
     "number": 3,
     "printed_number": 3,
     "text": "यमि॑न्द्र दधि॒षे त्वमश्वं॒ गां भा॒गमव्य॑यम्।\nयज॑माने सुन्व॒ति दक्षि॑णावति॒ तस्मि॒न्तं धे॑हि॒ मा प॒णौ ।।",

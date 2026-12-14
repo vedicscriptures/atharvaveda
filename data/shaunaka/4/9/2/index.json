@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 4,
+        "sukta": 9,
+        "mantra": 2,
+        "printed_number": 2
+    },
     "number": 2,
     "printed_number": 2,
     "text": "प॑रि॒पाणं॒ पुरु॑षाणां परि॒पाणं॒ गवां॑ असि।\nअश्वा॑ना॒मर्व॑ताम्परि॒पाणा॑य तस्थिषे ।।",

@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 19,
+        "sukta": 27,
+        "mantra": 13,
+        "printed_number": 13
+    },
     "number": 13,
     "printed_number": 13,
     "text": "ये दे॑वा पृथि॒व्यामेका॑दश॒ स्थ ते॑ देवासो ह॒विरि॒दं जु॑षध्वम् ।।",

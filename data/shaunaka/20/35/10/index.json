@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 20,
+        "sukta": 35,
+        "mantra": 10,
+        "printed_number": 10
+    },
     "number": 10,
     "printed_number": 10,
     "text": "अ॒स्येदे॒व शव॑सा शु॒शन्तं॒ वि वृ॑श्च॒द्वज्रे॑ण वृ॒त्रमिन्द्रः॑।\nगा न व्रा॒णा अ॒वनी॑रमुञ्चद॒भि श्रवो॑ दा॒वने॒ सचे॑ताः ।।",

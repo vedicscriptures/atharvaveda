@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 5,
+        "sukta": 17,
+        "mantra": 9,
+        "printed_number": 9
+    },
     "number": 9,
     "printed_number": 9,
     "text": "ब्रा॑ह्म॒ण ए॒व पति॒र्न रा॑ज॒न्यो॑३ न वैश्यः॑।\nतत्सूर्यः॑ प्रब्रु॒वन्ने॑ति प॒ञ्चभ्यो॑ मान॒वेभ्यः॑ ।।",

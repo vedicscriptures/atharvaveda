@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 10,
+        "sukta": 2,
+        "mantra": 9,
+        "printed_number": 9
+    },
     "number": 9,
     "printed_number": 9,
     "text": "प्रि॑याप्रि॒याणि॑ बहु॒ला स्वप्नं॑ संबाधत॒न्द्यः॑।\nआ॑न॒न्दानु॒ग्रो नन्दां॑श्च॒ कस्मा॑द्वहति॒ पूरु॑षः ।।",

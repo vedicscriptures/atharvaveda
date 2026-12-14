@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 12,
+        "sukta": 3,
+        "mantra": 51,
+        "printed_number": 51
+    },
     "number": 51,
     "printed_number": 51,
     "text": "ए॒षा त्व॒चां पुरु॑षे॒ सं ब॑भू॒वान॑ग्नाः॒ सर्वे॑ प॒शवो॒ ये अ॒न्ये।\nक्ष॒त्रेणा॒त्मानं॒ परि॑ धापयाथो ऽमो॒तं वासो॒ मुख॑मोद॒नस्य॑ ।।",

@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 5,
+        "sukta": 22,
+        "mantra": 2,
+        "printed_number": 2
+    },
     "number": 2,
     "printed_number": 2,
     "text": "अ॒यं यो विश्वा॒न्हरि॑तान्कृ॒णोष्यु॑च्छो॒चय॑न्न॒ग्निरि॑वाभिदु॒न्वन्।\nअधा॒ हि त॑क्मन्नर॒सो हि भू॒या अधा॒ न्य॑ङ्ङध॒रान्वा॒ परे॑हि ।।",

@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 12,
+        "sukta": 4,
+        "mantra": 42,
+        "printed_number": 42
+    },
     "number": 42,
     "printed_number": 42,
     "text": "तां दे॒वा अ॑मीमांसन्त व॒शेया३मव॒शेति॑।\nताम॑ब्रवीन्नार॒द ए॒षा व॒शानां॑ व॒शत॒मेति॑ ।।",

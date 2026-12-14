@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 18,
+        "sukta": 1,
+        "mantra": 37,
+        "printed_number": 37
+    },
     "number": 37,
     "printed_number": 37,
     "text": "सखा॑य॒ आ शि॑षामहे ब्र॒ह्मेन्द्रा॑य व॒ज्रिणे॑।\nस्तु॒ष ऊ॒ षु नृत॑माय धृ॒ष्णवे॑ ।।",

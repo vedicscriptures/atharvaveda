@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 19,
+        "sukta": 31,
+        "mantra": 2,
+        "printed_number": 2
+    },
     "number": 2,
     "printed_number": 2,
     "text": "यो नो॑ अ॒ग्निर्गार्ह॑पत्यः पशू॒नाम॑धि॒पा अस॑त्।\nअौदु॑म्बरो॒ वृसो॑ म॒णिः सं मा॑ सृजतु पु॒ष्ट्या ।।",

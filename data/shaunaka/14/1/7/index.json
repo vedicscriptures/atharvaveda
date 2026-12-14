@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 14,
+        "sukta": 1,
+        "mantra": 7,
+        "printed_number": 7
+    },
     "number": 7,
     "printed_number": 7,
     "text": "रैभ्या॑सीदनु॒देयी॑ नाराशं॒सी न्योच॑नी।\nसु॒र्याया॑ भ॒द्रमिद्वासो॒ गाथ॑यति॒ परि॑ष्कृता ।।",

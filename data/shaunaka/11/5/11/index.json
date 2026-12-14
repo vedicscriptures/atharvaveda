@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 11,
+        "sukta": 5,
+        "mantra": 11,
+        "printed_number": null
+    },
     "number": 11,
     "printed_number": null,
     "text": "अ॒र्वाग॒न्य इ॒तो अ॒न्यः पृ॑थि॒व्या अ॒ग्नी स॒मेतो॒ नभ॑सी अन्त॒रेमे।\nतयोः॑ श्रयन्ते र॒श्मयो ऽधि॑ दृ॒ढास्ताना ति॑ष्ठति॒ तप॑सा ब्रह्मचा॒री ।।",

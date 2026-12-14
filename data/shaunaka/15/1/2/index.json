@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 15,
+        "sukta": 1,
+        "mantra": 2,
+        "printed_number": 2
+    },
     "number": 2,
     "printed_number": 2,
     "text": "स प्र॒जाप॑तिः सु॒वर्ण॑मा॒त्मन्न॑पश्य॒त्तत्प्राज॑नयत् ।।",

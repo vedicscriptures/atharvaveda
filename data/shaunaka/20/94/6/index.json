@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 20,
+        "sukta": 94,
+        "mantra": 6,
+        "printed_number": 6
+    },
     "number": 6,
     "printed_number": 6,
     "text": "पृथ॒क्प्राय॑न्प्रथ॒मा दे॒वहू॑त॒यो ऽकृ॑ण्वत श्रव॒स्या॑नि दु॒ष्टरा॑।\nन ये शे॒कुर्य॒ज्ञियां॒ नाव॑मा॒रुह॑मि॒र्मैव ते न्य॑विशन्त॒ केप॑यः ।।",

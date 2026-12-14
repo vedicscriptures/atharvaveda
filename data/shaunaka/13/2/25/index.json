@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 13,
+        "sukta": 2,
+        "mantra": 25,
+        "printed_number": 25
+    },
     "number": 25,
     "printed_number": 25,
     "text": "रोहि॑तो दिव॒मारु॑ह॒त्तप॑सा तप॒स्वी।\nस योनि॒मैति॒ स उ॑ जायते॒ पुनः॒ स दे॒वाना॒मधि॑पतिर्बभूव ।।",

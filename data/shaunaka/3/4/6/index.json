@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 3,
+        "sukta": 4,
+        "mantra": 6,
+        "printed_number": 6
+    },
     "number": 6,
     "printed_number": 6,
     "text": "इन्द्रे॑न्द्र मनु॒ष्या॑३ः॒ परे॑हि॒ सं ह्यज्ञा॑स्था॒ वरु॑णैः संविदा॒नः।\nस त्वा॒यम॑ह्व॒त्स्वे स॒धस्थे॒ स दे॒वान्य॑क्ष॒त्स उ॑ कल्पय॒द्विशः॑ ।।",

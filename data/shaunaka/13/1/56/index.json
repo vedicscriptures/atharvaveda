@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 13,
+        "sukta": 1,
+        "mantra": 56,
+        "printed_number": 56
+    },
     "number": 56,
     "printed_number": 56,
     "text": "यश्च॒ गां प॒दा स्पु॒रति॑ प्र॒त्यङ्सूर्यं॑ च॒ मेह॑ति।\nतस्य॑ वृश्चामि ते॒ मूलं॒ न छा॒यां क॑र॒वो ऽप॑रम् ।।",

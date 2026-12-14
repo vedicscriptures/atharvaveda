@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 5,
+        "sukta": 11,
+        "mantra": 10,
+        "printed_number": 10
+    },
     "number": 10,
     "printed_number": 10,
     "text": "स॒मा नौ॒ बन्धु॑र्वरुण स॒मा जा वेदा॒हं तद्यन्ना॑वे॒षा स॒मा जा।\nददा॑मि॒ तद्यत्ते॒ अद॑त्तो॒ अस्मि॒ युज्य॑स्ते स॒प्तप॑दः॒ सखा॑स्मि ।।",

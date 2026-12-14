@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 10,
+        "sukta": 10,
+        "mantra": 9,
+        "printed_number": 9
+    },
     "number": 9,
     "printed_number": 9,
     "text": "यदा॑दि॒त्यैर्हू॒यमा॑नो॒पाति॑ष्ठ ऋतवरि।\nइन्द्रः॑ स॒हस्रं॒ पात्रा॒न्त्सोमं॑ त्वापाययद्वशे ।।",

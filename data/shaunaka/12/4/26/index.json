@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 12,
+        "sukta": 4,
+        "mantra": 26,
+        "printed_number": 26
+    },
     "number": 26,
     "printed_number": 26,
     "text": "अ॒ग्नीषो॑माभ्यां॒ कामा॑य मि॒त्राय॒ वरु॑णाय च।\nतेभ्यो॑ याचन्ति ब्राह्म॒णास्तेष्वा वृ॑श्च॒ते ऽद॑दत् ।।",

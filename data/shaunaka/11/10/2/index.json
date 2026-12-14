@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 11,
+        "sukta": 10,
+        "mantra": 2,
+        "printed_number": null
+    },
     "number": 2,
     "printed_number": null,
     "text": "ई॒शां वो॑ वेद॒ राज्यं॒ त्रिष॑न्धे अरु॒णैः के॒तुभिः॑ स॒ह।\nये अ॒न्तरि॑क्षे॒ ये दि॒वि पृ॑थि॒व्यां ये च॑ मन॒वाः।\nत्रिष॑न्धे॒स्ते चेत॑सि दु॒र्णामा॑न॒ उपा॑सताम् ।।",

@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 20,
+        "sukta": 90,
+        "mantra": 3,
+        "printed_number": 3
+    },
     "number": 3,
     "printed_number": 3,
     "text": "बृह॒स्पतिः॒ सम॑जय॒द्वसू॑नि म॒हो व्र॒जान्गोम॑ते दे॒व ए॒षः।\nअ॒पः सिषा॑स॒न्त्स्व॑१रप्र॑तीतो॒ बृह॒स्पति॒र्हन्त्य॒मित्र॑म॒र्कैः ।।",

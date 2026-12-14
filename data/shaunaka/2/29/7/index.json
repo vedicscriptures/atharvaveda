@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 2,
+        "sukta": 29,
+        "mantra": 7,
+        "printed_number": 7
+    },
     "number": 7,
     "printed_number": 7,
     "text": "इन्द्र॑ ए॒तां स॑सृजे वि॒द्धो अग्र॑ ऊ॒र्जां स्व॒धाम॒जरां॒ सा त॑ ए॒षा।\nतया॒ त्वं जी॑व श॒रद॑ह्सु॒वर्चा॒ मा त॒ आ सु॒स्रोद्भि॒षज॑स्ते अक्रन् ।।",

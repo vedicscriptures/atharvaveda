@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 5,
+        "sukta": 18,
+        "mantra": 8,
+        "printed_number": 8
+    },
     "number": 8,
     "printed_number": 8,
     "text": "जि॒ह्वा ज्या भव॑ति॒ कुल्म॑लं॒ वाङ्ना॑डी॒का दन्ता॒स्तप॑सा॒भिदि॑ग्धाः।\nतेभि॑र्ब्र॒ह्मा वि॑ध्यति देवपी॒यून्हृ॑द्ब॒लैर्धनु॑र्भिर्दे॒वजू॑तैः ।।",

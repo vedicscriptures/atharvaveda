@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 20,
+        "sukta": 16,
+        "mantra": 7,
+        "printed_number": 7
+    },
     "number": 7,
     "printed_number": 7,
     "text": "बृह॒स्पति॒रम॑त॒ हि त्यदा॑सां॒ नाम॑ स्व॒रीणां॒ सद॑ने॒ गुहा॒ यत्।\nआ॒ण्डेव॑ भि॒त्वा श॑कु॒नस्य॒ गर्भ॒मुदु॒स्रियाः॒ पर्व॑तस्य॒ त्मना॑जत् ।।",

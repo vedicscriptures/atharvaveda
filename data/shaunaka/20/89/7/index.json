@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 20,
+        "sukta": 89,
+        "mantra": 7,
+        "printed_number": 7
+    },
     "number": 7,
     "printed_number": 7,
     "text": "आ॒राच्छत्रु॒मप॑ बाधस्व दू॒रमु॒ग्रो यः शम्बः॑ पुरुहूत॒ तेन॑।\nअ॒स्मे धे॑हि॒ यव॑म॒द्गोम॑दिन्द्र कृ॒धी धियं॑ जरि॒त्रे वाज॑रत्नाम् ।।",

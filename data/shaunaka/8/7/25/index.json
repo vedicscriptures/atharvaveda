@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 8,
+        "sukta": 7,
+        "mantra": 25,
+        "printed_number": 25
+    },
     "number": 25,
     "printed_number": 25,
     "text": "याव॑तीना॒मोष॑धीनां॒ गावः॑ प्रा॒श्नन्त्य॒घ्न्या यव॑तीनामजा॒वयः॑।\nताव॑ती॒स्तुभ्य॒मोष॑धीः॒ शर्म॒ यछ॒न्त्वाभृ॑ताः ।।",

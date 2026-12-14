@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 15,
+        "sukta": 6,
+        "mantra": 22,
+        "printed_number": 22
+    },
     "number": 22,
     "printed_number": 22,
     "text": "स दिशो ऽनु॒ व्य॑चल॒त्तं वि॒राडनु॒ व्य॑चल॒त्सर्वे॑ च दे॒वाः सर्वा॑श्च दे॒वताः॑ ।।",

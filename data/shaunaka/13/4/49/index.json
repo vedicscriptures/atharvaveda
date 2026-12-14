@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 13,
+        "sukta": 4,
+        "mantra": 49,
+        "printed_number": 49
+    },
     "number": 49,
     "printed_number": 49,
     "text": "अ॒न्नाद्ये॑न॒ यश॑सा॒ तेज॑सा ब्राह्मणवर्च॒सेन॑ ।।",

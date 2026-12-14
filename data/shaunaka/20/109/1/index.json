@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 20,
+        "sukta": 109,
+        "mantra": 1,
+        "printed_number": 1
+    },
     "number": 1,
     "printed_number": 1,
     "text": "स्वा॒दोरि॒त्था वि॑षु॒वतो॒ मध्वः॑ पिबन्ति गौ॒र्यः॑।\nया इन्द्रे॑ण स॒याव॑री॒र्वृष्णा॒ मद॑न्ति शो॒भसे॒ वस्वी॒रनु॑ स्व॒राज्य॑म् ।।",

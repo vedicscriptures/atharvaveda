@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 8,
+        "sukta": 5,
+        "mantra": 14,
+        "printed_number": 14
+    },
     "number": 14,
     "printed_number": 14,
     "text": "क॒श्यप॒स्त्वाम॑सृजत क॒श्यप॑स्त्वा॒ समै॑रयत्।\nअबि॑भ॒स्त्वेन्द्रो॒ मानु॑षे॒ बिभ्र॑त्संश्रेषि॒णे ऽज॑यत्।\nम॒णिं स॒हस्र॑वीर्यं॒ वर्म॑ दे॒वा अ॑कृण्वत ।।",

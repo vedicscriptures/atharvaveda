@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 20,
+        "sukta": 64,
+        "mantra": 3,
+        "printed_number": 3
+    },
     "number": 3,
     "printed_number": 3,
     "text": "त्वं हि शश्व॑तीना॒मिन्द्र॑ द॒र्ता पु॒रामसि॑।\nह॒न्ता दस्यो॒र्मनो॑र्वृ॒धः पति॑र्दि॒वः ।।",

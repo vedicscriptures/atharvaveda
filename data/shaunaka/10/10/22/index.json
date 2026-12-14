@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 10,
+        "sukta": 10,
+        "mantra": 22,
+        "printed_number": 22
+    },
     "number": 22,
     "printed_number": 22,
     "text": "यदु॒दरं॒ वरु॑ण॒स्यानु॒प्रावि॑शथा वशे।\nतत॑स्त्वा ब्र॒ह्मोद॑ह्वय॒त्स हि ने॒त्रमवे॒त्तव॑ ।।",

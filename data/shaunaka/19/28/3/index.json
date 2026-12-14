@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 19,
+        "sukta": 28,
+        "mantra": 3,
+        "printed_number": 3
+    },
     "number": 3,
     "printed_number": 3,
     "text": "घ॒र्म इ॑वाभि॒तप॑न्दर्भ द्विष॒तो नि॒तप॑न्मणे।\nहृ॒दः स॒पत्ना॑नां भि॒न्द्धीन्द्र॑ इव विरु॒जं ब॒लम् ।।",

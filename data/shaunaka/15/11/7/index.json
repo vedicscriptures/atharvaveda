@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 15,
+        "sukta": 11,
+        "mantra": 7,
+        "printed_number": 7
+    },
     "number": 7,
     "printed_number": 7,
     "text": "अैनं॑ प्रि॒यं ग॑छति प्रि॒यः प्रि॒यस्य॑ भवति॒ य ए॒वं वेद॑ ।।",

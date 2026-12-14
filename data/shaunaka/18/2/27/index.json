@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 18,
+        "sukta": 2,
+        "mantra": 27,
+        "printed_number": 27
+    },
     "number": 27,
     "printed_number": 27,
     "text": "अपे॒मं जी॒वा अ॑रुधन्गृ॒हेभ्य॒स्तं निर्व॑हत॒ परि॒ ग्रामा॑दि॒तः।\nमृ॒त्युर्य॒मस्या॑सीद्दू॒तः प्रचे॑ता॒ असू॑न्पि॒तृभ्यो॑ गम॒यां च॑कार ।।",

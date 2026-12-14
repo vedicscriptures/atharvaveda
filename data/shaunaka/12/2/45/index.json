@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 12,
+        "sukta": 2,
+        "mantra": 45,
+        "printed_number": 45
+    },
     "number": 45,
     "printed_number": 45,
     "text": "जी॒वाना॒मायुः॒ प्र ति॑र॒ त्वम॑ग्ने पितॄ॒णां लो॒कमपि॑ गछन्तु॒ ये मृ॒ताः।\nसु॑गार्हप॒त्यो वि॒तप॒न्नरा॑तिमु॒षामु॑षां॒ श्रेय॑सीं धेह्य॒स्मै ।।",

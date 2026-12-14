@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 11,
+        "sukta": 5,
+        "mantra": 18,
+        "printed_number": null
+    },
     "number": 18,
     "printed_number": null,
     "text": "ब्र॑ह्म॒चर्ये॑ण क॒न्या॒ युवा॑नम्विन्दते॒ पति॑म्।\nअ॑न॒ड्वान्ब्र॑ह्म॒चर्ये॒णाश्वो॑ घा॒सं जि॑गीर्षति ।।",

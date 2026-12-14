@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 11,
+        "sukta": 7,
+        "mantra": 4,
+        "printed_number": null
+    },
     "number": 4,
     "printed_number": null,
     "text": "दृ॒ढो दृं॑हस्थि॒रो न्यो ब्रह्म॑ विश्व॒सृजः॒ दश॑।\nनाभि॑मिव स॒र्वतः॑ च॒क्रमुच्छि॑ष्टे दे॒वता॑स्श्रि॒ताः ।।",

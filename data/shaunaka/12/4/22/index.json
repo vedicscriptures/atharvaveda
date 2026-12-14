@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 12,
+        "sukta": 4,
+        "mantra": 22,
+        "printed_number": 22
+    },
     "number": 22,
     "printed_number": 22,
     "text": "यद॒न्ये श॒तं याचे॑युर्ब्राह्म॒णा गोप॑तिं व॒शाम्।\nअथै॑नां दे॒वा अ॑ब्रुवन्ने॒वं ह॑ वि॒दुषो॑ व॒शा ।।",

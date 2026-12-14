@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 11,
+        "sukta": 7,
+        "mantra": 22,
+        "printed_number": null
+    },
     "number": 22,
     "printed_number": null,
     "text": "राद्धिः॒ प्राप्तिः॒ समा॑प्ति॒र्व्या॑प्ति॒र्मह॑ एध॒तुः।\nअत्या॑प्ति॒रुच्छि॑ष्टे॒ भूति॒श्चाहि॑ता॒ निहि॑ता हि॒ता ।।",

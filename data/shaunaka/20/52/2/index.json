@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 20,
+        "sukta": 52,
+        "mantra": 2,
+        "printed_number": 2
+    },
     "number": 2,
     "printed_number": 2,
     "text": "स्वर॑न्ति त्वा सु॒ते नरो॒ वसो॑ निरे॒क उ॒क्थिनः॑।\nक॒दा सु॒तं तृ॑षा॒ण ओ॑क॒ आ ग॑म॒ इन्द्र॑ स्व॒ब्दीव॒ वंस॑गः ।।",

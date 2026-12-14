@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 1,
+        "sukta": 29,
+        "mantra": 5,
+        "printed_number": 5
+    },
     "number": 5,
     "printed_number": 5,
     "text": "उद॒सौ सूर्यो॑ अगा॒दुदि॒दं मा॑म॒कं वचः॑।\nयथा॒हं श॑त्रु॒हो ऽसा॑न्यसप॒त्नः स॑पत्न॒हा ।।",

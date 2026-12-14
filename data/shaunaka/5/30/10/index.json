@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 5,
+        "sukta": 30,
+        "mantra": 10,
+        "printed_number": 10
+    },
     "number": 10,
     "printed_number": 10,
     "text": "ऋषी॑ बोधप्रतीबो॒धाव॑स्व॒प्नो यश्च॒ जागृ॑विः।\nतौ ते॑ प्रा॒णस्य॑ गो॒प्तारौ॒ दिवा॒ नक्तं॑ च जागृताम् ।।",

@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 1,
+        "sukta": 27,
+        "mantra": 3,
+        "printed_number": 3
+    },
     "number": 3,
     "printed_number": 3,
     "text": "न ब॒हवः॒ सम॑शक॒न्नार्भ॒का अ॒भि दा॑धृषुः।\nवे॒णोरद्गा॑ इवा॒भितो ऽस॑मृद्धा अघा॒यवः॑ ।।",

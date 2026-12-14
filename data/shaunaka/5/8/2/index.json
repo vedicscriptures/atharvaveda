@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 5,
+        "sukta": 8,
+        "mantra": 2,
+        "printed_number": 2
+    },
     "number": 2,
     "printed_number": 2,
     "text": "इ॒न्द्रा या॑हि मे॒ हव॑मि॒दं क॑रिष्यामि॒ तच्छृ॑णु।\nइ॒म अै॒न्द्रा अ॑तिस॒रा आकू॑तिं॒ सं न॑मन्तु मे।\nतेभिः॑ शकेम वी॒र्य॑१ं॒ जात॑वेद॒स्तनू॑वशिन् ।।",

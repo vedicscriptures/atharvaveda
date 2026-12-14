@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 9,
+        "sukta": 2,
+        "mantra": 6,
+        "printed_number": 6
+    },
     "number": 6,
     "printed_number": 6,
     "text": "काम॒स्येन्द्र॑स्य॒ वरु॑णस्य॒ राज्ञो॒ विष्णो॒र्बले॑न सवि॒तुः स॒वेन॑।\nअ॒ग्नेर्हो॒त्रेण॒ प्र णु॑दे स॒पत्नां॑ छ॒म्बीव॒ नाव॑मुद॒केषु॒ धीरः॑ ।।",

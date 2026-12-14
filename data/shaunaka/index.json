@@ -1,4 +1,8 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka"
+    },
     "id": "shaunaka",
     "name": "शौनकसंहिता",
     "title": "Atharvaveda Samhita, Shaunaka recension",

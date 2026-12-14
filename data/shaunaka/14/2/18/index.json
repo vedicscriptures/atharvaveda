@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 14,
+        "sukta": 2,
+        "mantra": 18,
+        "printed_number": 18
+    },
     "number": 18,
     "printed_number": 18,
     "text": "अदे॑वृ॒घ्न्यप॑तिघ्नी॒हैधि॑ शि॒वा प॒शुभ्यः॑ सु॒यमा॑ सु॒वर्चा॑ह्।\nप्र॒जाव॑ती वीर॒सूर्दे॒वृका॑मा स्यो॒नेमम॒ग्निं गार्ह॑पत्यं सपर्य ।।",

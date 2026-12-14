@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 18,
+        "sukta": 2,
+        "mantra": 60,
+        "printed_number": 60
+    },
     "number": 60,
     "printed_number": 60,
     "text": "धनु॒र्हस्ता॑दा॒ददा॑नो मृ॒तस्य॑ स॒ह क्ष॒त्रेण॒ वर्च॑सा॒ बले॑न।\nस॒मागृ॑भाय॒ वसु॑ भूरि पु॒ष्टम॒र्वाङ्त्वमेह्युप॑ जीवलो॒कम् ।।",

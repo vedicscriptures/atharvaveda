@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 14,
+        "sukta": 1,
+        "mantra": 18,
+        "printed_number": 18
+    },
     "number": 18,
     "printed_number": 18,
     "text": "प्रेतो मु॑ञ्चामि॒ नामुतः॑ सुब॒द्धाम॒मुत॑स्करम्।\nयथे॒यमि॑न्द्र मीढ्वः सुपु॒त्रा सु॒भगास॑ति ।।",

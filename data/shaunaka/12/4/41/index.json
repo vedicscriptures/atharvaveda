@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 12,
+        "sukta": 4,
+        "mantra": 41,
+        "printed_number": 41
+    },
     "number": 41,
     "printed_number": 41,
     "text": "या व॒शा उ॒दक॑ल्पयन्दे॒वा य॒ज्ञादु॒देत्य॑।\nतासां॑ विलि॒प्त्यं भी॒मामु॒दाकु॑रुत नार॒दः ।।",

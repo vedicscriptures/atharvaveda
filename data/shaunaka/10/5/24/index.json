@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 10,
+        "sukta": 5,
+        "mantra": 24,
+        "printed_number": 24
+    },
     "number": 24,
     "printed_number": 24,
     "text": "अ॑रि॒प्रा आपो॒ अप॑ रि॒प्रम॒स्मत्।\nप्रास्मदेनो॑ दुरि॒तं सु॒प्रती॑काः॒ प्र दु॒ष्वप्न्य॒म्प्र मलं॑ वहन्तु ।।",

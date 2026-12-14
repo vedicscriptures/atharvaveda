@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 4,
+        "sukta": 14,
+        "mantra": 5,
+        "printed_number": 5
+    },
     "number": 5,
     "printed_number": 5,
     "text": "अग्ने॒ प्रेहि॑ प्रथ॒मो दे॒वता॑नां॒ चक्षु॑र्दे॒वाना॑मु॒त मानु॑षाणाम्।\nइय॑क्षमाणा॒ भृगु॑भिः स॒जोषाः॒ स्व॑र्यन्तु॒ यज॑मानाः स्व॒स्ति ।।",

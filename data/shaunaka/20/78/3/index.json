@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 20,
+        "sukta": 78,
+        "mantra": 3,
+        "printed_number": 3
+    },
     "number": 3,
     "printed_number": 3,
     "text": "कु॒वित्स॑स्य॒ प्र हि व्र॒जं गोम॑न्तं दस्यु॒हा गम॑त्।\nशची॑भि॒रप॑ नो वरत् ।।",

@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 12,
+        "sukta": 5,
+        "mantra": 40,
+        "printed_number": 40
+    },
     "number": 40,
     "printed_number": 40,
     "text": "अ॑स्व॒गता॒ परि॑ह्णुता ।।",

@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 8,
+        "sukta": 4,
+        "mantra": 17,
+        "printed_number": 17
+    },
     "number": 17,
     "printed_number": 17,
     "text": "प्र या जिगा॑ति ख॒र्गले॑व॒ नक्त॒मप॑ द्रु॒हुस्त॒न्वं॑१ गूह॑माना।\nव॒व्रम॑न॒न्तमव॒ सा प॑दीष्टिअ॒ ग्रावा॑णो घ्नन्तु र॒क्षस॑ उप॒ब्दैः ।।",

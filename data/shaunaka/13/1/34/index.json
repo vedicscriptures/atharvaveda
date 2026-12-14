@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 13,
+        "sukta": 1,
+        "mantra": 34,
+        "printed_number": 34
+    },
     "number": 34,
     "printed_number": 34,
     "text": "दिवं॑ च॒ रोह॑ पृथि॒वीं च॑ रोह रा॒ष्ट्रं च॒ रोह॒ द्रवि॑णं च रोह।\nप्र॒जां च॒ रोहा॒मृतं॑ च रोह॒ रोहि॑तेन त॒न्व॑१ं॒ सं स्पृ॑षस्व ।।",

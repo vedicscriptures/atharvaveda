@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 3,
+        "sukta": 6,
+        "mantra": 8,
+        "printed_number": 8
+    },
     "number": 8,
     "printed_number": 8,
     "text": "प्रैणा॑न्नुदे॒ मन॑सा॒ प्र चि॒त्तेनो॒त ब्रह्म॑णा।\nप्रैणा॑न्वृ॒क्षस्य॒ शाख॑याश्व॒त्थस्य॑ नुदामहे ।।",

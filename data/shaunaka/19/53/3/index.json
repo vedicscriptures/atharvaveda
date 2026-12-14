@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 19,
+        "sukta": 53,
+        "mantra": 3,
+        "printed_number": 3
+    },
     "number": 3,
     "printed_number": 3,
     "text": "पू॒र्णः कु॒म्भो ऽधि॑ का॒ल आहि॑त॒स्तं वै पश्या॑मो बहु॒धा नु सन्त॑म्।\nस इ॒मा विश्वा॒ भुव॑नानि प्र॒त्यङ्का॒लं तमा॒हुः प॑र॒मे व्यो॑मन् ।।",

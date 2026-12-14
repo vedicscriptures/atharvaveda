@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 15,
+        "sukta": 4,
+        "mantra": 8,
+        "printed_number": 8
+    },
     "number": 8,
     "printed_number": 8,
     "text": "वार्षि॑कौ॒ मासौ॑ गो॒प्तारा॒वकु॑र्वन्वैरू॒पं च॑ वैरा॒जं चा॑नुष्ठा॒तारौ॑ ।।",

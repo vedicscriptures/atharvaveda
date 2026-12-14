@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 3,
+        "sukta": 17,
+        "mantra": 7,
+        "printed_number": 7
+    },
     "number": 7,
     "printed_number": 7,
     "text": "शुना॑सीरे॒ह स्म॑ मे जुषेथाम्।\nयद्दि॒वि च॒क्रथुः॒ पय॒स्तेनेमामुप॑ सिञ्चतम् ।।",

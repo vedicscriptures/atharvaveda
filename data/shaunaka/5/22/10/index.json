@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 5,
+        "sukta": 22,
+        "mantra": 10,
+        "printed_number": 10
+    },
     "number": 10,
     "printed_number": 10,
     "text": "यत्त्वं शी॒तो ऽथो॑ रू॒रः स॒ह का॒सावे॑पयः।\nभी॒मास्ते॑ तक्मन्हे॒तय॒स्ताभिः॑ स्म॒ परि॑ वृङ्ग्धि नः ।।",

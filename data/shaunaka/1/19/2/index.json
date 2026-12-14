@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 1,
+        "sukta": 19,
+        "mantra": 2,
+        "printed_number": 2
+    },
     "number": 2,
     "printed_number": 2,
     "text": "विष्व॑ञ्चो अ॒स्मच्छर॑वः पतन्तु॒ ये अ॒स्ता ये चा॒स्याः॑।\nदै॑वीर्मनुष्येसवो॒ ममा॑मित्रा॒न्वि वि॑ध्यत ।।",

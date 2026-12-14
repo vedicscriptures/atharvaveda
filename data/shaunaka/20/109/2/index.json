@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 20,
+        "sukta": 109,
+        "mantra": 2,
+        "printed_number": 2
+    },
     "number": 2,
     "printed_number": 2,
     "text": "ता अ॑स्य पृशना॒युवः॒ सोमं॑ श्रीणन्ति॒ पृश्न॑यः।\nप्रि॒या इन्द्र॑स्य धे॒नवो॒ वज्रं॑ हिन्वन्ति॒ साय॑कं॒ वस्वी॒रनु॑ स्व॒राज्य॑म् ।।",

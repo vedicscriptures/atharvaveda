@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 20,
+        "sukta": 135,
+        "mantra": 7,
+        "printed_number": 7
+    },
     "number": 7,
     "printed_number": 7,
     "text": "तां ह॑ जरितर्नः॒ प्रत्य॑गृभ्णं॒स्तामु ह॑ जरितर्नः॒ प्रत्य॑गृभ्णः।\nअहा॑नेतरसं न॒ वि चे॒तना॑नि य॒ज्ञानेत॑रसं न॒ पुरो॒गवा॑मः ।।",

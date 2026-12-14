@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 12,
+        "sukta": 1,
+        "mantra": 56,
+        "printed_number": 56
+    },
     "number": 56,
     "printed_number": 56,
     "text": "ये ग्रामा॒ यदर॑ण्यं॒ याः स॒भा अधि॒ भूम्या॑म्।\nये सं॑ग्रा॒माः समि॑तय॒स्तेषु॒ चारु॑ वदेम ते ।।",

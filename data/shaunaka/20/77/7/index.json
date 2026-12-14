@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 20,
+        "sukta": 77,
+        "mantra": 7,
+        "printed_number": 7
+    },
     "number": 7,
     "printed_number": 7,
     "text": "अ॒पो वृ॒त्रं व॑व्रि॒वांसं॒ परा॑ह॒न्प्राव॑त्ते॒ वज्रं॑ पृथि॒वी सचे॑ताः।\nप्रार्णां॑सि समु॒द्रिया॑ण्यैनोः॒ पति॒र्भवं॒ छव॑सा शूर धृष्णो ।।",

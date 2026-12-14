@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 9,
+        "sukta": 3,
+        "mantra": 1,
+        "printed_number": 1
+    },
     "number": 1,
     "printed_number": 1,
     "text": "उप॒मितां॑ प्रति॒मिता॒मथो॑ परि॒मिता॑मु॒त।\nशाला॑या वि॒श्ववा॑राया न॒द्धानि॒ वि चृ॑तामसि ।।",

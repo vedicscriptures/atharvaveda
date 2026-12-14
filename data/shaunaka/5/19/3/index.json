@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 5,
+        "sukta": 19,
+        "mantra": 3,
+        "printed_number": 3
+    },
     "number": 3,
     "printed_number": 3,
     "text": "ये ब्रा॑ह्म॒णं प्र॒त्यष्ठी॑व॒न्ये वा॑स्मिञ्छु॒ल्कमी॑षि॒रे।\nअ॒स्नस्ते॒ मध्ये॑ कु॒ल्यायाः॒ केशा॒न्खाद॑न्त आसते ।।",

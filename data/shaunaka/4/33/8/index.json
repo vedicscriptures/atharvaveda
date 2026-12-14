@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 4,
+        "sukta": 33,
+        "mantra": 8,
+        "printed_number": 8
+    },
     "number": 8,
     "printed_number": 8,
     "text": "स नः॒ सिन्धु॑मिव ना॒वाति॑ पर्ष स्व॒स्तये॑।\nअप॑ नः॒ शोशु॑चद॒घम् ।।",

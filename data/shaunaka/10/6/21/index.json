@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 10,
+        "sukta": 6,
+        "mantra": 21,
+        "printed_number": 21
+    },
     "number": 21,
     "printed_number": 21,
     "text": "तं धा॒ता प्रत्य॑मुञ्चत॒ स भू॒तं व्य॑कल्पयत्।\nतेन॒ त्वं द्वि॑ष॒तो ज॑हि ।।",

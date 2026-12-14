@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 8,
+        "sukta": 10,
+        "mantra": 19,
+        "printed_number": 19
+    },
     "number": 19,
     "printed_number": 19,
     "text": "सोद॑क्राम॒त्सा पि॒तॄनाग॑छ॒त्तां पि॒तरो॑ ऽघ्नत॒ सा मा॒सि सम॑भवत्।\nतस्मा॑त्पि॒तृभ्यो॑ मा॒स्युप॑मास्यं ददति॒ प्र पि॑तृ॒याणं॒ पन्थां॑ जानाति॒ य ए॒वं वेद॑ ।।",

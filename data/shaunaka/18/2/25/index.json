@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 18,
+        "sukta": 2,
+        "mantra": 25,
+        "printed_number": 25
+    },
     "number": 25,
     "printed_number": 25,
     "text": "मा त्वा॑ वृ॒क्षः सं बा॑धिष्ट॒ मा दे॒वी पृ॑थि॒वी म॒ही।\nलो॒कं पि॒तृषु॑ वि॒त्त्वैध॑स्व य॒मरा॑जसु ।।",

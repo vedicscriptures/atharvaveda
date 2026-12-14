@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 5,
+        "sukta": 27,
+        "mantra": 12,
+        "printed_number": 12
+    },
     "number": 12,
     "printed_number": 12,
     "text": "अ॑ग्ने॒ स्वाहा॑ कृणुहि जातवेदः।\nइन्द्रा॑य य॒ज्ञं विश्वे॑ दे॒वा ह॒विरि॒दं जु॑षन्ताम् ।।",

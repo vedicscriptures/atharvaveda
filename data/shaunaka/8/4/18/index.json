@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 8,
+        "sukta": 4,
+        "mantra": 18,
+        "printed_number": 18
+    },
     "number": 18,
     "printed_number": 18,
     "text": "वि ति॑ष्ठध्वम्मरुतो वि॒क्ष्वि॑३छत॑ गृभा॒यत॑ र॒क्षसः॒ सं पि॑नष्टन्।\nवयो॒ ये भू॒त्वा प॒तय॑न्ति न॒क्तभि॒र्ये वा॒ रिपो॑ दधि॒रे दे॒वे अ॑ध्व॒रे ।।",

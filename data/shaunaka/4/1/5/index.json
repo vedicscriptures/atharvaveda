@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 4,
+        "sukta": 1,
+        "mantra": 5,
+        "printed_number": 5
+    },
     "number": 5,
     "printed_number": 5,
     "text": "स भु॒ध्न्यादा॑ष्ट्र ज॒नुषो॒ ऽभ्यग्र॒म्बृह॒स्पति॑र्दे॒वता॒ तस्य॑ स॒म्राट्।\nअह॒र्यच्छु॒क्रं ज्योति॑षो॒ जनि॒ष्टाथ॑ द्यु॒मन्तो॒ वि व॑सन्तु॒ विप्राः॑ ।।",

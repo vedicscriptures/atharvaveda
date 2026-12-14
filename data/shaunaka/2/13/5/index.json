@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 2,
+        "sukta": 13,
+        "mantra": 5,
+        "printed_number": 5
+    },
     "number": 5,
     "printed_number": 5,
     "text": "यस्य॑ ते॒ वासः॑ प्रथमवा॒स्य॑१ं॒ हरा॑म॒स्तं त्वा॒ विश्वे॑ ऽवन्तु दे॒वाः।\nतं त्वा॒ भ्रात॑रः सु॒वृधा॒ वर्ध॑मान॒मनु॑ जायन्तां ब॒हवः॒ सुजा॑तम् ।।",

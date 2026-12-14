@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 14,
+        "sukta": 1,
+        "mantra": 47,
+        "printed_number": 47
+    },
     "number": 47,
     "printed_number": 47,
     "text": "स्यो॒नं ध्रु॒वं प्र॒जायै॑ धारयामि॒ ते ऽश्मा॑नं दे॒व्याः पृ॑थि॒व्या उ॒पस्थे॑।\nतमा ति॑ष्ठानु॒माद्या॑ सु॒वर्चा॑ दी॒र्घं त॒ आयुः॑ सवि॒ता कृ॑णोतु ।।",

@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 4,
+        "sukta": 10,
+        "mantra": 6,
+        "printed_number": 6
+    },
     "number": 6,
     "printed_number": 6,
     "text": "हिर॑ण्याना॒मेको॑ ऽसि॒ सोमा॒त्त्वमधि॑ जज्ञिषे।\nरथे॒ त्वम॑सि दर्श॒त इ॑षु॒धौ रो॑च॒नस्त्वं प्र ण॒ आयूं॑षि तारिषत् ।।",

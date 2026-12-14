@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 13,
+        "sukta": 1,
+        "mantra": 45,
+        "printed_number": 45
+    },
     "number": 45,
     "printed_number": 45,
     "text": "सूर्यो॒ द्यां सूर्यः॑ पृठि॒वीं सूर्य॒ आपोऽति॑ पश्यति।\nसूर्यो॑ भू॒तस्यैकं॒ चक्षु॒रा रु॑रोह॒ दिवं॑ म॒हीम् ।।",

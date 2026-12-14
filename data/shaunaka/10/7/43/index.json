@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 10,
+        "sukta": 7,
+        "mantra": 43,
+        "printed_number": 43
+    },
     "number": 43,
     "printed_number": 43,
     "text": "तयो॑र॒हं प॑रि॒नृत्य॑न्त्योरिव॒ न वि जा॑नामि यत॒रा प॒रस्ता॑त्।\nपुमा॑नेनद्वय॒त्युद्गृ॑णन्ति॒ पुमा॑नेन॒द्वि ज॑भा॒राधि॒ नाके॑ ।।",

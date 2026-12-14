@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 19,
+        "sukta": 24,
+        "mantra": 3,
+        "printed_number": 3
+    },
     "number": 3,
     "printed_number": 3,
     "text": "परी॒ममिन्द्र॒मायु॑षे म॒हे श्रोत्रा॑य धत्तन।\nयथै॑नं ज॒रसे॒ नया॒ज्ज्योक्श्रोत्रे ऽधि॑ जागरत् ।।",

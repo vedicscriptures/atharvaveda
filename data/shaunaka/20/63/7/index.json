@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 20,
+        "sukta": 63,
+        "mantra": 7,
+        "printed_number": 7
+    },
     "number": 7,
     "printed_number": 7,
     "text": "य इ॑न्द्र सोम॒पात॑मो॒ मदः॑ शविष्ठ॒ चेत॑ति।\nयेना॒ हंसि॒ न्य॑१त्त्रिणं॒ तमी॑महे ।।",

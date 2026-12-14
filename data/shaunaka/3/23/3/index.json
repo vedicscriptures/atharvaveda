@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 3,
+        "sukta": 23,
+        "mantra": 3,
+        "printed_number": 3
+    },
     "number": 3,
     "printed_number": 3,
     "text": "पुमां॑सं पु॒त्रं ज॑नय॒ तं पुमा॒ननु॑ जायताम्।\nभवा॑सि पु॒त्राणां॑ मा॒ता जा॒तानां॑ ज॒नया॑श्च॒ यान् ।।",

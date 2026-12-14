@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 15,
+        "sukta": 6,
+        "mantra": 5,
+        "printed_number": 5
+    },
     "number": 5,
     "printed_number": 5,
     "text": "तमृ॒तं च॑ स॒त्यं च॒ सूर्य॑श्च च॒न्द्रश्च॒ नक्ष॑त्राणि चानु॒व्य॑चलन् ।।",

@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 6,
+        "sukta": 72,
+        "mantra": 2,
+        "printed_number": 2
+    },
     "number": 2,
     "printed_number": 2,
     "text": "यथा॒ पस॑स्तायाद॒रं वाते॑न स्थूल॒भं कृ॒तम्।\nयाव॑त्पर॒स्वतः॒ पस॒स्ताव॑त्ते वर्धतां॒ पसः॑ ।।",

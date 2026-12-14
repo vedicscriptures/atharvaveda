@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 18,
+        "sukta": 2,
+        "mantra": 45,
+        "printed_number": 45
+    },
     "number": 45,
     "printed_number": 45,
     "text": "अमा॑सि॒ मात्रां॒ स्व॑रगा॒मायु॑ष्मान्भूयासम्।\nयथाप॑रं॒ न मासा॑तै श॒ते श॒रत्सु॑ नो पु॒रा ।।",

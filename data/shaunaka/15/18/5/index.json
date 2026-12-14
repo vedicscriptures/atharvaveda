@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 15,
+        "sukta": 18,
+        "mantra": 5,
+        "printed_number": 5
+    },
     "number": 5,
     "printed_number": 5,
     "text": "अह्ना॑ प्र॒त्यङ्व्रात्यो॒ रात्र्या॒ प्राङ्नमो॒ व्रात्या॑य ।।",

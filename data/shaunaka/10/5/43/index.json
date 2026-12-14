@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 10,
+        "sukta": 5,
+        "mantra": 43,
+        "printed_number": 43
+    },
     "number": 43,
     "printed_number": 43,
     "text": "वै॑श्वान॒रस्य॒ दंष्ट्रा॑भ्यां हे॒तिस्तं सम॑धात॒भि।\nइ॒यं तं प्सा॒त्वाहु॑तिः स॒मिद्दे॒वी सही॑यसी ।।",

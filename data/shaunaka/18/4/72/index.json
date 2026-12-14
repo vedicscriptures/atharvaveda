@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 18,
+        "sukta": 4,
+        "mantra": 72,
+        "printed_number": 72
+    },
     "number": 72,
     "printed_number": 72,
     "text": "सोमा॑य पितृ॒मते॑ स्व॒धा नमः॑ ।।",

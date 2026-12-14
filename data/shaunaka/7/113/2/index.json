@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 7,
+        "sukta": 113,
+        "mantra": 2,
+        "printed_number": 2
+    },
     "number": 2,
     "printed_number": 2,
     "text": "तृ॒ष्टासि॑ तृष्टि॒का वि॒षा वि॑षात॒क्य॑सि।\nपरि॑वृक्ता॒ यथास॑स्यृष॒भस्य॑ व॒शेव॑ ।।",

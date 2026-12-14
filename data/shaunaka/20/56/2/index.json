@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 20,
+        "sukta": 56,
+        "mantra": 2,
+        "printed_number": 2
+    },
     "number": 2,
     "printed_number": 2,
     "text": "असि॒ हि वी॑र॒ सेन्यो॑ ऽसि॒ भूरि॑ पराद॒दिः।\nअसि॑ द॒भ्रस्य॑ चिद्वृ॒धो य॑जमानाय शिक्षसि सुन्व॒ते भूरि॑ ते॒ वसु॑ ।।",

@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 12,
+        "sukta": 2,
+        "mantra": 3,
+        "printed_number": 3
+    },
     "number": 3,
     "printed_number": 3,
     "text": "निरि॒तो मृ॒त्युं निरृ॑तिं॒ निररा॑तिमजामसि।\nयो नो॒ द्वेष्टि॒ तम॑द्ध्यग्ने अक्रव्या॒द्यमु॑ द्वि॒ष्मस्तमु॑ ते॒ प्र सु॑वामसि ।।",

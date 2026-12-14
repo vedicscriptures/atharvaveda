@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 20,
+        "sukta": 11,
+        "mantra": 5,
+        "printed_number": 5
+    },
     "number": 5,
     "printed_number": 5,
     "text": "इन्द्र॒स्तुजो॑ ब॒र्हणा॒ आ वि॑वेश नृ॒वद्दधा॑नो॒ नर्या॑ पु॒रूणि॑।\nअचे॑तय॒द्धिय॑ इ॒मा ज॑रि॒त्रे प्रेमं वर्ण॑मतिरच्छु॒क्रमा॑साम् ।।",

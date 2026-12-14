@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 2,
+        "sukta": 11,
+        "mantra": 3,
+        "printed_number": 3
+    },
     "number": 3,
     "printed_number": 3,
     "text": "प्रति॒ तम॒भि च॑र॒ यो ऽस्मान्द्वेष्टि॒ यं व॒यं द्वि॒ष्मः।\nआ॑प्नु॒हि श्रेयां॑स॒मति॑ स॒मं का॑म ।।",

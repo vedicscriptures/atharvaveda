@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 10,
+        "sukta": 7,
+        "mantra": 34,
+        "printed_number": 34
+    },
     "number": 34,
     "printed_number": 34,
     "text": "यस्य॒ वातः॑ प्राणापा॒नौ चक्षु॒रङ्गि॑र॒सो ऽभ॑वन्।\nदिशो॒ यश्च॒क्रे प्र॒ज्ञानी॒स्तस्मै॑ ज्ये॒ष्ठाय॒ ब्रह्म॑णे॒ नमः॑ ।।",

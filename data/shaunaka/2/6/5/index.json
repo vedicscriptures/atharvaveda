@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 2,
+        "sukta": 6,
+        "mantra": 5,
+        "printed_number": 5
+    },
     "number": 5,
     "printed_number": 5,
     "text": "अति॒ निहो॒ अति॒ सृधो ऽत्यचि॑त्ती॒रति॒ द्विषः॑।\nविश्वा॒ ह्य॑ग्ने दुरि॒ता तर॒ त्वमथा॒स्मभ्यं॑ स॒हवी॑रं र॒यिं दाः॑ ।।",

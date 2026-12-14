@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 11,
+        "sukta": 6,
+        "mantra": 5,
+        "printed_number": null
+    },
     "number": 5,
     "printed_number": null,
     "text": "अ॑होरा॒त्रे इ॒दं ब्रू॑मः सूर्याचन्द्र॒मसा॑वु॒भा।\nविश्वा॑नादि॒त्यान्ब्रू॑म॒स्ते नो॑ मुञ्च॒न्त्वंह॑सः ।।",

@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 4,
+        "sukta": 14,
+        "mantra": 9,
+        "printed_number": 9
+    },
     "number": 9,
     "printed_number": 9,
     "text": "शृ॒तम॒जं शृ॒तया॒ प्रोर्णु॑हि त्व॒चा सर्वै॒रङ्गैः॒ संभृ॑तं वि॒श्वरू॑पम्।\nस उत्ति॑स्ठे॒तो अ॑भि॒ नाक॑मुत्त॒मं प॒द्भिश्च॒तुर्भिः॒ प्रति॑ तिष्ठ दि॒क्षु ।।",

@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 5,
+        "sukta": 8,
+        "mantra": 7,
+        "printed_number": 7
+    },
     "number": 7,
     "printed_number": 7,
     "text": "यान॒साव॑तिस॒रांश्च॒कार॑ कृ॒णव॑च्च॒ यान्।\nत्वं तानि॑न्द्र वृत्रहन्प्र॒तीचः॒ पुन॒रा कृ॑धि॒ यथा॒मुं तृ॒णहां॒ जन॑म् ।।",

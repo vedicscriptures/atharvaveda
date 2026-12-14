@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 10,
+        "sukta": 10,
+        "mantra": 14,
+        "printed_number": 14
+    },
     "number": 14,
     "printed_number": 14,
     "text": "सं हि वाते॒नाग॑त॒ समु॒ सर्वैः॑ पत॒त्रिभिः॑।\nव॒शा स॑मु॒द्रे प्रानृ॑त्य॒दृचः॒ सामा॑नि॒ बिभ्र॑ती ।।",

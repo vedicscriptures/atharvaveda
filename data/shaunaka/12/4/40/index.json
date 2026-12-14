@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 12,
+        "sukta": 4,
+        "mantra": 40,
+        "printed_number": 40
+    },
     "number": 40,
     "printed_number": 40,
     "text": "प्रि॒यं प॑शू॒नां भ॑वति॒ यद्ब्र॒ह्मभ्यः॑ प्रदी॒यते॑।\nअथो॑ व॒शाया॒स्तत्प्रि॒यं यद्दे॑व॒त्रा ह॒विः स्यात् ।।",

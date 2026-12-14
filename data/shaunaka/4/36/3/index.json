@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 4,
+        "sukta": 36,
+        "mantra": 3,
+        "printed_number": 3
+    },
     "number": 3,
     "printed_number": 3,
     "text": "य आ॑ग॒रे मृ॒गय॑न्ते प्रतिक्रो॒शे ऽमा॑वा॒स्ये॑।\nक्र॒व्यादो॑ अ॒न्यान्दिप्स॑तः॒ सर्वां॒स्तान्त्सह॑सा सहे ।।",

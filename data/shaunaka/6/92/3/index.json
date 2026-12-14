@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 6,
+        "sukta": 92,
+        "mantra": 3,
+        "printed_number": 3
+    },
     "number": 3,
     "printed_number": 3,
     "text": "त॒नूष्टे॑ वाजिन्त॒न्व॑१ं॒ नय॑न्ती वा॒मम॒स्मभ्यं॒ धाव॑तु॒ शर्म॒ तुभ्य॑म्।\nअह्रु॑तो म॒हो ध॒रुणा॑य दे॒वो दि॒वीव॒ ज्योति॒ह्स्वमा मि॑मीयात् ।।",

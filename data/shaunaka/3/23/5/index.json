@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 3,
+        "sukta": 23,
+        "mantra": 5,
+        "printed_number": 5
+    },
     "number": 5,
     "printed_number": 5,
     "text": "कृ॒णोमि॑ ते प्राजाप॒त्यमा योनिं॒ गर्भ॑ एतु ते।\nवि॒न्दस्व॒ त्वं पु॒त्रं ना॑रि॒ यस्तुभ्यं॒ शमस॒च्छमु॒ तस्मै॒ त्वम्भव॑ ।।",

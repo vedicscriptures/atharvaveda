@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 9,
+        "sukta": 4,
+        "mantra": 5,
+        "printed_number": 5
+    },
     "number": 5,
     "printed_number": 5,
     "text": "दे॒वानां॑ भा॒ग उ॑पना॒ह ए॒षो ऽपां रस॒ ओष॑धीनां घृ॒तस्य॑।\nसोम॑स्य भ॒क्षम॑वृणीत श॒क्रो बृ॒हन्नद्रि॑रभव॒द्यच्छरी॑रम् ।।",

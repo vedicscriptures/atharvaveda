@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 12,
+        "sukta": 2,
+        "mantra": 35,
+        "printed_number": 35
+    },
     "number": 35,
     "printed_number": 35,
     "text": "द्वि॑भागध॒नमा॒दाय॒ प्र क्षि॑णा॒त्यव॑र्त्या।\nअ॒ग्निः पु॒त्रस्य॑ ज्ये॒ष्ठस्य॒ यः क्र॒व्यादनि॑राहितह् ।।",

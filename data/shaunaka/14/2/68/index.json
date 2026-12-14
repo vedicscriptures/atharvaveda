@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 14,
+        "sukta": 2,
+        "mantra": 68,
+        "printed_number": 68
+    },
     "number": 68,
     "printed_number": 68,
     "text": "कृ॒त्रिमः॒ कण्ट॑कः श॒तद॒न्य ए॒षः।\nअपा॒स्याः केश्यं॒ मल॒मप॑ शीर्ष॒ण्यं॑ लिखात् ।।",

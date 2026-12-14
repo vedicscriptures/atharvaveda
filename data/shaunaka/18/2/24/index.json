@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 18,
+        "sukta": 2,
+        "mantra": 24,
+        "printed_number": 24
+    },
     "number": 24,
     "printed_number": 24,
     "text": "मा ते॒ मनो॒ मासो॒र्माङ्गा॑नां॒ मा रस॑स्य ते।\nमा ते॑ हास्त त॒न्व॑१ः॒ किं च॒नेह ।।",

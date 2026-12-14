@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 10,
+        "sukta": 4,
+        "mantra": 9,
+        "printed_number": 9
+    },
     "number": 9,
     "printed_number": 9,
     "text": "अ॑र॒सास॑ इ॒हाह॑यो॒ ये अन्ति॒ ये च॑ दूर॒के।\nघ॒नेन॑ हन्मि॒ वृश्चि॑क॒महिं॑ द॒ण्डेनाग॑तम् ।।",

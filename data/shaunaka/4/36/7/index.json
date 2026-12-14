@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 4,
+        "sukta": 36,
+        "mantra": 7,
+        "printed_number": 7
+    },
     "number": 7,
     "printed_number": 7,
     "text": "न पि॑शा॒चैः सं श॑क्नोमि॒ न स्ते॒नैः न व॑न॒र्गुभिः॑।\nपि॑शा॒चास्तस्मा॑न्नश्यन्ति॒ यम॒हं ग्राम॑मावि॒शे ।।",

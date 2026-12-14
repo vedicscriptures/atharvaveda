@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 20,
+        "sukta": 143,
+        "mantra": 2,
+        "printed_number": 2
+    },
     "number": 2,
     "printed_number": 2,
     "text": "यु॒वं श्रिय॑मश्विना दे॒वता॒ तां दिवो॑ नपाता वनथः॒ शची॑भिः।\nयु॒वोर्वपु॑र॒भि पृक्षः॑ सचन्ते॒ वह॑न्ति॒ यत्क॑कु॒हासो॒ रथे॑ वाम् ।।",

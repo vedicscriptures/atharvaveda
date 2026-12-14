@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 19,
+        "sukta": 13,
+        "mantra": 10,
+        "printed_number": 10
+    },
     "number": 10,
     "printed_number": 10,
     "text": "इन्द्र॑स्य॒ वृष्णो॒ वरु॑णस्य॒ राज्ञो॑ आदि॒त्यानां॑ म॒रुतां॒ शर्ध॑ उ॒ग्रम्।\nम॒हाम॑नसां भुवनच्य॒वानां॒ घोषो॑ दे॒वानां॒ जय॑ता॒मुद॑स्थात् ।।",

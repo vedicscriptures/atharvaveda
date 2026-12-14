@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 2,
+        "sukta": 11,
+        "mantra": 2,
+        "printed_number": 2
+    },
     "number": 2,
     "printed_number": 2,
     "text": "स्र॒क्त्यो ऽसि॑ प्रतिष॒रो ऽसि॑ प्रत्यभि॒चर॑णो ऽसि।\nआ॑प्नु॒हि श्रेयां॑स॒मति॑ स॒मं का॑म ।।",

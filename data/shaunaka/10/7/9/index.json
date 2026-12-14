@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 10,
+        "sukta": 7,
+        "mantra": 9,
+        "printed_number": 9
+    },
     "number": 9,
     "printed_number": 9,
     "text": "किय॑ता स्क॒म्भः प्र वि॑वेश भू॒तम्किय॑द्भवि॒ष्यद॒न्वाश॑ये ऽस्य।\nएकं॒ यदङ्ग॒मकृ॑णोत्सहस्र॒धा किय॑ता स्क॒म्भः प्र वि॑वेश॒ तत्र॑ ।।",

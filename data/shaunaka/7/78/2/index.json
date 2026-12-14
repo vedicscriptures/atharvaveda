@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 7,
+        "sukta": 78,
+        "mantra": 2,
+        "printed_number": 2
+    },
     "number": 2,
     "printed_number": 2,
     "text": "अ॒स्मै क्ष॒त्राणि॑ धा॒रय॑न्तमग्ने यु॒नज्मि॑ त्वा॒ ब्रह्म॑णा॒ दैव्ये॑न।\nदी॑दि॒ह्य॒स्मभ्यं॒ द्रवि॑णे॒ह भ॒द्रं प्रेमं वो॑चो हवि॒र्दाम्दे॒वता॑सु ।।",

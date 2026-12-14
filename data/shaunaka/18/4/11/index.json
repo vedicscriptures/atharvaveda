@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 18,
+        "sukta": 4,
+        "mantra": 11,
+        "printed_number": 11
+    },
     "number": 11,
     "printed_number": 11,
     "text": "शम॑ग्ने प॒श्चात्त॑प॒ शं पु॒रस्ता॒च्छमु॑त्त॒राच्छम॑ध॒रात्त॑पैनम्।\nएक॑स्त्रे॒धा विहि॑तो जातवेदः स॒म्यगे॑नं धेहि सु॒कृता॑मु लो॒के ।।",

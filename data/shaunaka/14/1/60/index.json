@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 14,
+        "sukta": 1,
+        "mantra": 60,
+        "printed_number": 60
+    },
     "number": 60,
     "printed_number": 60,
     "text": "भग॑स्ततक्ष च॒तुरः॒ पादा॒न्भग॑स्ततक्ष च॒त्वार्युष्प॑लानि।\nत्वष्टा॑ पिपेश मध्य॒तो ऽनु॒ वर्ध्रा॒न्त्सा नो॑ अस्तु सुमङ्ग॒ली ।।",

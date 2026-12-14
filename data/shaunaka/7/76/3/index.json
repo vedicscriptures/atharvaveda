@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 7,
+        "sukta": 76,
+        "mantra": 3,
+        "printed_number": 3
+    },
     "number": 3,
     "printed_number": 3,
     "text": "यः कीक॑साः प्रशृ॒णाति॑ तली॒द्य॑मव॒तिष्ठ॑ति।\nनिर्हा॒स्तं सर्वं॑ जा॒यान्य॒म्यः कश्च॑ क॒कुदि॑ श्रि॒तः ।।",

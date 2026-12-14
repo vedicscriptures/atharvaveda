@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 13,
+        "sukta": 4,
+        "mantra": 34,
+        "printed_number": 34
+    },
     "number": 34,
     "printed_number": 34,
     "text": "स वै दि॒ग्भ्यो ऽजा॑यत॒ तस्मा॒द्दिशो॑ ऽजायन्त ।।",

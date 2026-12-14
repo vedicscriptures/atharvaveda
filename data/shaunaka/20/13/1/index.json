@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 20,
+        "sukta": 13,
+        "mantra": 1,
+        "printed_number": 1
+    },
     "number": 1,
     "printed_number": 1,
     "text": "इन्द्र॑श्च॒ सोमं॑ पिबतं बृहस्पते॒ ऽस्मिन्य॒ज्ञे म॑न्दसा॒ना वृ॑षण्वसू।\nआ वां॑ विश॒न्त्विन्द॑वः स्वा॒भुवो॒ ऽस्मे र॒यिं सर्व॑वीरं॒ नि य॑छतम् ।।",

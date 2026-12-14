@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 19,
+        "sukta": 39,
+        "mantra": 10,
+        "printed_number": 10
+    },
     "number": 10,
     "printed_number": 10,
     "text": "शी॑र्षशो॒कं तृती॑यकं सदं॒दिर्यश्च॑ हाय॒नः।\nत॒क्मानं॑ विश्वधावीर्याध॒राञ्चं॒ परा॑ सुव ।।",

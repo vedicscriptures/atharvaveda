@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 3,
+        "sukta": 22,
+        "mantra": 4,
+        "printed_number": 4
+    },
     "number": 4,
     "printed_number": 4,
     "text": "यत्ते॒ वर्चो॑ जातवेदो बृ॒हद्भव॒त्याहु॑तेः।\nयाव॒त्सूर्य॑स्य॒ वर्च॑ आसु॒रस्य॑ च ह॒स्तिनः॑।\nताव॑न्मे अ॒श्विना॒ वर्च॒ आ ध॑त्तां॒ पुष्क॑रस्रजा ।।",

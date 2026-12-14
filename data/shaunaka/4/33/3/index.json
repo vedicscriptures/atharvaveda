@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 4,
+        "sukta": 33,
+        "mantra": 3,
+        "printed_number": 3
+    },
     "number": 3,
     "printed_number": 3,
     "text": "प्र यद्भन्दि॑ष्ठ एषां॒ प्रास्माका॑सश्च सू॒रयः॑।\nअप॑ नः॒ शोशु॑चद॒घम् ।।",

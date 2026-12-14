@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 10,
+        "sukta": 1,
+        "mantra": 30,
+        "printed_number": 30
+    },
     "number": 30,
     "printed_number": 30,
     "text": "यदि॒ स्थ तम॒सावृ॑ता॒ जाले॑न॒भिहि॑ता इव।\nसर्वाः॑ सं॒लुप्ये॒तः कृ॒त्याः पुनः॑ क॒र्त्रे प्र हि॑ण्मसि ।।",

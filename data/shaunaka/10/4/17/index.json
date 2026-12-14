@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 10,
+        "sukta": 4,
+        "mantra": 17,
+        "printed_number": 17
+    },
     "number": 17,
     "printed_number": 17,
     "text": "इन्द्रो॒ मे ऽहि॑मरन्धय॒त्पृदा॑कुं च पृदा॒क्वम्।\nस्व॒जं तिर॑श्चिराजिं कस॒र्णीलं॒ दशो॑नसिम् ।।",

@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 15,
+        "sukta": 13,
+        "mantra": 13,
+        "printed_number": 13
+    },
     "number": 13,
     "printed_number": 13,
     "text": "अ॒स्यै दे॒वता॑या उद॒कं या॑चामी॒मां दे॒वतां॑ वासय इ॒मामि॒मां दे॒वतां॒ परि॑ वेवे॒ष्मीत्ये॑नं॒ परि॑ वेविष्यात् ।।",

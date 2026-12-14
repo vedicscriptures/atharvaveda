@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 8,
+        "sukta": 10,
+        "mantra": 13,
+        "printed_number": 12
+    },
     "number": 13,
     "printed_number": 12,
     "text": "बृ॒हच्च॑ रथंत॒रं च॒ द्वौ स्तना॒वास्तां॑ यज्ञाय॒ज्ञियं॑ च वामदे॒व्यं च॒ द्वौ ।।",

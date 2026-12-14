@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 9,
+        "sukta": 2,
+        "mantra": 10,
+        "printed_number": 10
+    },
     "number": 10,
     "printed_number": 10,
     "text": "ज॒हि त्वम्का॑म॒ मम॒ ये स॒पत्ना॑ अ॒न्धा तमां॒स्यव॑ पादयैनान्।\nनिरि॑न्द्रिया अर॒साः स॑न्तु॒ सर्वे॒ मा ते जी॑विषुः कत॒मच्च॒नाहः॑ ।।",

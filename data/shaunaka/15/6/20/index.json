@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 15,
+        "sukta": 6,
+        "mantra": 20,
+        "printed_number": 20
+    },
     "number": 20,
     "printed_number": 20,
     "text": "तम्दिति॒श्चादि॑ति॒श्चेडा॑ चेन्द्रा॒णी चा॑नु॒व्य॑चलन् ।।",

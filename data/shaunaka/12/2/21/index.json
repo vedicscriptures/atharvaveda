@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 12,
+        "sukta": 2,
+        "mantra": 21,
+        "printed_number": 21
+    },
     "number": 21,
     "printed_number": 21,
     "text": "परं॑ मृत्यो॒ अनु॒ परे॑हि॒ पन्थां॒ यस्त॑ ए॒ष इत॑रो देव॒याना॑त्।\nचक्षु॑ष्मते शृण्व॒ते ते॑ ब्रवीमी॒हेमे वी॒रा ब॒हवो॑ भवन्तु ।।",

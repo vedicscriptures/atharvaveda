@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 20,
+        "sukta": 63,
+        "mantra": 5,
+        "printed_number": 5
+    },
     "number": 5,
     "printed_number": 5,
     "text": "क॒दा मर्त॑मरा॒धसं॑ प॒दा क्षुम्प॑मिव स्पुरत्।\nक॒दा नः॑ शुश्रव॒द्गिर॒ इन्द्रो॑ अ॒ङ्ग ।।",

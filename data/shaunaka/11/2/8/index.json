@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 11,
+        "sukta": 2,
+        "mantra": 8,
+        "printed_number": null
+    },
     "number": 8,
     "printed_number": null,
     "text": "स नो॑ भ॒वः परि॑ वृणक्तु वि॒श्वत॒ आप॑ इवा॒ग्निः परि॑ वृणक्तु नो भ॒वः।\nमा नो॒ ऽभि मां॑स्त॒ नमो॑ अस्त्वस्मै ।।",

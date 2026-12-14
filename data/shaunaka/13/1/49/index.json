@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 13,
+        "sukta": 1,
+        "mantra": 49,
+        "printed_number": 49
+    },
     "number": 49,
     "printed_number": 49,
     "text": "ब्रह्म॑णा॒ग्नी वा॑वृधा॒नौ ब्रह्म॑वृद्धौ॒ ब्रह्मा॑हुतौ।\nब्रह्मे॑द्धाव॒ग्नी ई॑जाते॒ रोहि॑तस्य स्व॒र्विदः॑ ।।",

@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 15,
+        "sukta": 2,
+        "mantra": 22,
+        "printed_number": 22
+    },
     "number": 22,
     "printed_number": 22,
     "text": "तं श्यै॒तम्च॑ नौध॒सं च॑ सप्त॒र्षय॑श्च॒ सोम॑श्च॒ राजा॑नु॒व्य॑चलन् ।।",

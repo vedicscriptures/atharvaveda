@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 8,
+        "sukta": 9,
+        "mantra": 24,
+        "printed_number": 24
+    },
     "number": 24,
     "printed_number": 24,
     "text": "केव॒लीन्द्रा॑य दुदु॒हे हि गृ॒ष्टिर्वश॑म्पी॒यूषं॑ प्रथ॒मं दुहा॑ना।\nअथा॑तर्पयच्च॒तुर॑श्चतु॒र्धा दे॒वान्म॑नु॒ष्या॑३ँ॒ असु॑रानु॒त ऋषी॑न् ।।",

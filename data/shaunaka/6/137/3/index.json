@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 6,
+        "sukta": 137,
+        "mantra": 3,
+        "printed_number": 3
+    },
     "number": 3,
     "printed_number": 3,
     "text": "दृंह॒ मूल॒माग्रं॑ यछ॒ वि मध्यं॑ यामयौषधे।\nकेशा॑ न॒डा इ॑व वर्धन्ताम्शी॒र्ष्णस्ते॑ असि॒ताः परि॑ ।।",

@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 20,
+        "sukta": 128,
+        "mantra": 7,
+        "printed_number": 7
+    },
     "number": 7,
     "printed_number": 7,
     "text": "य आ॒क्ताक्षः॑ सुभ्य॒क्तः सुम॑णिः॒ सुहि॑र॒ण्यवः॑।\nसुब्र॑ह्मा॒ ब्रह्म॑णः पु॒त्रस्तो॒ता कल्पे॑षु सं॒मिता॑ ।।",

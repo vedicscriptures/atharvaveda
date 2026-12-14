@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 20,
+        "sukta": 133,
+        "mantra": 1,
+        "printed_number": 1
+    },
     "number": 1,
     "printed_number": 1,
     "text": "वित॑तौ किरणौ॒ द्वौ तावा॑ पिनष्टि॒ पूरु॑षः।\nन वै॑ कुमारि॒ तत्तथा॒ यथा॑ कुमारि॒ मन्य॑से ।।",

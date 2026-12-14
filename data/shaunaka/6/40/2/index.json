@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 6,
+        "sukta": 40,
+        "mantra": 2,
+        "printed_number": 2
+    },
     "number": 2,
     "printed_number": 2,
     "text": "अ॒स्मै ग्रामा॑य प्र॒दिश॒श्चत॑स्र॒ ऊर्जं॑ सुभू॒तं स्व॒स्ति स॑वि॒ता नः॑ कृणोतु।\nअ॑श॒त्र्विन्द्रो॒ अभ॑यं नः कृणोत्व॒न्यत्र॒ राज्ञा॑म॒भि या॑तु म॒न्युः ।।",

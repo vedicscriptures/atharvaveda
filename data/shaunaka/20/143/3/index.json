@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 20,
+        "sukta": 143,
+        "mantra": 3,
+        "printed_number": 3
+    },
     "number": 3,
     "printed_number": 3,
     "text": "को वा॑म॒द्या क॑रते रा॒तह॑व्य ऊ॒तये॑ वा सुत॒पेया॑य वा॒र्कैः।\nऋ॒तस्य॑ वा व॒नुषे॑ पू॒र्व्याय॒ नमो॑ येमा॒नो अ॑श्वि॒ना व॑वर्तत् ।।",

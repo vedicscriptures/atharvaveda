@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 16,
+        "sukta": 7,
+        "mantra": 6,
+        "printed_number": 6
+    },
     "number": 6,
     "printed_number": 6,
     "text": "निर्द्वि॒षन्तं॑ दि॒वो निः पृ॑थि॒व्या निर॒न्तरि॑क्षाद्भजाम ।।",

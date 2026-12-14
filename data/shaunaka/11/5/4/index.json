@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 11,
+        "sukta": 5,
+        "mantra": 4,
+        "printed_number": null
+    },
     "number": 4,
     "printed_number": null,
     "text": "इ॒यं स॒मित्पृ॑थि॒वी द्यौर्द्वि॒तीयो॒तान्तरि॑क्षं स॒मिधा॑ पृणाति।\nब्र॑ह्मचा॒री स॒मिधा॒ मेख॑लया॒ श्रमे॑ण लो॒कांस्तप॑सा पिपर्ति ।।",

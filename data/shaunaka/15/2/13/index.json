@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 15,
+        "sukta": 2,
+        "mantra": 13,
+        "printed_number": 13
+    },
     "number": 13,
     "printed_number": 13,
     "text": "तस्य॒ दक्षि॑णायां दि॒श्यु॒षाः पुं॑श्च॒ली मन्त्रो॑ माग॒धो वि॒ज्ञानं॒ वासो ऽह॑रु॒ष्णीषं॒ रात्री॒ केशा॒ हरि॑तौ प्रव॒र्तौ क॑ल्म॒लिर्म॒णिः ।।",

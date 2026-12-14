@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 10,
+        "sukta": 7,
+        "mantra": 40,
+        "printed_number": 40
+    },
     "number": 40,
     "printed_number": 40,
     "text": "अप॒ तस्य॑ ह॒तं तमो॒ व्यावृ॑त्तः॒ स पा॒प्मना॑।\nसर्वा॑णि॒ तस्मि॒न्ज्योतीं॑षि॒ यानि॒ त्रीणि॑ प्र॒जाप॑तौ ।।",

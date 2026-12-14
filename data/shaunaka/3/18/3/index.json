@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 3,
+        "sukta": 18,
+        "mantra": 3,
+        "printed_number": 3
+    },
     "number": 3,
     "printed_number": 3,
     "text": "न॒हि ते॒ नाम॑ ज॒ग्राह॒ नो अ॒स्मिन्र॑मसे॒ पतौ॑।\nपरा॑मे॒व प॑रा॒वतं॑ स॒पत्नीं॑ गमयामसि ।।",

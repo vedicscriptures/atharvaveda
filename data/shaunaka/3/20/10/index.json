@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 3,
+        "sukta": 20,
+        "mantra": 10,
+        "printed_number": 10
+    },
     "number": 10,
     "printed_number": 10,
     "text": "गो॒सनिं॒ वाच॑मुदेयं॒ वर्च॑सा मा॒भ्युदि॑हि।\nआ रु॑न्धां स॒र्वतो॑ वा॒युस्त्वष्टा॒ पोषं॑ दधातु मे ।।",

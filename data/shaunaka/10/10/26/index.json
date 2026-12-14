@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 10,
+        "sukta": 10,
+        "mantra": 26,
+        "printed_number": 26
+    },
     "number": 26,
     "printed_number": 26,
     "text": "व॒शामे॒वामृत॑माहुर्व॒शां मृ॒त्युमुपा॑सते।\nव॒शेदं सर्व॑मभवद्दे॒वा म॑नु॒ष्या॑३ असु॑राः पि॒तर॒ ऋष॑यः ।।",

@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 20,
+        "sukta": 43,
+        "mantra": 3,
+        "printed_number": 3
+    },
     "number": 3,
     "printed_number": 3,
     "text": "यस्य॑ ते वि॒श्वमा॑नुषो॒ भूरे॑र्द॒त्तस्य॒ वेद॑ति।\nवसु॑ स्पा॒र्हं तदा भ॑र ।।",

@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 5,
+        "sukta": 15,
+        "mantra": 5,
+        "printed_number": 5
+    },
     "number": 5,
     "printed_number": 5,
     "text": "पञ्च॑ च मे पञ्चा॒शच्च॑ मे ऽपव॒क्तार॑ ओषधे।\nऋत॑जात॒ ऋता॑वरि॒ मधु॑ मे मधु॒ला क॑रः ।।",

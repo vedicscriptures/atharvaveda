@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 12,
+        "sukta": 5,
+        "mantra": 51,
+        "printed_number": 51
+    },
     "number": 51,
     "printed_number": 51,
     "text": "छि॒न्ध्या छि॑न्धि॒ प्र छि॒न्ध्यपि॑ क्षापय क्षा॒पय॑ ।।",

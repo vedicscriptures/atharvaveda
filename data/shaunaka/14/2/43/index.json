@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 14,
+        "sukta": 2,
+        "mantra": 43,
+        "printed_number": 43
+    },
     "number": 43,
     "printed_number": 43,
     "text": "स्यो॒नाद्योने॒रधि॒ बध्य॑मानौ हसामु॒दौ मह॑सा॒ मोद॑मानौ।\nसु॒गू सु॑पु॒त्रौ सु॑गृ॒हौ त॑राथो जी॒वावु॒षसो॑ विभा॒तीः ।।",

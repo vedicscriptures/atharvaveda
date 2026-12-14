@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 10,
+        "sukta": 10,
+        "mantra": 32,
+        "printed_number": 32
+    },
     "number": 32,
     "printed_number": 32,
     "text": "सोम॑मेना॒मेके॑ दुह्रे घृ॒तमेक॒ उपा॑सते।\nय ए॒वं वि॒दुषे॑ व॒शां द॒दुस्ते॑ ग॒तास्त्रि॑दि॒वं दि॒वः ।।",

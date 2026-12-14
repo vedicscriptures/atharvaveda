@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 11,
+        "sukta": 9,
+        "mantra": 1,
+        "printed_number": null
+    },
     "number": 1,
     "printed_number": null,
     "text": "ये बा॒हवो॒ या इष॑वो॒ धन्व॑नां वी॒र्या॑णि च।\nअ॒सीन्प॑र॒शूनायु॑धं चित्ताकू॒तं च॒ यद्धृ॒दि।\nसर्वं॒ तद॑र्बुदे॒ त्वम॒मित्रे॑भ्यो दृ॒शे कु॑रूदा॒रांश्च॒ प्र द॑र्शय ।।",

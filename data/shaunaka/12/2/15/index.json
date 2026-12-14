@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 12,
+        "sukta": 2,
+        "mantra": 15,
+        "printed_number": 15
+    },
     "number": 15,
     "printed_number": 15,
     "text": "यो नो॒ अश्वे॑षु वी॒रेषु॒ यो नो॒ गोष्व॑जा॒विषु॑।\nक्र॒व्यादं॒ निर्नु॑दामसि॒ यो अ॒ग्निर्ज॑न॒योप॑नः ।।",

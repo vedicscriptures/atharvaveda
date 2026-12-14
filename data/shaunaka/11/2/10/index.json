@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 11,
+        "sukta": 2,
+        "mantra": 10,
+        "printed_number": null
+    },
     "number": 10,
     "printed_number": null,
     "text": "तव॒ चत॑स्रः प्र॒दिश॒स्तव॒ द्यौस्तव॑ पृथि॒वी तवे॒दमु॑ग्रो॒र्व॒न्तरि॑क्षम्।\nतवे॒दं सर्व॑मात्म॒न्वद्यत्प्रा॒णत्पृ॑थि॒वीमनु॑ ।।",

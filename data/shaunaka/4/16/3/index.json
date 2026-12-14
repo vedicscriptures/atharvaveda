@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 4,
+        "sukta": 16,
+        "mantra": 3,
+        "printed_number": 3
+    },
     "number": 3,
     "printed_number": 3,
     "text": "उ॒तेयं भूमि॒र्वरु॑णस्य॒ राज्ञ॑ उ॒तासौ द्यौर्बृ॑ह॒ती दूरेअन्ता।\nउ॒तो स॑मु॒द्रौ वरु॑णस्य कु॒क्षी उ॒तास्मिन्नल्प॑ उद॒के निली॑नः ।।",

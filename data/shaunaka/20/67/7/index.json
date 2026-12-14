@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 20,
+        "sukta": 67,
+        "mantra": 7,
+        "printed_number": 7
+    },
     "number": 7,
     "printed_number": 7,
     "text": "यमु॒ पूर्व॒महु॑वे॒ तमि॒दं हु॑वे॒ सेदु॒ हव्यो॑ द॒दिर्यो नाम॒ पत्य॑ते।\nअ॑ध्व॒र्युभिः॒ प्रस्थि॑तं सो॒म्यं मधु॑ पो॒त्रात्सोमं॑ द्रविणोदः॒ पिब॑ ऋ॒तुभिः॑ ।।",

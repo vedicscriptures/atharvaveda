@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 10,
+        "sukta": 8,
+        "mantra": 36,
+        "printed_number": 36
+    },
     "number": 36,
     "printed_number": 36,
     "text": "इ॒मामे॑षां पृथि॒वीं वस्त॒ एको॒ ऽन्तरि॑क्षं॒ पर्येको॑ बभूव।\nदिव॑मेषां ददते॒ यो वि॑ध॒र्ता विश्वा॒ आशाः॒ प्रति॑ रक्ष॒न्त्येके॑ ।।",

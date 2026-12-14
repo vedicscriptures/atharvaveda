@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 20,
+        "sukta": 6,
+        "mantra": 6,
+        "printed_number": 6
+    },
     "number": 6,
     "printed_number": 6,
     "text": "गिर्व॑णः पा॒हि नः॑ सु॒तं मधो॒र्धारा॑भिरज्यसे।\nइन्द्र॒ त्वादा॑त॒मिद्यशः॑ ।।",

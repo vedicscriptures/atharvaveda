@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 19,
+        "sukta": 32,
+        "mantra": 5,
+        "printed_number": 5
+    },
     "number": 5,
     "printed_number": 5,
     "text": "त्वम॑सि॒ सह॑मानो॒ ऽहम॑स्मि॒ सह॑स्वान्।\nउ॒भौ सह॑स्वन्तौ भू॒त्वा स॒पत्ना॑न्सहिषीवहि ।।",

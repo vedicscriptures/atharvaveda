@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 5,
+        "sukta": 14,
+        "mantra": 10,
+        "printed_number": 10
+    },
     "number": 10,
     "printed_number": 10,
     "text": "पु॒त्र इ॑व पि॒तरं॑ गछ स्व॒ज इ॑वा॒भिष्ठि॑तो दश।\nब॒न्धमि॑वावक्रा॒मी ग॑छ॒ कृत्ये॑ कृत्या॒कृतं॒ पुनः॑ ।।",

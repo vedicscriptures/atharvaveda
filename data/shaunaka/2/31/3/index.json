@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 2,
+        "sukta": 31,
+        "mantra": 3,
+        "printed_number": 3
+    },
     "number": 3,
     "printed_number": 3,
     "text": "अ॒ल्गण्डू॑न्हन्मि मह॒ता व॒धेन॑ दू॒ना अदू॑ना अर॒सा अ॑भूवन्।\nशि॒ष्टानशि॑ष्टा॒न्नि ति॑रामि वा॒चा यथा॒ क्रिमी॑णां॒ नकि॑रु॒छिषा॑तै ।।",

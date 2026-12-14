@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 19,
+        "sukta": 15,
+        "mantra": 2,
+        "printed_number": 2
+    },
     "number": 2,
     "printed_number": 2,
     "text": "इन्द्रं॑ व॒यम॑नूरा॒धं ह॑वाम॒हे ऽनु॑ राध्यास्म द्वि॒पदा॒ चतु॑ष्पदा।\nमा नः॒ सेना॒ अर॑रुषी॒रुप॑ गु॒र्विषू॑चिरिन्द्र द्रु॒हो वि ना॑शय ।।",

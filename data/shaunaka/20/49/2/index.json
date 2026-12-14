@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 20,
+        "sukta": 49,
+        "mantra": 2,
+        "printed_number": 2
+    },
     "number": 2,
     "printed_number": 2,
     "text": "श॒क्रो वाच॒मधृ॑ष्टा॒योरु॑वाचो॒ अधृ॑ष्णुहि।\nमंहि॑ष्ठ॒ आ म॑द॒र्दिवि॑ ।।",

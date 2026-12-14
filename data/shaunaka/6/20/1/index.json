@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 6,
+        "sukta": 20,
+        "mantra": 1,
+        "printed_number": 1
+    },
     "number": 1,
     "printed_number": 1,
     "text": "अ॒ग्नेरि॒वास्य॒ दह॑त एति शु॒ष्मिण॑ उ॒तेव॑ म॒त्तो वि॒लप॒न्नपा॑यति।\nअ॒न्यम॒स्मदि॑छतु॒ कं चि॑दव्र॒तस्तपु॑र्वधाय॒ नमो॑ अस्तु त॒क्मने॑ ।।",

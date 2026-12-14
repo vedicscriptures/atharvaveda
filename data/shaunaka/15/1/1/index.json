@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 15,
+        "sukta": 1,
+        "mantra": 1,
+        "printed_number": 1
+    },
     "number": 1,
     "printed_number": 1,
     "text": "व्रात्य॑ आसी॒दीय॑मान ए॒व स प्र॒जाप॑तिं॒ समै॑रयत् ।।",

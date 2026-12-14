@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 5,
+        "sukta": 18,
+        "mantra": 11,
+        "printed_number": 11
+    },
     "number": 11,
     "printed_number": 11,
     "text": "गौरे॒व तान्ह॒न्यमा॑ना वैतह॒व्याँ अवा॑तिरत्।\nये केस॑रप्राबन्धायाश्चर॒माजा॒मपे॑चिरन् ।।",

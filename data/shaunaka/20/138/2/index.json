@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 20,
+        "sukta": 138,
+        "mantra": 2,
+        "printed_number": 2
+    },
     "number": 2,
     "printed_number": 2,
     "text": "प्र॒जामृ॒तस्य॒ पिप्र॑तः॒ प्र यद्भर॑न्त॒ वह्न॑यः।\nविप्रा॑ ऋ॒तस्य॒ वाह॑सा ।।",

@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 5,
+        "sukta": 20,
+        "mantra": 9,
+        "printed_number": 9
+    },
     "number": 9,
     "printed_number": 9,
     "text": "सं॒क्रन्द॑नः प्रव॒दो धृ॒ष्णुषे॑णः प्रवेद॒कृद्ब॑हु॒धा ग्रा॑मघो॒षी।\nश्रियो॑ वन्व॒नो व॒युना॑नि वि॒द्वान्की॒र्तिम्ब॒हुभ्यो॒ वि ह॑र द्विरा॒जे ।।",

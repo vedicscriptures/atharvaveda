@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 8,
+        "sukta": 5,
+        "mantra": 20,
+        "printed_number": 20
+    },
     "number": 20,
     "printed_number": 20,
     "text": "आ मा॑रुक्षद्देवम॒णिर्म॒ह्या अ॑रि॒ष्टता॑तये।\nइ॒मं मे॒थिम॑भि॒संवि॑शध्वं तनू॒पानं॑ त्रि॒वरू॑थ॒मोज॑से ।।",

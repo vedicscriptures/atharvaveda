@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 10,
+        "sukta": 8,
+        "mantra": 33,
+        "printed_number": 33
+    },
     "number": 33,
     "printed_number": 33,
     "text": "अ॑पू॒र्वेणे॑षि॒ता वाच॒स्ता व॑दन्ति यथाय॒थम्।\nवद॑न्ती॒र्यत्र॒ गछ॑न्ति॒ तदा॑हु॒र्ब्राह्म॑णं म॒हत् ।।",

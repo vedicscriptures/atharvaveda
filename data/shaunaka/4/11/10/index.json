@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 4,
+        "sukta": 11,
+        "mantra": 10,
+        "printed_number": 10
+    },
     "number": 10,
     "printed_number": 10,
     "text": "प॒द्भिः से॒दिम॑व॒क्राम॒न्निरां॒ जङ्घा॑भिरुत्खि॒दन्।\nस्रमे॑णान॒ड्वान्की॒लालं॑ की॒नाश॑श्चा॒भि ग॑छतः ।।",

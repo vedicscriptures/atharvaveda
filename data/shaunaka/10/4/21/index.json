@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 10,
+        "sukta": 4,
+        "mantra": 21,
+        "printed_number": 21
+    },
     "number": 21,
     "printed_number": 21,
     "text": "ओष॑धीनाम॒हं वृ॑ण उ॒र्वरी॑रिव साधु॒या।\nनया॒म्यर्व॑तीरि॒वाहे॑ नि॒रैतु॑ वि॒षम् ।।",

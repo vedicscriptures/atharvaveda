@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 20,
+        "sukta": 138,
+        "mantra": 3,
+        "printed_number": 3
+    },
     "number": 3,
     "printed_number": 3,
     "text": "कण्वाः॒ इन्द्रं॒ यदक्र॑त॒ स्तोमै॑र्य॒ज्ञस्य॒ साध॑नम्।\nजा॒मि ब्रु॑वत॒ आयु॑धम् ।।",

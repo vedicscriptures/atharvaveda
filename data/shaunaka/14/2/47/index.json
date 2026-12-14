@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 14,
+        "sukta": 2,
+        "mantra": 47,
+        "printed_number": 47
+    },
     "number": 47,
     "printed_number": 47,
     "text": "य ऋ॒ते चि॑दभि॒श्रिषः॑ पु॒रा ज॒त्रुभ्य॑ आ॒तृदः॑।\nसंधा॑ता सं॒धिं म॒घवा॑ पुरू॒वसु॒र्निष्क॑र्ता॒ विह्रु॑तं॒ पुनः॑ ।।",

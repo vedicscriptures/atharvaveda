@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 12,
+        "sukta": 3,
+        "mantra": 52,
+        "printed_number": 52
+    },
     "number": 52,
     "printed_number": 52,
     "text": "यद॒क्षेषु॒ वदा॒ यत्समि॑त्यां॒ यद्वा॒ वदा॒ अनृ॑तं वित्तका॒म्या।\nस॑मा॒नं तन्तु॑म॒भि स॒म्वसा॑नौ॒ तस्मि॒न्त्सर्वं॒ शम॑लं सादयाथः ।।",

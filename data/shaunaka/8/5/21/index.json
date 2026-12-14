@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 8,
+        "sukta": 5,
+        "mantra": 21,
+        "printed_number": 21
+    },
     "number": 21,
     "printed_number": 21,
     "text": "अ॒स्मिन्निन्द्रो॒ नि द॑धातु नृ॒म्णमि॒मं दे॑वासो अभि॒संवि॑शध्वम्।\nदी॑र्घायु॒त्वाय॑ श॒तशा॑रदा॒यायु॑ष्मान्ज॒रद॑ष्टि॒र्यथास॑त् ।।",

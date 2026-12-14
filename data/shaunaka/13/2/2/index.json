@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 13,
+        "sukta": 2,
+        "mantra": 2,
+        "printed_number": 2
+    },
     "number": 2,
     "printed_number": 2,
     "text": "दि॒शां प्र॒ज्ञानां॑ स्व॒रय॑न्तम॒र्चिषा॑ सुप॒क्षमा॒शुं प॒तय॑न्तमर्ण॒वे।\nस्तवा॑म॒ सूर्यं॒ भुव॑नस्य गो॒पां यो र॒श्मिभि॒र्दिश॑ आ॒भाति॒ सर्वाः॑ ।।",

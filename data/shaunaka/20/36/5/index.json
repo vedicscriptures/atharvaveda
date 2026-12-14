@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 20,
+        "sukta": 36,
+        "mantra": 5,
+        "printed_number": 5
+    },
     "number": 5,
     "printed_number": 5,
     "text": "तं पृ॒छन्ती॒ वज्र॑हस्तं रथे॒ष्ठामिन्द्रं॒ वेपी॒ वक्व॑री॒ यस्य॒ नू गीः।\nतु॑विग्रा॒भं तु॑विकू॒र्मिं र॑भो॒दां गा॒तुमिषे॒ नक्ष॑ते॒ तुम्र॒मछ॑ ।।",

@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 3,
+        "sukta": 18,
+        "mantra": 4,
+        "printed_number": 4
+    },
     "number": 4,
     "printed_number": 4,
     "text": "उत्त॑रा॒हमु॑त्तर॒ उत्त॒रेदुत्त॑राभ्यः।\nअ॒धः स॒पत्नी॒ या ममाध॑रा॒ साध॑राभ्यः ।।",

@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 11,
+        "sukta": 1,
+        "mantra": 37,
+        "printed_number": null
+    },
     "number": 37,
     "printed_number": null,
     "text": "येन॑ दे॒वा ज्योति॑षा॒ द्यामु॒दाय॑न्ब्रह्मौद॒नं प॒क्त्वा सु॑कृ॒तस्य॑ लो॒कम्।\nतेन॑ गेष्म सुकृ॒तस्य॑ लो॒कं स्व॑रा॒रोह॑न्तो अ॒भि नाक॑मुत्त॒मम् ।।",

@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 11,
+        "sukta": 10,
+        "mantra": 25,
+        "printed_number": null
+    },
     "number": 25,
     "printed_number": null,
     "text": "स॒हस्र॑कुणपा शेतामामि॒त्री सेना॑ सम॒रे व॒धाना॑म्।\nविवि॑द्धा कक॒जाकृ॑ता ।।",

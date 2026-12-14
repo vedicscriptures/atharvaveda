@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 19,
+        "sukta": 32,
+        "mantra": 2,
+        "printed_number": 2
+    },
     "number": 2,
     "printed_number": 2,
     "text": "नास्य॒ केशा॒न्प्र व॑पन्ति॒ नोर॑सि ताड॒मा घ्न॑ते।\nयस्मा॑ अछिन्नप॒र्णेन॑ द॒र्भेन॒ शर्म॒ यछ॑ति ।।",

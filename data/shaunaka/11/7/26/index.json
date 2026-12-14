@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 11,
+        "sukta": 7,
+        "mantra": 26,
+        "printed_number": null
+    },
     "number": 26,
     "printed_number": null,
     "text": "आ॑न॒न्दा मोदाः॑ प्र॒मुदो॑ ऽभिमोद॒मुद॑श्च॒ ये।\nउच्छि॑ष्टाज्जज्ञिरे॒ सर्वे॑ दि॒वि दे॒वा दि॑वि॒श्रितः॑ ।।",

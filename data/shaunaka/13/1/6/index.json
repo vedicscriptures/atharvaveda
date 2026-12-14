@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 13,
+        "sukta": 1,
+        "mantra": 6,
+        "printed_number": 6
+    },
     "number": 6,
     "printed_number": 6,
     "text": "रोहि॑तो॒ द्यावा॑पृथि॒वी ज॑जान॒ तत्र॒ तन्तुं॑ परमे॒ष्ठी त॑तान।\nतत्र॑ शिश्रिये॒ ऽज एक॑पा॒दो ऽदृं॑ह॒द्द्यावा॑पृथि॒वी बले॑न ।।",

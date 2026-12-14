@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 8,
+        "sukta": 4,
+        "mantra": 2,
+        "printed_number": 2
+    },
     "number": 2,
     "printed_number": 2,
     "text": "इन्द्रा॑सोमा॒ सम॒घशं॑सम॒भ्य॒घं तपु॑र्ययस्तु च॒रुर॑ग्नि॒माँ इ॑व।\nब्र॑ह्म॒द्विषे॑ क्र॒व्यादे॑ घो॒रच॑क्षसे॒ द्वेषो॑ धत्तमनवा॒यं कि॑मीदिने ।।",

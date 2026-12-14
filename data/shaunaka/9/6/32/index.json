@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 9,
+        "sukta": 6,
+        "mantra": 32,
+        "printed_number": 32
+    },
     "number": 32,
     "printed_number": 32,
     "text": "पय॑श्च॒ वा ए॒ष रसं॑ च गृ॒हाणा॑मश्नाति॒ यः पूर्वो ऽति॑थेर॒श्नाति॑ ।।",

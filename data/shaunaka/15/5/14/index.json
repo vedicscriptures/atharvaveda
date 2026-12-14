@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 15,
+        "sukta": 5,
+        "mantra": 14,
+        "printed_number": 14
+    },
     "number": 14,
     "printed_number": 14,
     "text": "तस्मै॒ सर्वे॑भ्यो अन्तर्दे॒शेभ्य॒ ईशा॑नमिष्वा॒सम॑नुष्ठा॒तार॑मकुर्वन् ।।",

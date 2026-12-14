@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 12,
+        "sukta": 5,
+        "mantra": 20,
+        "printed_number": 20
+    },
     "number": 20,
     "printed_number": 20,
     "text": "क्षु॒रप॑वि॒रीक्ष॑माणा॒ वाश्य॑माना॒भि स्पू॑र्जति ।।",

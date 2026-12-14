@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 19,
+        "sukta": 53,
+        "mantra": 2,
+        "printed_number": 2
+    },
     "number": 2,
     "printed_number": 2,
     "text": "स॒प्त च॒क्रान्व॑हति का॒ल ए॒ष स॒प्तास्य॒ नाभी॑र॒मृतं॒ न्वक्षः॑।\nस इ॒मा विश्वा॒ भुव॑नान्यञ्जत्का॒लः स ई॑यते प्रथ॒मो नु दे॒वः ।।",

@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 4,
+        "sukta": 24,
+        "mantra": 6,
+        "printed_number": 6
+    },
     "number": 6,
     "printed_number": 6,
     "text": "यः प्र॑थ॒मः क॑र्म॒कृत्या॑य ज॒ज्ञे यस्य॑ वी॒र्य॑म्प्रथ॒मस्यानु॑बुद्धम्।\nयेनोद्य॑तो॒ वज्रो॒ ऽभ्याय॒ताहिं॒ स नो॑ मुञ्च॒न्त्वंह॑सः ।।",

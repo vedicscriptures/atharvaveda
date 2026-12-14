@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 5,
+        "sukta": 19,
+        "mantra": 2,
+        "printed_number": 2
+    },
     "number": 2,
     "printed_number": 2,
     "text": "ये बृ॒हत्सा॑मानमाङ्गिर॒समार्प॑यन्ब्राह्म॒णं जनाः॑।\nपेत्व॒स्तेषा॑मुभ॒याद॒मवि॑स्तो॒कान्या॑वयत् ।।",

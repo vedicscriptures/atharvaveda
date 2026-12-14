@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 20,
+        "sukta": 56,
+        "mantra": 4,
+        "printed_number": 4
+    },
     "number": 4,
     "printed_number": 4,
     "text": "मदे॑मदे॒ हि नो॑ द॒दिर्यू॒था गवा॑मृजु॒क्रतुः॑।\nसं गृ॑भाय पु॒रु श॒तोभ॑याह॒स्त्या वसु॑ शिशी॒हि रा॒य आ भ॑र ।।",

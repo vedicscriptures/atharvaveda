@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 13,
+        "sukta": 2,
+        "mantra": 36,
+        "printed_number": 36
+    },
     "number": 36,
     "printed_number": 36,
     "text": "उ॒च्चा पत॑न्तमरु॒णं सु॑प॒र्णं मध्ये॑ दि॒वस्त॒रणिं॒ भ्राज॑मानम्।\nपश्य॑म त्वा सवि॒तारं॒ यमा॒हुरज॑स्रं॒ ज्योति॒र्यद॑विन्द॒दत्त्रिः॑ ।।",

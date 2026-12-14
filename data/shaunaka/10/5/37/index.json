@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 10,
+        "sukta": 5,
+        "mantra": 37,
+        "printed_number": 37
+    },
     "number": 37,
     "printed_number": 37,
     "text": "सूर्य॑स्या॒वृत॑म॒न्वाव॑र्ते॒ दक्षि॑णा॒मन्वा॒वृत॑म्।\nसा मे॒ द्रवि॑णं यछतु॒ सा मे॑ ब्राह्मणवर्च॒सम् ।।",

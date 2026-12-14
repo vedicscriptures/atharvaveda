@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 8,
+        "sukta": 7,
+        "mantra": 21,
+        "printed_number": 21
+    },
     "number": 21,
     "printed_number": 21,
     "text": "उज्जि॑हीध्वे स्त॒नय॑त्यभि॒क्रन्द॑त्योषधीः।\nय॒दा वः॑ पृश्निमातरः प॒र्जन्यो॒ रेत॒साव॑ति ।।",

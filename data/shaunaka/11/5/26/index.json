@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 11,
+        "sukta": 5,
+        "mantra": 26,
+        "printed_number": null
+    },
     "number": 26,
     "printed_number": null,
     "text": "तानि॒ कल्प॑न्ब्रह्मचा॒री स॑लि॒लस्य॑ पृ॒ष्ठे तपो॑ ऽतिष्ठत्त॒प्यमा॑नः समु॒द्रे।\nस स्ना॒तो ब॒भ्रुः पि॑ङ्ग॒लः पृ॑थि॒व्यां ब॒हु रो॑चते ।।",

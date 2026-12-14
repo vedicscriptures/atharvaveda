@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 11,
+        "sukta": 2,
+        "mantra": 4,
+        "printed_number": null
+    },
     "number": 4,
     "printed_number": null,
     "text": "पु॒रस्ता॑त्ते॒ नमः॑ कृण्म उत्त॒राद॑ध॒रादु॒त।\nअ॑भीव॒र्गाद्दि॒वस्पर्य॒न्तरि॑क्षाय ते॒ नमः॑ ।।",

@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 20,
+        "sukta": 137,
+        "mantra": 4,
+        "printed_number": 4
+    },
     "number": 4,
     "printed_number": 4,
     "text": "सु॒तासो॒ मधु॑मत्तमाः॒ सोमा॒ इन्द्रा॑य म॒न्दिनः॑।\nप॒वित्र॑वन्तो अक्षरन्दे॒वान्ग॑छन्तु वो॒ मदाः॑ ।।",

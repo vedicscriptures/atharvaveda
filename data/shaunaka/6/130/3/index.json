@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 6,
+        "sukta": 130,
+        "mantra": 3,
+        "printed_number": 3
+    },
     "number": 3,
     "printed_number": 3,
     "text": "यथा॒ मम॒ स्मरा॑द॒सौ नामुष्या॒हं क॒दा च॒न।\nदेवाः॒ प्र हि॑णुत स्म॒रम॒सौ मामनु॑ शोचतु ।।",

@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 12,
+        "sukta": 2,
+        "mantra": 43,
+        "printed_number": 43
+    },
     "number": 43,
     "printed_number": 43,
     "text": "इ॒मं क्र॒व्यादा वि॑वेशा॒यं क्र॒व्याद॒मन्व॑गात्।\nव्या॒ग्रौ कृ॒त्वा ना॑ना॒नं तं ह॑रामि शिवाप॒रम् ।।",

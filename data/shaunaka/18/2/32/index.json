@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 18,
+        "sukta": 2,
+        "mantra": 32,
+        "printed_number": 32
+    },
     "number": 32,
     "printed_number": 32,
     "text": "य॒मः परो ऽव॑रो॒ विव॑स्वा॒न्ततः॒ परं॒ नाति॑ पश्यामि॒ किं च॒न।\nय॒मे अ॑ध्व॒रो अधि॑ मे॒ निवि॑ष्टो॒ भुवो॒ विव॑स्वान॒न्वात॑तान ।।",

@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 12,
+        "sukta": 2,
+        "mantra": 6,
+        "printed_number": 6
+    },
     "number": 6,
     "printed_number": 6,
     "text": "पुन॑स्त्वादि॒त्या रु॒द्रा वस॑वः॒ पुन॑र्ब्र॒ह्मा वसु॑नीतिरग्ने।\nपुन॑स्त्वा॒ ब्रह्म॑ण॒स्पति॒राधा॑द्दीर्घायु॒त्वाय॑ श॒तशा॑रदाय ।।",

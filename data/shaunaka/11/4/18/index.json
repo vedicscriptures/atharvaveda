@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 11,
+        "sukta": 4,
+        "mantra": 18,
+        "printed_number": null
+    },
     "number": 18,
     "printed_number": null,
     "text": "यस्ते॑ प्राणे॒दं वे॑द॒ यस्मिं॑श्चासि॒ प्रति॑ष्ठितः।\nसर्वे॒ तस्मै॑ ब॒लिं ह॑रान॒मुष्मिं॑ल्लो॒क उ॑त्त॒मे ।।",

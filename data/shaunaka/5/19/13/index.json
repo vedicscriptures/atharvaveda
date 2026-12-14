@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 5,
+        "sukta": 19,
+        "mantra": 13,
+        "printed_number": 13
+    },
     "number": 13,
     "printed_number": 13,
     "text": "अश्रू॑णि॒ कृप॑मानस्य॒ यानि॑ जी॒तस्य॑ वावृ॒तुः।\nतं वै ब्र॑ह्मज्य ते दे॒वा अ॒पां भा॒गम॑धारयन् ।।",

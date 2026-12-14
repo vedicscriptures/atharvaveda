@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 4,
+        "sukta": 19,
+        "mantra": 7,
+        "printed_number": 7
+    },
     "number": 7,
     "printed_number": 7,
     "text": "प्र॒त्यङ्हि सं॑ब॒भूवि॑थ प्रती॒चीन॑पल॒स्त्वम्।\nसर्वा॒न्मच्छ॒पथा॒मधि॒ वरी॑यो यावया व॒धम् ।।",

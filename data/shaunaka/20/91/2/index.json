@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 20,
+        "sukta": 91,
+        "mantra": 2,
+        "printed_number": 2
+    },
     "number": 2,
     "printed_number": 2,
     "text": "ऋ॒तं शंस॑न्त ऋ॒जु दीध्या॑ना दि॒वस्पु॒त्रासो॒ असु॑रस्य वी॒राः।\nविप्रं॑ प॒दमङ्गि॑रसो॒ दधा॑ना य॒ज्ञस्य॒ धाम॑ प्रथ॒मं म॑नन्त ।।",

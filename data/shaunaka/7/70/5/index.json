@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 7,
+        "sukta": 70,
+        "mantra": 5,
+        "printed_number": 5
+    },
     "number": 5,
     "printed_number": 5,
     "text": "अपि॑ नह्यामि ते बा॒हू अपि॑ नह्याम्या॒स्य॑म्।\nअ॒ग्नेर्घो॒रस्य॑ म॒न्युना॒ तेन॑ ऽवधिषं ह॒विः ।।",

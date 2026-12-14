@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 20,
+        "sukta": 34,
+        "mantra": 17,
+        "printed_number": 17
+    },
     "number": 17,
     "printed_number": 17,
     "text": "यः सोम॑कामो॒ हर्य॑श्वः सू॒रिर्यस्मा॒द्रेज॑न्ते॒ भुव॑नानि॒ विश्वा॑।\nयो ज॒घान॒ शम्ब॑रं॒ यश्च॒ शुष्णं॒ य ए॑कवी॒रः स ज॑नास॒ इन्द्रः॑ ।।",

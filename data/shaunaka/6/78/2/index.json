@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 6,
+        "sukta": 78,
+        "mantra": 2,
+        "printed_number": 2
+    },
     "number": 2,
     "printed_number": 2,
     "text": "अ॒भि व॑र्धतां॒ पय॑साभि रा॒ष्ट्रेण॑ वर्धताम्।\nर॒य्या स॒हस्र॑वर्चसे॒मौ स्ता॒मनु॑पक्षितौ ।।",

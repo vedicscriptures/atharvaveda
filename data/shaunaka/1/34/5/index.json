@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 1,
+        "sukta": 34,
+        "mantra": 5,
+        "printed_number": 5
+    },
     "number": 5,
     "printed_number": 5,
     "text": "परि॑ त्वा परित॒त्नुने॒क्षुणा॑गा॒मवि॑द्विषे।\nयथा॒ मां क॒मिन्यसो॒ यथा॒ मन्नाप॑गा॒ असः॑ ।।",

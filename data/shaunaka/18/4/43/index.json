@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 18,
+        "sukta": 4,
+        "mantra": 43,
+        "printed_number": 43
+    },
     "number": 43,
     "printed_number": 43,
     "text": "यास्ते॑ धा॒ना अ॑नुकि॒रामि॑ ति॒लमि॑श्राः स्व॒धाव॑तीः।\nतास्ते॑ सन्तू॒द्भ्वीः प्र॒भ्वीस्तास्ते॑ य॒मो राजानु॑ मन्यताम् ।।",

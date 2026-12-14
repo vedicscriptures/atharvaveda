@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 6,
+        "sukta": 63,
+        "mantra": 1,
+        "printed_number": 1
+    },
     "number": 1,
     "printed_number": 1,
     "text": "यत्ते॑ दे॒वी निरृ॑तिराब॒बन्ध॒ दाम॑ ग्री॒वास्व॑विमो॒क्यं यत्।\nतत्ते॒ वि ष्या॒म्यायु॑षे॒ वर्च॑से॒ बला॑यादोम॒दमन्न॑मद्धि॒ प्रसू॑तः ।।",

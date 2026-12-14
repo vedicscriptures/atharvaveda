@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 15,
+        "sukta": 15,
+        "mantra": 9,
+        "printed_number": 9
+    },
     "number": 9,
     "printed_number": 9,
     "text": "तस्य॒ व्रात्य॑स्य।\nयो ऽस्य॑ सप्त॒मः प्रा॒णो ऽप॑रिमितो॒ नाम॒ ता प्र॒जाः ।।",

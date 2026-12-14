@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 20,
+        "sukta": 128,
+        "mantra": 4,
+        "printed_number": 4
+    },
     "number": 4,
     "printed_number": 4,
     "text": "यश्च॑ प॒णि रघु॑जि॒ष्ठ्यो यश्च॑ दे॒वाँ अदा॑शुरिः।\nधीरा॑णां॒ शश्व॑ताम॒हं तद॑पा॒गिति॑ शुश्रुम ।।",

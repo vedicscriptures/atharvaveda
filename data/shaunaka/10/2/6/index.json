@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 10,
+        "sukta": 2,
+        "mantra": 6,
+        "printed_number": 6
+    },
     "number": 6,
     "printed_number": 6,
     "text": "कः स॒प्त खानि॒ वि त॑तर्द शी॒र्षणि॒ कर्णा॑वि॒मौ नासि॑के॒ चक्ष॑णी॒ मुख॑म्।\nयेषां॑ पुरु॒त्रा वि॑ज॒यस्य॑ म॒ह्ननि॒ चतु॑ष्पादो द्वि॒पदो॑ यन्ति॒ याम॑म् ।।",

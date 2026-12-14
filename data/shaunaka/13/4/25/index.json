@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 13,
+        "sukta": 4,
+        "mantra": 25,
+        "printed_number": 25
+    },
     "number": 25,
     "printed_number": 25,
     "text": "स ए॒व मृ॒त्युः सो॑३ ऽमृतं॒ सो॑३ ऽभ्व॑१ं॒ स रक्षः॑ ।।",

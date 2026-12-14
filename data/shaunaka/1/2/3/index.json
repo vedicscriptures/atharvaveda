@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 1,
+        "sukta": 2,
+        "mantra": 3,
+        "printed_number": 3
+    },
     "number": 3,
     "printed_number": 3,
     "text": "वृ॒क्षं यद्गावः॑ परिषस्वजा॒ना अ॑नुस्पु॒रं श॒रं अर्च॑न्त्यृ॒भुम्।\nशरु॑म॒स्मद्या॑वय दि॒द्युमि॑न्द्र ।।",

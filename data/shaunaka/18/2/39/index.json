@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 18,
+        "sukta": 2,
+        "mantra": 39,
+        "printed_number": 39
+    },
     "number": 39,
     "printed_number": 39,
     "text": "प्रेमां मात्रां॑ मिमीमहे॒ यथाप॑रं॒ न मासा॑तै।\nश॒ते श॒रत्सु॑ नो पु॒रा ।।",

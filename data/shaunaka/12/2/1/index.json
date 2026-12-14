@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 12,
+        "sukta": 2,
+        "mantra": 1,
+        "printed_number": 1
+    },
     "number": 1,
     "printed_number": 1,
     "text": "न॒डमा रो॑ह॒ न ते॒ अत्र॑ लो॒क इ॒दं सीसं॑ भाग॒धेयं॑ त॒ एहि॑।\nयो गोषु॒ यक्ष्मः॒ पुरु॑षेषु॒ यक्ष्म॒स्तेन॒ त्वं सा॒कम॑ध॒राङ्परे॑हि ।।",

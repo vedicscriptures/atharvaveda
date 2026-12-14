@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 6,
+        "sukta": 14,
+        "mantra": 3,
+        "printed_number": 3
+    },
     "number": 3,
     "printed_number": 3,
     "text": "निर्बला॑से॒तः प्र प॑ताशु॒ङ्गः शि॑शु॒को य॑था।\nअथो॒ इत॑ इव हाय॒नो ऽप॑ द्रा॒ह्यवी॑रहा ।।",

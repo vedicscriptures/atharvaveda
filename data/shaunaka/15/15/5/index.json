@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 15,
+        "sukta": 15,
+        "mantra": 5,
+        "printed_number": 5
+    },
     "number": 5,
     "printed_number": 5,
     "text": "तस्य॒ व्रात्य॑स्य।\nयो ऽस्य॑ तृ॒तीयः॑ प्रा॒णो॑३ ऽभ्यू॑ढो॒ नामा॒सौ स च॒न्द्रमाः॑ ।।",

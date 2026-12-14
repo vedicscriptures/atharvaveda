@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 19,
+        "sukta": 34,
+        "mantra": 10,
+        "printed_number": 10
+    },
     "number": 10,
     "printed_number": 10,
     "text": "आश॑रीकं॒ विश॑रीकं ब॒लासं॑ पृष्ट्याम॒यम्।\nत॒क्मानं॑ वि॒श्वशा॑रदमर॒सां ज॑ङ्गि॒डस्क॑रत् ।।",

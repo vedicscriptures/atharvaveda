@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 2,
+        "sukta": 34,
+        "mantra": 2,
+        "printed_number": 2
+    },
     "number": 2,
     "printed_number": 2,
     "text": "प्र॑मु॒ञ्चन्तो॒ भुव॑नस्य॒ रेतो॑ गा॒तुं ध॑त्त॒ यज॑मानाय देवाः।\nउ॒पाकृ॑तं शशमा॒नं यदस्था॑त्प्रि॒यम्दे॒वाना॒मप्ये॑तु॒ पाथः॑ ।।",

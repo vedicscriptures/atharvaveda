@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 11,
+        "sukta": 2,
+        "mantra": 26,
+        "printed_number": null
+    },
     "number": 26,
     "printed_number": null,
     "text": "मा नो॑ रुद्र त॒क्मना॒ मा वि॒सेण॒ मा नः॒ सं स्रा॑ दि॒व्येना॒ग्निना॑।\nअ॒न्यत्रा॒स्मद्वि॒द्युतं॑ पातयै॒ताम् ।।",

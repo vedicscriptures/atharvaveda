@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 12,
+        "sukta": 5,
+        "mantra": 6,
+        "printed_number": 6
+    },
     "number": 6,
     "printed_number": 6,
     "text": "अप॑ क्रामति सू॒नृता॑ वी॒र्य॑१ं॒ पुन्या॑ ल॒क्ष्मीः ।।",

@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 10,
+        "sukta": 10,
+        "mantra": 13,
+        "printed_number": 13
+    },
     "number": 13,
     "printed_number": 13,
     "text": "सं हि सोमे॒नाग॑त॒ समु॒ सर्वे॑ण प॒द्वता॑।\nव॒शा स॑मु॒द्रमध्य॑ष्ठद्गन्ध॒र्वैः क॒लिभिः॑ स॒ह ।।",

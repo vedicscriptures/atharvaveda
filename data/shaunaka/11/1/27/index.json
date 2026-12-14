@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 11,
+        "sukta": 1,
+        "mantra": 27,
+        "printed_number": null
+    },
     "number": 27,
     "printed_number": null,
     "text": "शु॒द्धाः पू॒ता यो॒सितो॑ य॒ज्ञिया॑ इ॒मा ब्र॒ह्मणां॒ हस्ते॑षु प्रपृ॒थः सा॑दयामि।\nयत्का॑म इ॒दम॑भिषि॒ञ्चामि॑ वो॒ ऽहमिन्द्रो॑ म॒रुत्वा॒न्त्स द॑दाति॒दम्मे॑ ।।",

@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 6,
+        "sukta": 91,
+        "mantra": 2,
+        "printed_number": 2
+    },
     "number": 2,
     "printed_number": 2,
     "text": "न्य॑१ग्वातो॑ वाति॒ न्य॑क्तपति॒ सूर्यः॑।\nनी॒चीन॑म॒घ्न्या दु॑हे॒ न्य॑ग्भवतु ते॒ रपः॑ ।।",

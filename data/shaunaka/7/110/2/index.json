@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 7,
+        "sukta": 110,
+        "mantra": 2,
+        "printed_number": 2
+    },
     "number": 2,
     "printed_number": 2,
     "text": "याभ्या॒मज॑य॒न्त्स्व॑१रग्र॑ ए॒व यावा॑त॒स्थतु॒र्भुव॑नानि॒ विश्वा॑।\nप्र च॑र्ष॒णीवृष॑णा॒ वज्र॑बाहू अ॒ग्निमिन्द्र॑म्वृत्र॒हणा॑ हुवे॒ ऽहम् ।।",

@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 3,
+        "sukta": 5,
+        "mantra": 3,
+        "printed_number": 3
+    },
     "number": 3,
     "printed_number": 3,
     "text": "यं नि॑द॒धुर्वन॒स्पतौ॒ गुह्यं॑ दे॒वाः प्रि॒यं म॒णिम्।\nतम॒स्मभ्यं॑ स॒हायु॑षा दे॒वा द॑दतु॒ भर्त॑वे ।।",

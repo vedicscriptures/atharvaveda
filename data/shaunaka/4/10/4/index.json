@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 4,
+        "sukta": 10,
+        "mantra": 4,
+        "printed_number": 4
+    },
     "number": 4,
     "printed_number": 4,
     "text": "दि॒वि जा॒तः स॑मुद्र॒जः सि॑न्धु॒तस्पर्याभृ॑तः।\nस नो॑ हिरण्य॒जाः श॒ङ्ख आ॑युष्प्र॒तर॑णो म॒णिः ।।",

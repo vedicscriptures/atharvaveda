@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 12,
+        "sukta": 2,
+        "mantra": 11,
+        "printed_number": 11
+    },
     "number": 11,
     "printed_number": 11,
     "text": "समि॑न्धते॒ संक॑सुकं स्व॒स्तये॑ शु॒द्धा भव॑न्तः॒ शुच॑यः पाव॒काः।\nजहा॑ति रि॒प्रमत्येन॑ एति॒ समि॑द्धो अ॒ग्निः सु॒पुना॑ पुनाति ।।",

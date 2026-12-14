@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 20,
+        "sukta": 61,
+        "mantra": 1,
+        "printed_number": 1
+    },
     "number": 1,
     "printed_number": 1,
     "text": "तं ते॒ मदं॑ गृणीमसि॒ वृष॑णं पृ॒त्सु सा॑स॒हिम्।\nउ॑ लोककृ॒त्नुम॑द्रिवो हरि॒श्रिय॑म् ।।",

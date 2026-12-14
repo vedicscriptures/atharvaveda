@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 18,
+        "sukta": 1,
+        "mantra": 33,
+        "printed_number": 33
+    },
     "number": 33,
     "printed_number": 33,
     "text": "किं स्वि॑न्नो॒ राजा॑ जगृहे॒ कद॒स्याति॑ व्र॒तं च॑कृमा॒ को वि वे॑द।\nमि॒त्रस्चि॒द्धि ष्मा॑ जुहुरा॒णो दे॒वां छ्लोको॒ न या॒तामपि॒ वाजो॒ अस्ति॑ ।।",

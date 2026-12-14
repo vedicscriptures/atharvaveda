@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 2,
+        "sukta": 12,
+        "mantra": 8,
+        "printed_number": 8
+    },
     "number": 8,
     "printed_number": 8,
     "text": "आ द॑धामि ते प॒दं समि॑द्धे जा॒तवे॑दसि।\nअ॒ग्निः शरी॑रं वेवे॒ष्ट्वसुं॒ वागपि॑ गछतु ।।",

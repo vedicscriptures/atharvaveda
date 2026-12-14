@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 4,
+        "sukta": 37,
+        "mantra": 2,
+        "printed_number": 2
+    },
     "number": 2,
     "printed_number": 2,
     "text": "त्वया॑ व॒यम॑प्स॒रसो॑ गन्ध॒र्वांस्चा॑तयामहे।\nअज॑शृ॒ङ्ग्यज॒ रक्षः॒ सर्वा॑न्ग॒न्धेन॑ नाशय ।।",

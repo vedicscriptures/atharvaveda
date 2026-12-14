@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 8,
+        "sukta": 7,
+        "mantra": 27,
+        "printed_number": 27
+    },
     "number": 27,
     "printed_number": 27,
     "text": "पुष्प॑वतीह्प्र॒सूम॑तीः प॒लिनी॑रप॒ला उ॒त।\nसं॑मा॒तर॑ इव दुह्राम॒स्मा अ॑रि॒ष्टता॑तये ।।",

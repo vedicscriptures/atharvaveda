@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 12,
+        "sukta": 2,
+        "mantra": 37,
+        "printed_number": 37
+    },
     "number": 37,
     "printed_number": 37,
     "text": "अ॑यज्ञि॒यो ह॒तव॑र्चा भवति॒ नैने॑न ह॒विरत्त॑वे।\nछि॒नत्ति॑ कृ॒ष्या गोर्धना॒द्यं क्र॒व्याद॑नु॒वर्त॑ते ।।",

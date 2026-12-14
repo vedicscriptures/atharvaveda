@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 12,
+        "sukta": 2,
+        "mantra": 48,
+        "printed_number": 48
+    },
     "number": 48,
     "printed_number": 48,
     "text": "अ॑न॒ड्वाहं॑ प्ल॒वम॒न्वार॑भध्वं॒ स वो॒ निर्व॑क्षद्दुरि॒ताद॑व॒द्यात्।\nआ रो॑हत सवि॒तुर्नाव॑मे॒तां ष॒ड्भिरु॒र्वीभि॒रम॑तिं तरेम ।।",

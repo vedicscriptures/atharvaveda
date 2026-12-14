@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 7,
+        "sukta": 42,
+        "mantra": 2,
+        "printed_number": 2
+    },
     "number": 2,
     "printed_number": 2,
     "text": "सोमा॑रुद्रा यु॒वमे॒तान्य॒स्मद्विश्वा॑ त॒नूषु॑ भेष॒जानि॑ धत्तम्।\nअव॑ स्यतं मु॒ञ्चतं॒ यन्नो॒ अस॑त्त॒नूषु॑ ब॒द्धं कृ॒तमेनो॑ अ॒स्मत् ।।",

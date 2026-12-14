@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 19,
+        "sukta": 31,
+        "mantra": 12,
+        "printed_number": 12
+    },
     "number": 12,
     "printed_number": 12,
     "text": "ग्रा॑म॒णीर॑सि ग्राम॒णीरु॒त्थाय॑ अ॒भिषि॑क्तो॒ ऽभि मा॑ सिञ्च॒ वर्च॑सा।\nतेजो॑ ऽसि॒ तेजो॒ मयि॑ धार॒याधि॑ र॒यिर॑सि र॒यिं मे॑ धेहि ।।",

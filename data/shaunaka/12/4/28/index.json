@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 12,
+        "sukta": 4,
+        "mantra": 28,
+        "printed_number": 28
+    },
     "number": 28,
     "printed_number": 28,
     "text": "यो अ॑स्या॒ ऋच॑ उप॒श्रुत्याथ॒ गोष्वची॑चरत्।\nआयु॑श्च॒ तस्य॒ भूतिं॑ च दे॒वा वृ॑श्चन्ति हीडि॒ताः ।।",

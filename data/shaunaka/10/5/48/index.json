@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 10,
+        "sukta": 5,
+        "mantra": 48,
+        "printed_number": 48
+    },
     "number": 48,
     "printed_number": 48,
     "text": "यद॑ग्ने अ॒द्य मि॑थु॒ना शप॑तो॒ यद्वा॒चस्तृ॒ष्टं ज॒नय॑न्त रे॒भाः।\nम॒न्योर्मन॑सः शर॒व्या॑३ जाय॑ते॒ या तया॑ विध्य॒ हृद॑ये यातु॒धाना॑न् ।।",

@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 18,
+        "sukta": 2,
+        "mantra": 48,
+        "printed_number": 48
+    },
     "number": 48,
     "printed_number": 48,
     "text": "उ॑द॒न्वती॒ द्यौर॑व॒मा पी॒लुम॒तीति॑ मध्य॒मा।\nतृ॒तीया॑ ह प्र॒द्यौरिति॒ यस्यां॑ पि॒तर॒ आस॑ते ।।",

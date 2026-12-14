@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 11,
+        "sukta": 4,
+        "mantra": 10,
+        "printed_number": null
+    },
     "number": 10,
     "printed_number": null,
     "text": "प्रा॒णः प्र॒जा अनु॑ वस्ते पि॒ता पु॒त्रमि॑व प्रि॒यम्।\nप्रा॒णो ह॒ सर्व॑स्येश्व॒रो यच्च॑ प्रा॒णति॒ यच्च॒ न ।।",

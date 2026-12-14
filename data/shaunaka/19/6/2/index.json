@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 19,
+        "sukta": 6,
+        "mantra": 2,
+        "printed_number": 2
+    },
     "number": 2,
     "printed_number": 2,
     "text": "त्रि॒भिः प॒द्भिर्द्याम॑रोह॒त्पाद॑स्ये॒हाभ॑व॒त्पुनः॑।\nतथा॒ व्य॑क्राम॒द्विष्व॑ङशनानश॒ने अनु॑ ।।",

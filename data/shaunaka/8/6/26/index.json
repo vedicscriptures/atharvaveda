@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 8,
+        "sukta": 6,
+        "mantra": 26,
+        "printed_number": 26
+    },
     "number": 26,
     "printed_number": 26,
     "text": "अ॑प्र॒जास्त्वं॒ मार्त॑वत्स॒माद्रोद॑म॒घमा॑व॒यम्।\nवृ॒क्षादि॑व॒ स्रज॑म्कृ॒त्वाप्रि॑ये॒ प्रति॑ मुञ्च॒ तत् ।।",

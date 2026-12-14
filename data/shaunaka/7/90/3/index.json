@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 7,
+        "sukta": 90,
+        "mantra": 3,
+        "printed_number": 3
+    },
     "number": 3,
     "printed_number": 3,
     "text": "यथा॒ शेपो॑ अ॒पाया॑तै स्त्री॒षु चास॒दना॑वयाः।\nअ॑व॒स्थस्य॑ क्न॒दीव॑तः शाङ्कु॒रस्य॑ नितो॒दिनः॑।\nयदात॑त॒मव॒ तत्त॑नु॒ यदुत्त॑तं॒ नि तत्त॑नु ।।",

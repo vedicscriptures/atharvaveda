@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 15,
+        "sukta": 7,
+        "mantra": 2,
+        "printed_number": 2
+    },
     "number": 2,
     "printed_number": 2,
     "text": "तं प्र॒जाप॑तिश्च परमे॒ष्ठी च॑ पि॒ता च॑ पिताम॒हश्चाप॑श्च श्र॒द्धा च॑ व॒र्षं भू॒त्वानु॒व्य॑वर्तयन्त ।।",

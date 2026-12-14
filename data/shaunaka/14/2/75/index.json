@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 14,
+        "sukta": 2,
+        "mantra": 75,
+        "printed_number": 75
+    },
     "number": 75,
     "printed_number": 75,
     "text": "प्र बु॑ध्यस्व सु॒बुधा॒ बुध्य॑माना दीर्घायु॒त्वाय॑ श॒तशा॑रदाय।\nगृ॒हान्ग॑छ गृ॒हप॑त्नी॒ यथासो॑ दी॒र्घं त॒ आयुः॑ सवि॒ता कृ॑णोतु ।।",

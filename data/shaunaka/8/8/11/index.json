@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 8,
+        "sukta": 8,
+        "mantra": 11,
+        "printed_number": 11
+    },
     "number": 11,
     "printed_number": 11,
     "text": "नय॑ता॒मून्मृ॑त्युदूता॒ यम॑दूता॒ अपो॑म्भत।\nप॑रःसह॒स्रा ह॑न्यन्तां तृ॒णेद्वे॑नान्म॒त्यं॑ भ॒वस्य॑ ।।",

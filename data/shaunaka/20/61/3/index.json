@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 20,
+        "sukta": 61,
+        "mantra": 3,
+        "printed_number": 3
+    },
     "number": 3,
     "printed_number": 3,
     "text": "तद॒द्या चि॑त्त उ॒क्थिनो ऽनु॑ ष्टुवन्ति पू॒र्वथा॑।\nवृष॑पत्नीर॒पो ज॑या दि॒वेदि॑वे ।।",

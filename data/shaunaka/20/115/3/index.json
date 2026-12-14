@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 20,
+        "sukta": 115,
+        "mantra": 3,
+        "printed_number": 3
+    },
     "number": 3,
     "printed_number": 3,
     "text": "ये त्वामि॑न्द्र॒ न तु॑ष्टु॒वुरृष॑यो॒ ये च॑ तुष्टु॒वुः।\nममेद्व॑र्धस्व॒ सुष्टु॑तः ।।",

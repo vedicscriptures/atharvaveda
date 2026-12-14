@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 6,
+        "sukta": 49,
+        "mantra": 2,
+        "printed_number": 2
+    },
     "number": 2,
     "printed_number": 2,
     "text": "मे॒ष इ॑व॒ वै सं च॒ वि चो॒र्व॑च्यसे॒ यदु॑त्तर॒द्रावुप॑रश्च॒ खाद॑तः।\nशी॒र्ष्णा शिरो ऽप्स॒साप्सो॑ अ॒र्दय॑न्नं॒शून्ब॑भस्ति॒ हरि॑तेभिरा॒सभिः॑ ।।",

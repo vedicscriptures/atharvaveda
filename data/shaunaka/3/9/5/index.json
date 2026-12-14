@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 3,
+        "sukta": 9,
+        "mantra": 5,
+        "printed_number": 5
+    },
     "number": 5,
     "printed_number": 5,
     "text": "दुष्ट्यै॒ हि त्वा॑ भ॒त्स्यामि॑ दूषयि॒ष्यामि॑ काब॒वम्।\nउदा॒शवो॒ रथा॑ इव श॒पथे॑भिः सरिष्यथ ।।",

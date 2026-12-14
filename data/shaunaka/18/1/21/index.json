@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 18,
+        "sukta": 1,
+        "mantra": 21,
+        "printed_number": 21
+    },
     "number": 21,
     "printed_number": 21,
     "text": "अध॒ त्यं द्र॒प्सं वि॒भ्वं॑ विचक्ष॒नं विराभ॑रदिषि॒रः श्ये॒नो अ॑ध्व॒रे।\nयदी॒ विशो॑ वृ॒णते॑ द॒स्ममार्या॑ अ॒ग्निं होता॑र॒मध॒ धीर॑जायत ।।",

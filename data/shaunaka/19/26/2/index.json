@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 19,
+        "sukta": 26,
+        "mantra": 2,
+        "printed_number": 2
+    },
     "number": 2,
     "printed_number": 2,
     "text": "यद्धिर॑ण्यं॒ सूर्ये॑ण सु॒वर्ण॑म्प्र॒जाव॑न्तो॒ मन॑वः॒ पूर्व॑ ईषि॒रे।\nतत्त्वा॑ च॒न्द्रं वर्च॑सा॒ सं सृ॑ज॒त्यायु॑ष्मान्भवति॒ यो बि॒भर्ति॑ ।।",

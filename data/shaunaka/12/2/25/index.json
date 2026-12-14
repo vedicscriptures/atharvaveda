@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 12,
+        "sukta": 2,
+        "mantra": 25,
+        "printed_number": 25
+    },
     "number": 25,
     "printed_number": 25,
     "text": "यथाहा॑न्यनुपू॒र्वं भ॑वन्ति॒ यथ॒ र्तव॑ ऋ॒तुभि॒र्यन्ति॑ सा॒कम्।\nयथा॑ न॒ पूर्व॒मप॑रो॒ जहा॑त्ये॒वा धा॑त॒रायूं॑षि कल्पयै॒षाम् ।।",

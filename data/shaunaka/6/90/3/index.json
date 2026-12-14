@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 6,
+        "sukta": 90,
+        "mantra": 3,
+        "printed_number": 3
+    },
     "number": 3,
     "printed_number": 3,
     "text": "नम॑स्ते रु॒द्रास्य॑ते॒ नमः॒ प्रति॑हितायै।\nनमो॑ विसृ॒ज्यमा॑नायै॒ नमो॒ निप॑तितायै ।।",

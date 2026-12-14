@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 20,
+        "sukta": 28,
+        "mantra": 3,
+        "printed_number": 3
+    },
     "number": 3,
     "printed_number": 3,
     "text": "इन्द्रे॑ण रोच॒ना दि॒वो दृ॒ल्हानि॑ दृंहि॒तानि॑ च।\nस्थि॒राणि॒ न प॑रा॒णुदे॑ ।।",

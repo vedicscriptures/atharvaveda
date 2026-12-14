@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 11,
+        "sukta": 7,
+        "mantra": 3,
+        "printed_number": null
+    },
     "number": 3,
     "printed_number": null,
     "text": "सन्नुच्छि॑ष्टे॒ असं॑श्च उ॒भौ मृ॒त्युर्वाजः॑ प्र॒जाप॑तिः।\nलै॒क्या उच्छि॑ष्ट॒ आय॑त्ता॒ व्रश्च॒ द्रश्चापि॒ श्रीर्मयि॑ ।।",

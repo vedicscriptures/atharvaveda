@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 11,
+        "sukta": 2,
+        "mantra": 17,
+        "printed_number": null
+    },
     "number": 17,
     "printed_number": null,
     "text": "स॑हस्रा॒क्षम॑तिप॒श्यं पु॒रस्ता॑द्रु॒द्रमस्य॑न्तं बहु॒धा वि॑प॒श्चित॑म्।\nमोपा॑राम जि॒ह्वयेय॑मानम् ।।",

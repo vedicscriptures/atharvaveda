@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 6,
+        "sukta": 66,
+        "mantra": 3,
+        "printed_number": 3
+    },
     "number": 3,
     "printed_number": 3,
     "text": "निर्ह॑स्ताः सन्तु॒ शत्र॒वो ऽङ्गै॑षां म्लापयामसि।\nअथै॑षामिन्द्र॒ वेदां॑सि शत॒शो वि भ॑जामहै ।।",

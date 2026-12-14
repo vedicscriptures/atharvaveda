@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 12,
+        "sukta": 2,
+        "mantra": 55,
+        "printed_number": 55
+    },
     "number": 55,
     "printed_number": 55,
     "text": "प्र॒त्यञ्च॑म॒र्कं प्र॑त्यर्पयि॒त्वा प्र॑वि॒द्वान्पन्थां॒ वि ह्या॑वि॒वेश॑।\nपरा॒मीषा॒मसू॑न्दि॒देश॑ दी॒र्घेणायु॑षा॒ समि॒मान्त्सृ॑जामि ।।",

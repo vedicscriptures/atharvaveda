@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 2,
+        "sukta": 30,
+        "mantra": 5,
+        "printed_number": 5
+    },
     "number": 5,
     "printed_number": 5,
     "text": "एयम॑ग॒न्पति॑कामा॒ जनि॑कामो॒ ऽहमाग॑मम्।\nअश्वः॒ कनि॑क्रद॒द्यथा॒ भगे॑ना॒हं स॒हाग॑मम् ।।",

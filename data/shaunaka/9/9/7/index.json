@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 9,
+        "sukta": 9,
+        "mantra": 7,
+        "printed_number": 7
+    },
     "number": 7,
     "printed_number": 7,
     "text": "अचि॑कित्वांस्चिकि॒तुष॑श्चि॒दत्र॑ क॒वीन्पृ॑छामि वि॒द्वनो॒ न वि॒द्वान्।\nवि यस्त॒स्तम्भ॒ षटि॒मा रजां॑स्य॒जस्य॑ रू॒पे किं अपि॑ स्वि॒देक॑म् ।।",

@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 8,
+        "sukta": 3,
+        "mantra": 25,
+        "printed_number": 25
+    },
     "number": 25,
     "printed_number": 25,
     "text": "ये ते॒ शृङ्गे॑ अ॒जरे॑ जातवेदस्ति॒ग्महे॑ती॒ ब्रह्म॑संशिते।\nताभ्यां॑ दु॒र्हार्द॑मभि॒दास॑न्तं किमी॒दिनं॑।\nप्र॒त्यञ्च॑म॒र्चिषा॑ जातवेदो॒ वि नि॑क्ष्व ।।",

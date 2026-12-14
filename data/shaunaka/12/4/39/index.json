@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 12,
+        "sukta": 4,
+        "mantra": 39,
+        "printed_number": 39
+    },
     "number": 39,
     "printed_number": 39,
     "text": "म॒हदे॒षाव॑ तपति॒ चर॑न्ती॒ गोषु॒ गौरपि॑।\nअथो॑ ह॒ गोप॑तये व॒शाद॑दुषे वि॒षं दु॑हे ।।",

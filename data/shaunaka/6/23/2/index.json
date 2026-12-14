@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 6,
+        "sukta": 23,
+        "mantra": 2,
+        "printed_number": 2
+    },
     "number": 2,
     "printed_number": 2,
     "text": "ओता॒ आपः॑ कर्म॒ण्या॑ मु॒ञ्चन्त्वि॒तः प्रणी॑तये।\nस॒द्यः कृ॑ण्व॒न्त्वेत॑वे ।।",

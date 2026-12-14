@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 14,
+        "sukta": 2,
+        "mantra": 73,
+        "printed_number": 73
+    },
     "number": 73,
     "printed_number": 73,
     "text": "ये पि॒तरो॑ वधूद॒र्शा इ॒मं व॑ह॒तुमाग॑मन्।\nते अ॒स्यै व॒ध्वै॒ संप॑त्न्यै प्र॒जाव॒च्छर्म॑ यछन्तु ।।",

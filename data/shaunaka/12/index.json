@@ -1,4 +1,9 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 12
+    },
     "number": 12,
     "sukta_count": 5,
     "mantra_count": 304

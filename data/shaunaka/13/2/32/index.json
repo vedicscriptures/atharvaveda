@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 13,
+        "sukta": 2,
+        "mantra": 32,
+        "printed_number": 32
+    },
     "number": 32,
     "printed_number": 32,
     "text": "चि॒त्राश्चि॑कि॒त्वान्म॑हि॒षः सु॑प॒र्ण आ॑रो॒चय॒न्रोद॑सी अ॒न्तरि॑क्षम्।\nअ॑होरा॒त्रे परि॒ सूर्यं॒ वसा॑ने॒ प्रास्य॒ विश्वा॑ तिरतो वी॒र्या॑णि ।।",

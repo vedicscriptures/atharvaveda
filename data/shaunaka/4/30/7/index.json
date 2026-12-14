@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 4,
+        "sukta": 30,
+        "mantra": 7,
+        "printed_number": 7
+    },
     "number": 7,
     "printed_number": 7,
     "text": "अ॒हं सु॑वे पि॒तर॑मस्य मू॒र्धन्मम॒ योनि॑र॒प्स्व॑१न्तः स॑मु॒द्रे।\nततो॒ वि ति॑ष्ठे॒ भुव॑नानि॒ विश्वो॒तामूं द्यां व॒र्ष्मणोप॑ स्पृशामि ।।",

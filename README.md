@@ -26,6 +26,8 @@ The [Kaggle dataset](https://www.kaggle.com/datasets/ptprashanttripathi/atharvav
 
 The Shaunaka edition lives under `data/shaunaka/`, with separate kanda and sukta metadata. Each mantra is stored at `data/shaunaka/<kanda>/<sukta>/<mantra>/index.json`.
 
+The `reference` identifies Atharvaveda, the Shaunaka recension and the kanda, sukta and mantra numbers applicable to the record.
+
 ## Source and license
 
 Every numbered mantra in this collection has an `iast` transliteration of its accented Sanskrit. All 5,933 mantras across the 20 kandas have `translations.hi` and `translations.en`. The tables below identify the editions and the passages translated by the project.

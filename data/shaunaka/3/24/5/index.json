@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 3,
+        "sukta": 24,
+        "mantra": 5,
+        "printed_number": 5
+    },
     "number": 5,
     "printed_number": 5,
     "text": "शत॑हस्त स॒माह॑र॒ सह॑स्रहस्त॒ सं कि॑र।\nकृ॒तस्य॑ का॒र्य॑स्य चे॒ह स्पा॒तिं स॒माव॑ह ।।",

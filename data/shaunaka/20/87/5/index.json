@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 20,
+        "sukta": 87,
+        "mantra": 5,
+        "printed_number": 5
+    },
     "number": 5,
     "printed_number": 5,
     "text": "प्रेन्द्र॑स्य वोचं प्रथ॒मा कृ॒तानि॒ प्र नूत॑ना म॒घवा॒ या च॒कार॑।\nय॒देददे॑वी॒रस॑हिष्ट मा॒या अथा॑भव॒त्केव॑लः॒ सोमो॑ अस्य ।।",

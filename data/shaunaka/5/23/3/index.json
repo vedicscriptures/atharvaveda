@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 5,
+        "sukta": 23,
+        "mantra": 3,
+        "printed_number": 3
+    },
     "number": 3,
     "printed_number": 3,
     "text": "यो अ॒क्ष्यौ॑ परि॒सर्प॑ति॒ यो नासे॑ परि॒सर्प॑ति।\nद॒तां यो मद्यं॒ गछ॑ति॒ तं क्रिमिं॑ जम्भयामसि ।।",

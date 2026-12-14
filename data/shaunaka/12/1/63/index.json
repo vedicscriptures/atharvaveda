@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 12,
+        "sukta": 1,
+        "mantra": 63,
+        "printed_number": 63
+    },
     "number": 63,
     "printed_number": 63,
     "text": "भूमे॑ मात॒र्नि धे॑हि मा भ॒द्रया॒ सुप्र॑तिष्ठितम्।\nसं॑विदा॒ना दि॒वा क॑वे श्रि॒यां मा॑ धेहि॒ भूत्या॑म् ।।",

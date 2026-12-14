@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 10,
+        "sukta": 10,
+        "mantra": 18,
+        "printed_number": 18
+    },
     "number": 18,
     "printed_number": 18,
     "text": "व॒शा मा॒ता रा॑ज॒न्य॑स्य व॒शा मा॒ता स्व॑धे॒ तव॑।\nव॒शाया॑ य॒ज्ञ आयु॑धं॒ तत॑श्चि॒त्तम॑जायत ।।",

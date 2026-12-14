@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 7,
+        "sukta": 53,
+        "mantra": 4,
+        "printed_number": 4
+    },
     "number": 4,
     "printed_number": 4,
     "text": "मेमं प्रा॒णो हा॑सी॒न्मो अ॑पा॒नो ऽव॒हाय॒ परा॑ गात्।\nस॑प्त॒र्षिभ्य॑ एनं॒ परि॑ ददामि॒ ते ए॑नं स्व॒स्ति ज॒रसे॑ वहन्तु ।।",

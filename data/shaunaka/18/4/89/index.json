@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 18,
+        "sukta": 4,
+        "mantra": 89,
+        "printed_number": 89
+    },
     "number": 89,
     "printed_number": 89,
     "text": "च॒न्द्रमा॑ अ॒प्स्व॑१न्तरा सु॑प॒र्णो धा॑वते दि॒वि।\nन वो॑ हिरण्यनेमयः प॒दं वि॑न्दन्ति विद्युतो वि॒त्तं मे॑ अ॒स्य रो॑दसी ।।",

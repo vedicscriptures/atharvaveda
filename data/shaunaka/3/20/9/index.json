@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 3,
+        "sukta": 20,
+        "mantra": 9,
+        "printed_number": 9
+    },
     "number": 9,
     "printed_number": 9,
     "text": "दु॒ह्राम्मे॒ पञ्च॑ प्र॒दिषो॑ दु॒ह्रामु॒र्वीर्य॑थाब॒लम्।\nप्रापे॑यं॒ सर्वा॒ आकू॑ती॒र्मन॑सा॒ हृद॑येन च ।।",

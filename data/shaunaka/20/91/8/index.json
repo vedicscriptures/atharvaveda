@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 20,
+        "sukta": 91,
+        "mantra": 8,
+        "printed_number": 8
+    },
     "number": 8,
     "printed_number": 8,
     "text": "ते स॒त्येन॒ मन॑सा॒ गोप॑तिं॒ गा इ॑या॒नास॑ इषणयन्त धी॒भिः।\nबृह॒स्पति॑र्मिथोअवद्यपेभि॒रुदु॒स्रिया॑ असृजत स्व॒युग्भिः॑ ।।",

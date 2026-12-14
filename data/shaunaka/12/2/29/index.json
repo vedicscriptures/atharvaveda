@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 12,
+        "sukta": 2,
+        "mantra": 29,
+        "printed_number": 29
+    },
     "number": 29,
     "printed_number": 29,
     "text": "उ॑दी॒चीनैः॑ प॒थिभि॑र्वायु॒मद्भि॑रति॒क्राम॒न्तो ऽव॑रा॒न्परे॑भिः।\nत्रिः स॒प्त कृत्व॒ ऋष॑यः॒ परे॑ता मृ॒त्युं प्रत्यौ॑हन्पद॒योप॑नेन ।।",

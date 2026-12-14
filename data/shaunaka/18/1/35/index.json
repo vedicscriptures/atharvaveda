@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 18,
+        "sukta": 1,
+        "mantra": 35,
+        "printed_number": 35
+    },
     "number": 35,
     "printed_number": 35,
     "text": "यस्मि॑न्दे॒वा वि॒दथे॑ मा॒दय॑न्ते वि॒वस्व॑तः॒ सद॑ने धा॒रय॑न्ते।\nसूर्ये॒ ज्योति॒रद॑धुर्मा॒स्य॑१क्तून्परि॑ द्योत॒निं च॑रतो॒ अज॑स्रा ।।",

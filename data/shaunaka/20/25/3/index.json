@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 20,
+        "sukta": 25,
+        "mantra": 3,
+        "printed_number": 3
+    },
     "number": 3,
     "printed_number": 3,
     "text": "अधि॒ द्वयो॑रदधा उ॒क्थ्य॑१ं॒ वचो॑ य॒तस्रु॑चा मिथु॒ना या स॑प॒र्यतः॑।\nअसं॑यत्तो व्र॒ते ते॑ क्षेति॒ पुष्य॑ति भ॒द्रा श॒क्तिर्यज॑मानाय सुन्व॒ते ।।",

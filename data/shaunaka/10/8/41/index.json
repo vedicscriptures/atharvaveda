@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 10,
+        "sukta": 8,
+        "mantra": 41,
+        "printed_number": 41
+    },
     "number": 41,
     "printed_number": 41,
     "text": "उत्त॑रेणेव गय॒त्रीम॒मृते ऽधि॒ वि च॑क्रमे।\nसाम्ना॒ ये साम॑ संवि॒दुर॒जस्तद्द॑दृशे॒ क्व॑ ।।",

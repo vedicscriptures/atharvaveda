@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 13,
+        "sukta": 2,
+        "mantra": 3,
+        "printed_number": 3
+    },
     "number": 3,
     "printed_number": 3,
     "text": "यत्प्राङ्प्र॒त्यङ्स्व॒धया॒ यासि॒ शीभं॒ नाना॑रूपे॒ अह॑नी॒ कर्षि॑ मा॒यया॑।\nतदा॑दित्य॒ महि॒ तत्ते॒ महि॒ श्रवो॒ यदेको॒ विश्वं॒ परि॒ भूम॒ जाय॑से ।।",

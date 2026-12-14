@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 3,
+        "sukta": 29,
+        "mantra": 6,
+        "printed_number": 6
+    },
     "number": 6,
     "printed_number": 6,
     "text": "इरे॑व॒ नोप॑ दस्यति समु॒द्र इ॑व॒ पयो॑ म॒हत्।\nदे॒वौ स॑वा॒सिना॑विव शिति॒पान्नोप॑ दस्यति ।।",

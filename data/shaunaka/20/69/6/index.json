@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 20,
+        "sukta": 69,
+        "mantra": 6,
+        "printed_number": 6
+    },
     "number": 6,
     "printed_number": 6,
     "text": "त्वां स्तोमा॑ अवीवृध॒न्त्वामु॒क्था श॑तक्रतो।\nत्वां व॑र्धन्तु नो॒ गिरः॑ ।।",

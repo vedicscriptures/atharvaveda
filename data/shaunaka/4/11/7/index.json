@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 4,
+        "sukta": 11,
+        "mantra": 7,
+        "printed_number": 7
+    },
     "number": 7,
     "printed_number": 7,
     "text": "इन्द्रो॑ रू॒पेणा॒ग्निर्वहे॑न प्र॒जाप॑तिः परमे॒ष्ठी वि॒राट्।\nवि॒श्वान॑रे अक्रमत वैश्वान॒रे अ॑क्रमतान॒दुह्य॑क्रमत।\nसो ऽदृं॑हयत॒ सो ऽधा॑रयत ।।",

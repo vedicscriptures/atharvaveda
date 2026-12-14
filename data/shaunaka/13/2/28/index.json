@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 13,
+        "sukta": 2,
+        "mantra": 28,
+        "printed_number": 28
+    },
     "number": 28,
     "printed_number": 28,
     "text": "अत॑न्द्रो या॒स्यन्ह॒रितो॒ यदास्था॒द्द्वे रू॒पे कृ॑णुते॒ रोच॑मानः।\nके॑तु॒मानु॒द्यन्त्सह॑मानो॒ रजां॑सि॒ विश्वा॑ आदित्य प्र॒वतो॒ वि भा॑सि ।।",

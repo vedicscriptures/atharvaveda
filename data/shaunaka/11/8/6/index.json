@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 11,
+        "sukta": 8,
+        "mantra": 6,
+        "printed_number": null
+    },
     "number": 6,
     "printed_number": null,
     "text": "तप॑श्चै॒वास्तां॒ कर्म॑ चा॒न्तर्म॑ह॒त्य॑र्ण॒वे।\nतपो॑ ह जज्ञे॒ कर्म॑ण॒स्तत्ते ज्ये॒ष्ठमुपा॑सत ।।",

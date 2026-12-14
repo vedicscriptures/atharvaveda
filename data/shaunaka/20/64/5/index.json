@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 20,
+        "sukta": 64,
+        "mantra": 5,
+        "printed_number": 5
+    },
     "number": 5,
     "printed_number": 5,
     "text": "इन्द्र॑ स्थातर्हरीणां॒ नकि॑ष्ते पू॒र्व्यस्तु॑तिम्।\nउदा॑नंश॒ शव॑सा॒ न भ॒न्दना॑ ।।",

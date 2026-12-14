@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 6,
+        "sukta": 19,
+        "mantra": 2,
+        "printed_number": 2
+    },
     "number": 2,
     "printed_number": 2,
     "text": "पव॑मानः पुनातु मा॒ क्रत्वे॒ दक्षा॑य जी॒वसे॑।\nअथो॑ अरि॒ष्टता॑तये ।।",

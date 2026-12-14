@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 9,
+        "sukta": 5,
+        "mantra": 16,
+        "printed_number": 16
+    },
     "number": 16,
     "printed_number": 16,
     "text": "अ॒जो ऽस्यज॑ स्व॒र्गो ऽसि॒ त्वया॑ लो॒कमङ्गि॑रसः॒ प्राजा॑नन्।\nतं लो॒कं पुण्यं॒ प्र ज्ञे॑षम् ।।",

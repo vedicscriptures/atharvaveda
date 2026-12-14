@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 20,
+        "sukta": 42,
+        "mantra": 2,
+        "printed_number": 2
+    },
     "number": 2,
     "printed_number": 2,
     "text": "अनु॑ त्वा॒ रोद॑सी उ॒भे क्रक्ष॑माणमकृपेताम्।\nइन्द्र॒ यद्द॑स्यु॒हाभ॑वः ।।",

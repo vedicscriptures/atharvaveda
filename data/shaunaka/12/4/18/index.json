@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 12,
+        "sukta": 4,
+        "mantra": 18,
+        "printed_number": 18
+    },
     "number": 18,
     "printed_number": 18,
     "text": "यो अ॑स्या॒ ऊधो॒ न वे॒दाथो॑ अस्या॒ स्तना॑नु॒त।\nउ॒भये॑नै॒वास्मै॑ दुहे॒ दातुं॒ चेदश॑कद्व॒शाम् ।।",

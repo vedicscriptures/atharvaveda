@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 1,
+        "sukta": 32,
+        "mantra": 3,
+        "printed_number": 3
+    },
     "number": 3,
     "printed_number": 3,
     "text": "यद्रोद॑सी॒ रेज॑माने॒ भूमि॑श्च नि॒रत॑क्षतम्।\nआ॒र्द्रं तद॒द्य स॑र्व॒दा स॑मु॒द्रस्ये॑व श्रो॒त्याः ।।",

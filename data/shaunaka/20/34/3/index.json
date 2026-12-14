@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 20,
+        "sukta": 34,
+        "mantra": 3,
+        "printed_number": 3
+    },
     "number": 3,
     "printed_number": 3,
     "text": "यो ह॒त्वाहि॒मरि॑णात्स॒प्त सिन्धू॒न्यो गा उ॒दाज॑दप॒धा व॒लस्य॑।\nयो अश्म॑नोर॒न्तर॒ग्निं ज॑जान सं॒वृक्स॒मत्सु॒ स ज॑नास॒ इन्द्रः॑ ।।",

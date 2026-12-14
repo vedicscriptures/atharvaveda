@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 20,
+        "sukta": 30,
+        "mantra": 5,
+        "printed_number": 5
+    },
     "number": 5,
     "printed_number": 5,
     "text": "त्वंत्व॑महर्यथा॒ उप॑स्तुतः॒ पूर्वे॑भिरिन्द्र हरिकेश॒ यज्व॑भिः।\nत्वं ह॑र्यसि॒ तव॒ विश्व॑मु॒क्थ्य॑१मसा॑मि॒ राधो॑ हरिजात हर्य॒तम् ।।",

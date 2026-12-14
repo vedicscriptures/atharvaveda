@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 12,
+        "sukta": 3,
+        "mantra": 47,
+        "printed_number": 47
+    },
     "number": 47,
     "printed_number": 47,
     "text": "अ॒हं प॑चाम्य॒हं द॑दामि॒ ममे॑दु॒ कर्म॑न्क॒रुणे ऽधि॑ जा॒या।\nकौमा॑रो लो॒को अ॑जनिष्ट पु॒त्रो॑३ ऽन्वार॑भेथां॒ वय॑ उत्त॒राव॑त् ।।",

@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 15,
+        "sukta": 5,
+        "mantra": 4,
+        "printed_number": 4
+    },
     "number": 4,
     "printed_number": 4,
     "text": "तस्मै॒ दक्षि॑णाया दि॒शो अ॑न्तर्दे॒शाच्छ॒र्वमि॑ष्वा॒सम॑नुष्ठा॒तार॑मकुर्वन् ।।",

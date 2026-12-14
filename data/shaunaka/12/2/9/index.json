@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 12,
+        "sukta": 2,
+        "mantra": 9,
+        "printed_number": 9
+    },
     "number": 9,
     "printed_number": 9,
     "text": "क्र॒व्याद॑म॒ग्निमि॑षि॒तो ह॑रामि॒ जना॑न्दृं॒हन्तं॒ वज्रे॑ण मृ॒त्युम्।\nनि तं शा॑स्मि॒ गार्ह॑पत्येन वि॒द्वान्पि॑तॄ॒णां लो॒के ऽपि॑ भा॒गो अ॑स्तु ।।",

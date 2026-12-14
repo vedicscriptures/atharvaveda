@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 19,
+        "sukta": 27,
+        "mantra": 6,
+        "printed_number": 6
+    },
     "number": 6,
     "printed_number": 6,
     "text": "मा वः॑ प्रा॒णं मा वो॑ ऽपा॒नं मा हरो॑ मा॒यिनो॑ दभन्।\nभ्रा॑जन्तो वि॒श्ववे॑दसो दे॒वा दैव्ये॑न धावत ।।",

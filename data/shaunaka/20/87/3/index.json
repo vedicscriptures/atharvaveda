@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 20,
+        "sukta": 87,
+        "mantra": 3,
+        "printed_number": 3
+    },
     "number": 3,
     "printed_number": 3,
     "text": "ज॑ज्ञा॒नः सोमं॒ सह॑से पपाथ॒ प्र ते॑ मा॒ता म॑हि॒मान॑मुवाच।\nएन्द्र॑ पप्राथो॒र्व॑१न्तरि॑क्षं यु॒धा दे॒वेभ्यो॒ वरि॑वश्चकर्थ ।।",

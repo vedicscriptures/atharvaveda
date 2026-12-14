@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 18,
+        "sukta": 1,
+        "mantra": 61,
+        "printed_number": 61
+    },
     "number": 61,
     "printed_number": 61,
     "text": "इ॒त ए॒त उ॒दारु॑हन्दि॒वस्पृ॒ष्ठान्वारु॑हन्।\nप्र भू॒र्जयो॒ यथा॑ प॒था द्यामङ्गि॑रसो य॒युः ।।",

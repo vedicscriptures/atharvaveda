@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 20,
+        "sukta": 87,
+        "mantra": 6,
+        "printed_number": 6
+    },
     "number": 6,
     "printed_number": 6,
     "text": "तवे॒दं विश्व॑म॒भितः॑ पश॒व्य॑१ं॒ यत्पश्य॑सि॒ चक्ष॑सा॒ सूर्य॑स्य।\nगवा॑मसि॒ गोप॑ति॒रेक॑ इन्द्र भक्षी॒महि॑ ते॒ प्रय॑तस्य॒ वस्वः॑ ।।",

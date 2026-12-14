@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 3,
+        "sukta": 22,
+        "mantra": 5,
+        "printed_number": 5
+    },
     "number": 5,
     "printed_number": 5,
     "text": "याव॒च्चत॑स्रः प्र॒दिश॒श्चक्षु॒र्याव॑त्समश्नु॒ते।\nताव॑त्स॒मैत्वि॑न्द्रि॒यं मयि॒ तद्ध॑स्तिवर्च॒सम् ।।",

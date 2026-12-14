@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 20,
+        "sukta": 135,
+        "mantra": 2,
+        "printed_number": 2
+    },
     "number": 2,
     "printed_number": 2,
     "text": "को॑श॒बिले॑ रजनि॒ ग्रन्थे॑र्धा॒नमु॒पानहि॑ पा॒दम्।\nउत्त॑मां॒ जनि॑मां ज॒न्यानुत्त॑मां॒ जनी॒न्वर्त्म॑न्यात् ।।",

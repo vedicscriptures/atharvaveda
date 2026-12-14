@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 20,
+        "sukta": 126,
+        "mantra": 19,
+        "printed_number": 19
+    },
     "number": 19,
     "printed_number": 19,
     "text": "अ॒यमे॑मि वि॒चाक॑शद्विचि॒न्वन्दास॒मार्य॑म्।\nपिबा॑मि पाक॒सुत्व॑नो॒ ऽभि धीर॑मचाकशं॒ विश्व॑स्मा॒दिन्द्र॒ उत्त॑रः ।।",

@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 19,
+        "sukta": 54,
+        "mantra": 3,
+        "printed_number": 3
+    },
     "number": 3,
     "printed_number": 3,
     "text": "का॒लो ह॑ भू॒तं भव्यं॑ च पु॒त्रो अ॑जनयत्पु॒रा।\nका॒लादृचः॒ सम॑भव॒न्यजुः॑ का॒लाद॑जायत ।।",

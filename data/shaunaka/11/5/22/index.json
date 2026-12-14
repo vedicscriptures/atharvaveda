@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 11,
+        "sukta": 5,
+        "mantra": 22,
+        "printed_number": null
+    },
     "number": 22,
     "printed_number": null,
     "text": "पृथ॒क्सर्वे॑ प्राजाप॒त्याः प्रा॒णाना॒त्मसु॑ बिभ्रति।\nतान्त्सर्वा॒न्ब्रह्म॑ रक्षति ब्रह्मचा॒रिण्याभृ॑तम् ।।",

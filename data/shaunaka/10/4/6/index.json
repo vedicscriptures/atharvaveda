@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 10,
+        "sukta": 4,
+        "mantra": 6,
+        "printed_number": 6
+    },
     "number": 6,
     "printed_number": 6,
     "text": "पैद्व॒ प्रेहि॑ प्रथ॒मो ऽनु॑ त्वा व॒यमेम॑सि।\nअही॒न्व्य॑स्यतात्प॒थो येन॑ स्मा व॒यमे॒मसि॑ ।।",

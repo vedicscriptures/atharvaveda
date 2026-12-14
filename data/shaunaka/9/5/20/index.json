@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 9,
+        "sukta": 5,
+        "mantra": 20,
+        "printed_number": 20
+    },
     "number": 20,
     "printed_number": 20,
     "text": "अ॒जो वा इ॒दम॑ग्ने॒ व्य॑क्रमत॒ तस्योर॑ इ॒यम॑भव॒द्द्यौः पृ॑ष्टि॒हम्।\nअ॒न्तरि॑क्षं॒ मध्य॒म्दिशः॑ पा॒र्श्वे स॑मु॒द्रौ कु॒क्षी ।।",

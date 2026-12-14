@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 8,
+        "sukta": 8,
+        "mantra": 2,
+        "printed_number": 2
+    },
     "number": 2,
     "printed_number": 2,
     "text": "पू॑तिर॒ज्जुरु॑प॒ध्मानी॒ पूतिं॒ सेनां॑ कृणोत्व॒मूम्।\nधू॒मम॒ग्निम्प॑रा॒दृश्या॒ ऽमित्रा॑ हृ॒त्स्वा द॑धतां भ॒यम् ।।",

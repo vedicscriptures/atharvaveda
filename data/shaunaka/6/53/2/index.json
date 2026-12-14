@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 6,
+        "sukta": 53,
+        "mantra": 2,
+        "printed_number": 2
+    },
     "number": 2,
     "printed_number": 2,
     "text": "पुनः॑ प्रा॒णः पुन॑रा॒त्मा न॒ अैतु॒ पुन॒श्चक्षुः॒ पुन॒रसु॑र्न॒ अैतु॑।\nवै॑श्वान॒रो नो॒ अद॑ब्धस्तनू॒पा अ॒न्तस्ति॑ष्ठाति दुरि॒तानि॒ विश्वा॑ ।।",

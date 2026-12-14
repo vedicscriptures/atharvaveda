@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 6,
+        "sukta": 11,
+        "mantra": 3,
+        "printed_number": 3
+    },
     "number": 3,
     "printed_number": 3,
     "text": "प्र॒जाप॑ति॒रनु॑मतिः सिनीवा॒ल्य॑चीक्ळृपत्।\nस्त्रैषू॑यम॒न्यत्र॒ दध॒त्पुमां॑समु दधति॒ह ।।",

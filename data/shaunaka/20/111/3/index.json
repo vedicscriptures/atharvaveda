@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 20,
+        "sukta": 111,
+        "mantra": 3,
+        "printed_number": 3
+    },
     "number": 3,
     "printed_number": 3,
     "text": "यद्वासि॑ सुन्व॒तो वृ॒धो यज॑मानस्य सत्पते।\nउ॒क्थे वा॒ यस्य॒ रण्य॑सि॒ समिन्दु॑भिः ।।",

@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 6,
+        "sukta": 141,
+        "mantra": 1,
+        "printed_number": 1
+    },
     "number": 1,
     "printed_number": 1,
     "text": "वा॒युरे॑नाः स॒माक॑र॒त्त्वष्टा॒ पोषा॑य ध्रियताम्।\nइन्द्र॑ आभ्यो॒ अधि॑ ब्रवद्रु॒द्रो भू॒म्ने चि॑कित्सतु ।।",

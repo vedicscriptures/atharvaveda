@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 18,
+        "sukta": 4,
+        "mantra": 37,
+        "printed_number": 37
+    },
     "number": 37,
     "printed_number": 37,
     "text": "इ॒दं कसा॑म्बु॒ चय॑नेन चि॒तं तत्स॑जाता॒ अव॑ पश्य॒तेत॑।\nमर्त्यो॒ ऽयम॑मृत॒त्वमे॑ति॒ तस्मै॑ गृ॒हान्कृ॑णुत याव॒त्सब॑न्धु ।।",

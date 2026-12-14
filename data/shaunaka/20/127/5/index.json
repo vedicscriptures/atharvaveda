@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 20,
+        "sukta": 127,
+        "mantra": 5,
+        "printed_number": 5
+    },
     "number": 5,
     "printed_number": 5,
     "text": "प्र रे॒भासो॑ मनी॒षा वृषा॒ गाव॑ इवेरते।\nअ॑मोत॒पुत्र॑का ए॒षाम॒मोत॑ गा॒ इवा॑सते ।।",

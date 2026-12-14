@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 10,
+        "sukta": 4,
+        "mantra": 7,
+        "printed_number": 7
+    },
     "number": 7,
     "printed_number": 7,
     "text": "इ॒दं पै॒द्वो अ॑जायते॒दम॑स्य प॒राय॑णम्।\nइ॒मान्यर्व॑तः प॒दाहि॒घ्न्यो वा॒जिनी॑वतः ।।",

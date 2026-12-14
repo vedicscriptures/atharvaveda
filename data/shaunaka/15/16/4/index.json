@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 15,
+        "sukta": 16,
+        "mantra": 4,
+        "printed_number": 4
+    },
     "number": 4,
     "printed_number": 4,
     "text": "तस्य॒ व्रात्य॑स्य।\nयो ऽस्य॑ चतु॒र्थो ऽपा॒नः सा श्र॒द्धा ।।",

@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 5,
+        "sukta": 29,
+        "mantra": 7,
+        "printed_number": 7
+    },
     "number": 7,
     "printed_number": 7,
     "text": "क्षि॒रे मा॑ म॒न्थे य॑त॒मो द॒दम्भा॑कृष्टप॒च्ये अश॑ने धा॒न्ये॑३ यः।\nतदा॒त्मना॑ प्र॒जया॑ पिशा॒चा वि या॑तयन्तामग॒दो ऽयम॑स्तु ।।",

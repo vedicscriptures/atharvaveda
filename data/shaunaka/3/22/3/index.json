@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 3,
+        "sukta": 22,
+        "mantra": 3,
+        "printed_number": 3
+    },
     "number": 3,
     "printed_number": 3,
     "text": "येन॑ ह॒स्ती वर्च॑सा संब॒भूव॒ येन॒ राजा॑ मनु॒ष्ये॑स्व॒प्स्व॑१न्तः।\nयेन॑ दे॒वा दे॒वता॒मग्र॒ आय॒न्तेन॒ माम॒द्य वर्च॒साग्ने॑ वर्च॒स्विनं॑ कृणु ।।",

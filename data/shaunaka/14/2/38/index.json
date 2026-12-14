@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 14,
+        "sukta": 2,
+        "mantra": 38,
+        "printed_number": 38
+    },
     "number": 38,
     "printed_number": 38,
     "text": "तां पू॑षं छि॒वत॑मा॒मेर॑यस्व॒ यस्यां॒ बीजं॑ मनु॒ष्या॑३ वप॑न्ति।\nया न॑ ऊ॒रू उ॑श॒ती वि॒श्रया॑ति॒ यस्या॑मु॒शन्तः॑ प्र॒हरे॑म॒ शेपः॑ ।।",

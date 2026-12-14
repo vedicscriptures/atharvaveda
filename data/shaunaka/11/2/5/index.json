@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 11,
+        "sukta": 2,
+        "mantra": 5,
+        "printed_number": null
+    },
     "number": 5,
     "printed_number": null,
     "text": "मुखा॑य ते पशुपते॒ यानि॒ चक्षूं॑षि ते भव।\nत्व॒चे रू॒पाय॑ सं॒दृशे॑ प्रती॒चीना॑य ते॒ नमः॑ ।।",

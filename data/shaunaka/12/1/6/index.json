@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 12,
+        "sukta": 1,
+        "mantra": 6,
+        "printed_number": 6
+    },
     "number": 6,
     "printed_number": 6,
     "text": "वि॑श्वंभ॒रा व॑सु॒धानी॑ प्रति॒ष्ठा हिर॑ण्यवक्षा॒ जग॑तो नि॒वेश॑नी।\nवै॑श्वान॒रं बिभ्र॑ती॒ भूमि॑र॒ग्निमिन्द्रऋ॑षभा॒ द्रवि॑णे नो दधातु ।।",

@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 20,
+        "sukta": 12,
+        "mantra": 6,
+        "printed_number": 6
+    },
     "number": 6,
     "printed_number": 6,
     "text": "ए॒वेदिन्द्रं॒ वृष॑णं॒ वज्र॑बाहुं॒ वसि॑ष्ठासो अ॒भ्य॑र्चन्त्य॒र्कैः।\nस न॑ स्तु॒तो वी॒रव॑द्धातु॒ गोम॑द्यू॒यं पा॑त स्व॒स्तिभिः॒ सदा॑ नः ।।",

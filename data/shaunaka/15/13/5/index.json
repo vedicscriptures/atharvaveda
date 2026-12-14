@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 15,
+        "sukta": 13,
+        "mantra": 5,
+        "printed_number": 5
+    },
     "number": 5,
     "printed_number": 5,
     "text": "तद्यस्यै॒वं वि॒द्वान्व्रात्य॑स्तृ॒तीयां॒ रात्रि॒मति॑थिर्गृ॒हे वस॑ति ।।",

@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 5,
+        "sukta": 18,
+        "mantra": 5,
+        "printed_number": 5
+    },
     "number": 5,
     "printed_number": 5,
     "text": "य ए॑नं॒ हन्ति॑ मृ॒दुं मन्य॑मानो देवपी॒युर्धन॑कामो॒ न चि॒त्तात्।\nसं तस्येन्द्रो॒ हृद॑ये॒ ऽग्निमि॑न्धे उ॒भे ए॑नं द्विष्टो॒ नभ॑सी॒ चर॑न्तम् ।।",

@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 14,
+        "sukta": 2,
+        "mantra": 50,
+        "printed_number": 50
+    },
     "number": 50,
     "printed_number": 50,
     "text": "या मे॑ प्रि॒यत॑मा त॒नूः सा मे॑ बिभाय॒ वास॑सः।\nतस्याग्रे॒ त्वं व॑नस्पते नी॒विं कृ॑णुष्व॒ मा व॒यं रि॑षाम ।।",

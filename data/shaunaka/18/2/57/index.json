@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 18,
+        "sukta": 2,
+        "mantra": 57,
+        "printed_number": 57
+    },
     "number": 57,
     "printed_number": 57,
     "text": "ए॒तत्त्वा॒ वासः॑ प्रथ॒मं न्वाग॒न्नपै॒तदू॑ह॒ यदि॒हाबि॑भः पु॒रा।\nइ॑ष्टापू॒र्तम॑नु॒संक्रा॑म वि॒द्वान्यत्र॑ ते द॒त्तं ब॑हु॒धा विब॑न्धुषु ।।",

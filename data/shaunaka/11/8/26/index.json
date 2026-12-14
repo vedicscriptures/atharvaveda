@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 11,
+        "sukta": 8,
+        "mantra": 26,
+        "printed_number": null
+    },
     "number": 26,
     "printed_number": null,
     "text": "प्रा॑णापा॒नौ चक्षुः॒ श्रोत्र॒मक्षि॑तिश्च॒ क्षिति॑श्च॒ या।\nव्या॑नोदा॒नौ वान्मनः॒ शरी॑रेण॒ त ई॑यन्ते ।।",

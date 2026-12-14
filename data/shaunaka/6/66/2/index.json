@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 6,
+        "sukta": 66,
+        "mantra": 2,
+        "printed_number": 2
+    },
     "number": 2,
     "printed_number": 2,
     "text": "आ॑तन्वा॒ना आ॒यछ॒न्तो ऽस्य॑न्तो॒ ये च॒ धाव॑थ।\nनिर्ह॑स्ताः शत्रवः स्थ॒नेन्द्रो॑ वो॒ ऽद्य परा॑शरीत् ।।",

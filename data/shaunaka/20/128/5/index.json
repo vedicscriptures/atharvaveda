@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 20,
+        "sukta": 128,
+        "mantra": 5,
+        "printed_number": 5
+    },
     "number": 5,
     "printed_number": 5,
     "text": "ये च॑ दे॒वा अय॑ज॒न्ताथो॒ ये च॑ पराद॒दिः।\nसूर्यो॒ दिव॑मिव ग॒त्वाय॑ म॒घवा॑ नो॒ वि र॑प्शते ।।",

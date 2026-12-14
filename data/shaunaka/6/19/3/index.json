@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 6,
+        "sukta": 19,
+        "mantra": 3,
+        "printed_number": 3
+    },
     "number": 3,
     "printed_number": 3,
     "text": "उ॒भाभ्यां॑ देव सवितः प॒वित्रे॑ण स॒वेन॑ च।\nअ॒स्मान्पु॑नीहि॒ चक्ष॑से ।।",

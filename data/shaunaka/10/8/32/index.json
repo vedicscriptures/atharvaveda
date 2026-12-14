@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 10,
+        "sukta": 8,
+        "mantra": 32,
+        "printed_number": 32
+    },
     "number": 32,
     "printed_number": 32,
     "text": "अन्ति॒ सन्तं॒ न ज॑हा॒त्यन्ति॒ सन्तं॒ न प॑श्यति।\nदे॒वस्य॑ पश्य॒ काव्यं॒ न म॑मार॒ न जी॑र्यति ।।",

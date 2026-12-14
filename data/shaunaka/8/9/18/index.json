@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 8,
+        "sukta": 9,
+        "mantra": 18,
+        "printed_number": 18
+    },
     "number": 18,
     "printed_number": 18,
     "text": "स॒प्त होमाः॑ स॒मिधो॑ ह स॒प्त मधू॑नि स॒प्त ऋ॒तवो॑ ह स॒प्त।\nस॒प्ताज्या॑नि॒ परि॑ भू॒तमा॑य॒न्ताः स॑प्तगृ॒ध्रा इति॑ शुश्रुमा व॒यम् ।।",

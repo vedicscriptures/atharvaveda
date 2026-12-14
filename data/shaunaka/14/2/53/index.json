@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 14,
+        "sukta": 2,
+        "mantra": 53,
+        "printed_number": 53
+    },
     "number": 53,
     "printed_number": 53,
     "text": "बृह॒स्पति॒नाव॑सृष्टां॒ विश्वे॑ दे॒वा अ॑धारयन्।\nवर्चो॒ गोषु॒ प्रवि॑ष्टं॒ यत्तेने॒मां सं सृ॑जामसि ।।",

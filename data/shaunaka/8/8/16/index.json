@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 8,
+        "sukta": 8,
+        "mantra": 16,
+        "printed_number": 16
+    },
     "number": 16,
     "printed_number": 16,
     "text": "इ॒म उ॒प्ता मृ॑त्युपा॒शा याना॒क्रम्य॒ न मु॒च्यसे॑।\nअ॒मुष्या॑ हन्तु॒ सेना॑या इ॒दं कूतं॑ सहस्र॒शः ।।",

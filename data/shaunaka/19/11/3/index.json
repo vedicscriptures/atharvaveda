@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 19,
+        "sukta": 11,
+        "mantra": 3,
+        "printed_number": 3
+    },
     "number": 3,
     "printed_number": 3,
     "text": "शं नो॑ अ॒ज एक॑पाद्दे॒वो अ॑स्तु॒ शमहि॑र्बु॒ध्न्य॑१ः॒ शं स॑मु॒द्रः।\nशं नो॑ अ॒पां नपा॑त्पे॒रुर॑स्तु॒ शं नः॒ पृष्णि॑र्भवतु दे॒वगो॑पा ।।",

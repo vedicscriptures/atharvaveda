@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 16,
+        "sukta": 5,
+        "mantra": 1,
+        "printed_number": 1
+    },
     "number": 1,
     "printed_number": 1,
     "text": "वि॒द्म ते॑ स्वप्न ज॒नित्रं॒ ग्राह्याः॑ पु॒त्रो ऽसि॑ य॒मस्य॒ कर॑णः ।।",

@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 19,
+        "sukta": 64,
+        "mantra": 2,
+        "printed_number": 2
+    },
     "number": 2,
     "printed_number": 2,
     "text": "इ॒ध्मेन॑ त्वा जातवेदः स॒मिधा॑ वर्धयामसि।\nतथा॒ त्वम॒स्मान्व॑र्धय प्र॒जया॑ च॒ धने॑न च ।।",

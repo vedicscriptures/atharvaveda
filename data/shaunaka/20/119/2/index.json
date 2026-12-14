@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 20,
+        "sukta": 119,
+        "mantra": 2,
+        "printed_number": 2
+    },
     "number": 2,
     "printed_number": 2,
     "text": "तु॑र॒ण्यवो॒ मधु॑मन्तं घृत॒श्चुतं॒ विप्रा॑सो अ॒र्कमा॑नृचुः।\nअ॒स्मे र॒यिः प॑प्रथे॒ वृष्ण्यं॒ शवो॒ ऽस्मे सु॑वा॒नास॒ इन्द॑वः ।।",

@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 12,
+        "sukta": 2,
+        "mantra": 5,
+        "printed_number": 5
+    },
     "number": 5,
     "printed_number": 5,
     "text": "यत्त्वा॑ क्रु॒द्धाः प्र॑च॒क्रुर्म॒न्युना॒ पुरु॑षे मृ॒ते।\nसु॒कल्प॑मग्ने॒ तत्त्वया॒ पुन॒स्त्वोद्दी॑पयामसि ।।",

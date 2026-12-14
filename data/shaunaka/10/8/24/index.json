@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 10,
+        "sukta": 8,
+        "mantra": 24,
+        "printed_number": 24
+    },
     "number": 24,
     "printed_number": 24,
     "text": "श॒तं स॒हस्र॑म॒युतं॒ न्य॑र्बुदमसंख्ये॒यं स्वम॑स्मि॒न्निवि॑ष्टम्।\nतद॑स्य घ्नन्त्यभि॒पश्य॑त ए॒व तस्मा॑द्दे॒वो रो॑चते॒ष ए॒तत् ।।",

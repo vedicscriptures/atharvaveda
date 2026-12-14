@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 20,
+        "sukta": 39,
+        "mantra": 3,
+        "printed_number": 3
+    },
     "number": 3,
     "printed_number": 3,
     "text": "उद्गा आ॑ज॒दङ्गि॑रोभ्य आ॒विष्कृ॒ण्वन्गुहा॑ स॒तीः।\nअ॒र्वाञ्चं॑ नुनुदे व॒लम् ।।",

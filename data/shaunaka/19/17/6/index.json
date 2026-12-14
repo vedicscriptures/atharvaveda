@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 19,
+        "sukta": 17,
+        "mantra": 6,
+        "printed_number": 6
+    },
     "number": 6,
     "printed_number": 6,
     "text": "आपो॒ मौष॑धीमतीरे॒तस्या॑ दि॒शः पा॑न्तु॒ तासु॑ क्रमे॒ तासु॑ श्रये॒ तां पुरं॒ प्रैमि॑।\nता मा॑ रक्षन्तु॒ ता मा॑ गोपायन्तु॒ ताभ्य॑ आ॒त्मानं॒ परि॑ ददे॒ स्वाह॑ ।।",

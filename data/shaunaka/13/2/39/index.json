@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 13,
+        "sukta": 2,
+        "mantra": 39,
+        "printed_number": 39
+    },
     "number": 39,
     "printed_number": 39,
     "text": "रोहि॑तः का॒लो अ॑भव॒द्रोहि॒तो ऽग्रे॑ प्र॒जाप॑तिः।\nरोहि॑तो य॒ज्ञानां॒ मुखं॒ रोहि॑तः॒ स्व॑१राभ॑रत् ।।",

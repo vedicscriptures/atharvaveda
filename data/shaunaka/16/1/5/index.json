@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 16,
+        "sukta": 1,
+        "mantra": 5,
+        "printed_number": 5
+    },
     "number": 5,
     "printed_number": 5,
     "text": "तेन॒ तम॒भ्यति॑सृजामो॒ यो॑३ ऽस्मान्द्वे॑ष्टि॒ यं व॒यं द्वि॒ष्मः ।।",

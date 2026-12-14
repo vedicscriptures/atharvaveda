@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 15,
+        "sukta": 15,
+        "mantra": 7,
+        "printed_number": 7
+    },
     "number": 7,
     "printed_number": 7,
     "text": "तस्य॒ व्रात्य॑स्य।\nयो ऽस्य॑ पञ्च॒मः प्रा॒णो योनि॒र्नाम॒ ता इ॒मा आपः॑ ।।",

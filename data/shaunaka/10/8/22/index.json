@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 10,
+        "sukta": 8,
+        "mantra": 22,
+        "printed_number": 22
+    },
     "number": 22,
     "printed_number": 22,
     "text": "भोग्यो॑ भव॒दथो॒ अन्न॑मदद्ब॒हु।\nयो दे॒वमु॑त्त॒राव॑न्तमु॒पासा॑तै सना॒तन॑म् ।।",

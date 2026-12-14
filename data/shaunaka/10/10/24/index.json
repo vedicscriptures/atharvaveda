@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 10,
+        "sukta": 10,
+        "mantra": 24,
+        "printed_number": 24
+    },
     "number": 24,
     "printed_number": 24,
     "text": "युध॒ एकः॒ सं सृ॑जति॒ यो अ॑स्या॒ एक॒ इद्व॒शी।\nतरां॑सि य॒ज्ञा अ॑भव॒न्तर॑सां॒ चक्षु॑रभवद्व॒शा ।।",

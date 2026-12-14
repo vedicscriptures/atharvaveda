@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 9,
+        "sukta": 5,
+        "mantra": 23,
+        "printed_number": 23
+    },
     "number": 23,
     "printed_number": 23,
     "text": "नास्यास्थी॑नि भिन्द्या॒न्न म॒ज्ज्ञो निर्ध॑येत्।\nसर्व॑मेनं समा॒दाये॒दमि॑दं॒ प्र वे॑शयेत् ।।",

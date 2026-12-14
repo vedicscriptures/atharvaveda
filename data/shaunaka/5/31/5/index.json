@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 5,
+        "sukta": 31,
+        "mantra": 5,
+        "printed_number": 5
+    },
     "number": 5,
     "printed_number": 5,
     "text": "यां ते॑ च॒क्रुर्गार्ह॑पत्ये पूर्वा॒ग्नावु॒त दु॒श्चित॑ह्।\nशाला॑यां कृ॒त्यां याम्च॒क्रुः पुनः॒ प्रति॑ हरामि॒ ताम् ।।",

@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 11,
+        "sukta": 4,
+        "mantra": 15,
+        "printed_number": null
+    },
     "number": 15,
     "printed_number": null,
     "text": "प्रा॒णं आ॑हुर्मात॒रिश्वा॑नं॒ वातो॑ ह प्रा॒ण उ॑च्यते।\nप्रा॒णे ह॑ भू॒तं भव्यं॑ च प्रा॒णे सर्वं॒ प्रति॑ष्ठितम् ।।",

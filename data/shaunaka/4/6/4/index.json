@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 4,
+        "sukta": 6,
+        "mantra": 4,
+        "printed_number": 4
+    },
     "number": 4,
     "printed_number": 4,
     "text": "यस्त॒ आस्य॒त्पञ्चा॑ङ्गुरिर्व॒क्राच्चि॒दधि॒ धन्व॑नः।\nअ॑पस्क॒म्भस्य॑ श॒ल्यान्निर॑वोचम॒हं वि॒षम् ।।",

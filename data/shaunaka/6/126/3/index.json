@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 6,
+        "sukta": 126,
+        "mantra": 3,
+        "printed_number": 3
+    },
     "number": 3,
     "printed_number": 3,
     "text": "प्रामूं ज॑या॒भीमे ज॑यन्तु केतु॒मद्दु॑न्दु॒भिर्वा॑वदीतु।\nसमश्व॑पर्णाः पतन्तु नो॒ नरो॒ ऽस्माक॑मिन्द्र र॒थिनो॑ जयन्तु ।।",

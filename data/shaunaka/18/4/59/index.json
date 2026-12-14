@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 18,
+        "sukta": 4,
+        "mantra": 59,
+        "printed_number": 59
+    },
     "number": 59,
     "printed_number": 59,
     "text": "त्वे॒षस्ते॑ धू॒म ऊ॑र्णोतु दि॒वि षं छु॒क्र आत॑तः।\nसूरो॒ न हि द्यु॒ता त्वं॑ कृ॒पा पा॑वक॒ रोच॑से ।।",

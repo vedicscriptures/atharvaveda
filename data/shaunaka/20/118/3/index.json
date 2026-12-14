@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 20,
+        "sukta": 118,
+        "mantra": 3,
+        "printed_number": 3
+    },
     "number": 3,
     "printed_number": 3,
     "text": "इन्द्र॒मिद्दे॒वता॑तये॒ इन्द्रं॑ प्रय॒त्य॑ध्व॒रे।\nइन्द्रं॑ समी॒के व॒निनो॑ हवामह॒ इन्द्रं॒ धन॑स्य सा॒तये॑ ।।",

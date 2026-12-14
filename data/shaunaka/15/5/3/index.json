@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 15,
+        "sukta": 5,
+        "mantra": 3,
+        "printed_number": 3
+    },
     "number": 3,
     "printed_number": 3,
     "text": "नैनं॑ श॒र्वो न भ॒वो नेशा॑नो॒ नास्य॑ प॒शून्न स॑मा॒नान्हि॑नस्ति॒ य ए॒वं वेद॑ ।।",

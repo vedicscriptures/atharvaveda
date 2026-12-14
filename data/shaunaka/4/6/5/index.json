@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 4,
+        "sukta": 6,
+        "mantra": 5,
+        "printed_number": 5
+    },
     "number": 5,
     "printed_number": 5,
     "text": "श॒ल्याद्वि॒षं निर॑वोच॒म्प्राञ्ज॑नादु॒त प॑र्ण॒धेः।\nअ॑पा॒ष्ठाच्छृङ्गा॒त्कुल्म॑ला॒न्निर॑वोचम॒हम्वि॒षम् ।।",

@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 7,
+        "sukta": 73,
+        "mantra": 3,
+        "printed_number": 3
+    },
     "number": 3,
     "printed_number": 3,
     "text": "इ॒वाहा॑कृतः॒ शुचि॑र्दे॒वेषु॑ य॒ज्ञो यो अ॒श्विनो॑श्चम॒सो दे॑व॒पानः॑।\nतमु॒ विश्वे॑ अ॒मृता॑सो जुषा॒णा ग॑न्ध॒र्वस्य॒ प्रत्या॒स्ना रि॑हन्ति ।।",

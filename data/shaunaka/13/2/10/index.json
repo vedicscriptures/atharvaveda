@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 13,
+        "sukta": 2,
+        "mantra": 10,
+        "printed_number": 10
+    },
     "number": 10,
     "printed_number": 10,
     "text": "उ॒द्यन्र॒श्मीना त॑नुषे॒ विश्वा॑ रु॒पाणि॑ पुष्यसि।\nउ॒भा स॑मु॒द्रौ क्रतु॑ना॒ वि भा॑सि॒ सर्वां॑ल्लो॒कान्प॑रि॒भूर्भ्राज॑मानः ।।",

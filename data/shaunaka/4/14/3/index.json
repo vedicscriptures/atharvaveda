@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 4,
+        "sukta": 14,
+        "mantra": 3,
+        "printed_number": 3
+    },
     "number": 3,
     "printed_number": 3,
     "text": "पृ॒ष्ठात्पृ॑थि॒व्या अ॒हम॒न्तरि॑क्ष॒मारु॑हम॒न्तरि॑क्षा॒द्दिव॒मारु॑हम्।\nदि॒वो नाक॑स्य पृ॒ष्ठात्स्व॑१र्ज्योति॑रगाम॒हम् ।।",

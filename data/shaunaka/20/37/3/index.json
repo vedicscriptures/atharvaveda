@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 20,
+        "sukta": 37,
+        "mantra": 3,
+        "printed_number": 3
+    },
     "number": 3,
     "printed_number": 3,
     "text": "त्वं धृ॑ष्णो धृष॒ता वी॒तह॑व्यं॒ प्रावो॒ विश्वा॑भिरू॒तिभिः॑ सु॒दास॑म्।\nप्र पौरु॑कुत्सिं त्र॒सद॑स्युमावः॒ क्षेत्र॑साता वृत्र॒हत्ये॑षु पू॒रुम् ।।",

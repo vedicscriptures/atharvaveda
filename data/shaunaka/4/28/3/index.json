@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 4,
+        "sukta": 28,
+        "mantra": 3,
+        "printed_number": 3
+    },
     "number": 3,
     "printed_number": 3,
     "text": "स॑हस्रा॒क्षौ वृ॑त्र॒हना॑ हुवे॒हं दू॒रेग॑व्यूती स्तु॒वन्ने॑म्यु॒ग्रौ।\nयाव॒स्येश॑थे द्वि॒पदो॒ यौ चतु॑ष्पद॒स्तौ नो॑ मुञ्चत॒मंह॑सः ।।",

@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 8,
+        "sukta": 9,
+        "mantra": 21,
+        "printed_number": 21
+    },
     "number": 21,
     "printed_number": 21,
     "text": "अ॒ष्ट जा॒ता भू॒ता प्र॑थम॒जा ऋ॒तस्या॒ष्टेन्द्र॑ ऋ॒त्विजो॒ दैव्या॒ ये।\nअ॒ष्टयो॑नि॒रदि॑तिर॒ष्टपु॑त्रास्त॒मीं रात्रि॑म॒भि ह॒व्यमे॑ति ।।",

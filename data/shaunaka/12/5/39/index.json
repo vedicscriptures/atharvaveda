@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 12,
+        "sukta": 5,
+        "mantra": 39,
+        "printed_number": 39
+    },
     "number": 39,
     "printed_number": 39,
     "text": "तस्या॑ आ॒हन॑नं कृ॒त्या मे॒निरा॒शस॑नं वल॒ग ऊब॑ध्यम् ।।",

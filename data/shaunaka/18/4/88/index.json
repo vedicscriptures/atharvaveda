@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 18,
+        "sukta": 4,
+        "mantra": 88,
+        "printed_number": 88
+    },
     "number": 88,
     "printed_number": 88,
     "text": "आ त्वा॑ग्न इधीमहि द्यु॒मन्तं॑ देवा॒जर॑म्।\nयद्घ॒ सा ते॒ पनी॑यसी स॒मिद्दी॒दय॑ति॒ द्यवि॑।\nइषं॑ स्तो॒तृभ्य॒ आ भ॑र ।।",

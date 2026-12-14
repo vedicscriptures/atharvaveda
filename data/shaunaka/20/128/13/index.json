@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 20,
+        "sukta": 128,
+        "mantra": 13,
+        "printed_number": 13
+    },
     "number": 13,
     "printed_number": 13,
     "text": "त्वं वृ॑षा॒क्षुं म॑घव॒न्नम्रं॑ म॒र्याकरो॒ रविः॑।\nत्वं रौ॑हि॒णं व्या॑स्यो॒ वि वृ॒त्रस्याभि॑न॒च्छिरः॑ ।।",

@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 4,
+        "sukta": 33,
+        "mantra": 7,
+        "printed_number": 7
+    },
     "number": 7,
     "printed_number": 7,
     "text": "द्विषो॑ नो विश्वतोमु॒खाति॑ ना॒वेव॑ पारय।\nअप॑ नः॒ शोशु॑चद॒घम् ।।",

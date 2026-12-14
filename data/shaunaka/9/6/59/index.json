@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 9,
+        "sukta": 6,
+        "mantra": 59,
+        "printed_number": 59
+    },
     "number": 59,
     "printed_number": 59,
     "text": "स उप॑हूतो लो॒केषु॑ भक्षय॒त्युप॑हूत॒स्तस्मि॒न्यद्दि॒वि विश्वरू॑पम् ।।",

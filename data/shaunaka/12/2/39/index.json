@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 12,
+        "sukta": 2,
+        "mantra": 39,
+        "printed_number": 39
+    },
     "number": 39,
     "printed_number": 39,
     "text": "ग्राह्या॑ गृ॒हाः सं सृ॑ज्यन्ते स्त्रि॒या यन्म्रि॒यते॒ पतिः॑।\nब्र॒ह्मैव वि॒द्वाने॒ष्यो॑३ यः क्र॒व्यादं॑ निरा॒दध॑त् ।।",

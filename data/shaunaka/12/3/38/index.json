@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 12,
+        "sukta": 3,
+        "mantra": 38,
+        "printed_number": 38
+    },
     "number": 38,
     "printed_number": 38,
     "text": "उपा॑स्तरी॒रक॑रो लो॒कमे॒तमु॒रुः प्र॑थता॒मस॑मः स्व॒र्गः।\nतस्मिं॑ छ्रयातै महि॒षः सु॑प॒र्णो दे॒वा ए॑नं दे॒वता॑भ्यः॒ प्र य॑छान् ।।",

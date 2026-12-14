@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 12,
+        "sukta": 2,
+        "mantra": 23,
+        "printed_number": 23
+    },
     "number": 23,
     "printed_number": 23,
     "text": "इ॒मं जी॒वेभ्यः॑ परि॒धिं द॑धामि॒ मैषां॒ नु गा॒दप॑रो॒ अर्थ॑मे॒तम्।\nश॒तं जीव॑न्तः श॒रदः॑ पुरू॒चीस्ति॒रो मृ॒त्युं द॑धता॒म्पर्व॑तेन ।।",

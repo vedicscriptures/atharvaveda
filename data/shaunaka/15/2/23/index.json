@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 15,
+        "sukta": 2,
+        "mantra": 23,
+        "printed_number": 23
+    },
     "number": 23,
     "printed_number": 23,
     "text": "श्यै॒ताय॑ च॒ वै स नौ॑ध॒साय॑ च सप्त॒र्षिभ्य॑श्च॒ सोमा॑य च॒ राज्ञ॒ आ वृ॑श्चते॒ य ए॒वं वि॒द्वांसं॒ व्रात्य॑मुप॒वद॑ति ।।",

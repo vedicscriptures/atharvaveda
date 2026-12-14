@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 10,
+        "sukta": 4,
+        "mantra": 1,
+        "printed_number": 1
+    },
     "number": 1,
     "printed_number": 1,
     "text": "इन्द्र॑स्य प्रथ॒मो रथो॑ दे॒वाना॒मप॑रो॒ रथो॒ वरु॑णस्य तृ॒तीय॒ इत्।\nअही॑नामप॒मा रथ॑ स्था॒नुमा॑र॒दथा॑र्षत् ।।",

@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 19,
+        "sukta": 56,
+        "mantra": 3,
+        "printed_number": 3
+    },
     "number": 3,
     "printed_number": 3,
     "text": "बृ॑ह॒द्गावासु॑रे॒भ्यो ऽधि॑ दे॒वानुपा॑वर्तत महि॒मान॑मि॒छन्।\nतस्मै॒ स्वप्ना॑य दधु॒राधि॑पत्यं त्रयस्त्रिं॒शासः॒ स्व॑रानशा॒नाः ।।",

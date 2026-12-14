@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 10,
+        "sukta": 1,
+        "mantra": 14,
+        "printed_number": 14
+    },
     "number": 14,
     "printed_number": 14,
     "text": "अप॑ क्राम॒ नान॑दती॒ विन॑द्धा गर्द॒भीव॑।\nक॒र्तॄन्न॑क्षस्वे॒तो नु॒त्ता ब्रह्म॑णा वी॒र्या॑वता ।।",

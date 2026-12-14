@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 8,
+        "sukta": 2,
+        "mantra": 9,
+        "printed_number": 9
+    },
     "number": 9,
     "printed_number": 9,
     "text": "दे॒वानां॑ हे॒तिह्परि॑ त्वा वृणक्तु पा॒रया॑मि त्वा॒ रज॑स॒ उत्त्वा॑ मृ॒त्योर॑पीपरम्।\nआ॒राद॒ग्निं क्र॒व्यादं॑ नि॒रूहं॑ जी॒वात॑वे ते परि॒धिं द॑धामि ।।",

@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 15,
+        "sukta": 7,
+        "mantra": 3,
+        "printed_number": 3
+    },
     "number": 3,
     "printed_number": 3,
     "text": "अैन॒मापो॑ गछ॒त्यैनं॑ श्र॒द्धा ग॑छ॒त्यैनं॑ व॒र्षं ग॑छति॒ य ए॒वं वेद॑ ।।",

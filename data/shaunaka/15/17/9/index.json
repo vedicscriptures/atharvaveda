@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 15,
+        "sukta": 17,
+        "mantra": 9,
+        "printed_number": 9
+    },
     "number": 9,
     "printed_number": 9,
     "text": "तस्य॒ व्रात्य॑स्य।\nयदा॑दि॒त्यम॑भिसंवि॒शन्त्य॑मावा॒स्यां॑ चै॒व पौ॑र्णमा॒सीं च॑ ।।",

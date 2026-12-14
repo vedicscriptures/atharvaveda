@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 20,
+        "sukta": 127,
+        "mantra": 11,
+        "printed_number": 11
+    },
     "number": 11,
     "printed_number": 11,
     "text": "इन्द्रः॑ का॒रुम॑बूबुध॒दुत्ति॑ष्ठ॒ वि च॑रा॒ जन॑म्।\nममेदु॒ग्रस्य॒ चर्कृ॑धि॒ सर्व॒ इत्ते॑ पृणाद॒रिः ।।",

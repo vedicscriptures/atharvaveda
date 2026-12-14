@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 14,
+        "sukta": 1,
+        "mantra": 23,
+        "printed_number": 23
+    },
     "number": 23,
     "printed_number": 23,
     "text": "पू॑र्वाप॒रं च॑रतो मा॒यैतौ शिशू॒ क्रीड॑न्तौ॒ परि॑ यातो ऽर्ण॒वम्।\nविश्वा॒न्यो भुव॑ना वि॒चष्ट॑ ऋ॒तूंर॒न्यो वि॒दध॑ज्जायसे॒ नवः॑ ।।",

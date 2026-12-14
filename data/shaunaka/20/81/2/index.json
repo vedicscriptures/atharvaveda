@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 20,
+        "sukta": 81,
+        "mantra": 2,
+        "printed_number": 2
+    },
     "number": 2,
     "printed_number": 2,
     "text": "आ प॑प्राथ महि॒ना कृष्ण्या॑ वृष॒न्विश्वा॑ शविष्ठ॒ शव॑सा।\nअ॒स्माँ अव॑ मघव॒न्गोम॑ति व्र॒जे वज्रि॑म्चि॒त्राभि॑रू॒तिभिः॑ ।।",

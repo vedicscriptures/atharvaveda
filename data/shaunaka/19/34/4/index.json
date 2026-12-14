@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 19,
+        "sukta": 34,
+        "mantra": 4,
+        "printed_number": 4
+    },
     "number": 4,
     "printed_number": 4,
     "text": "कृ॑त्या॒दूष॑ण ए॒वायमथो॑ अराति॒दूष॑णह्।\nअथो॒ सह॑स्वाञ्जङ्गि॒डः प्र न॒ आयु॑म्षि तारिषत् ।।",

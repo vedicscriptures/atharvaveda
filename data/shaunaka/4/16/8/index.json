@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 4,
+        "sukta": 16,
+        "mantra": 8,
+        "printed_number": 8
+    },
     "number": 8,
     "printed_number": 8,
     "text": "यः स॑मा॒भ्यो॑३ वरु॑णो॒ यो व्या॒भ्यो॑३ यः सं॑दे॒श्यो॑३ वरु॑णो॒ यो वि॑दे॒श्यो॑।\nयो दै॒वो वरु॑णो॒ यश्च॒ मानु॑षः ।।",

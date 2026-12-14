@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 4,
+        "sukta": 39,
+        "mantra": 8,
+        "printed_number": 8
+    },
     "number": 8,
     "printed_number": 8,
     "text": "दिशो॑ धे॒नव॒स्तासां॑ च॒न्द्रो व॒त्सः।\nता मे॑ च॒न्द्रेण॑ व॒त्सेनेष॒मूर्जं॒ कामं॑ दुहा॒मायुः॑ प्रथ॒मं प्र॒जां पोसं॑ र॒यिं स्वाहा॑ ।।",

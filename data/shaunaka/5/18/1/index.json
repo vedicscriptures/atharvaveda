@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 5,
+        "sukta": 18,
+        "mantra": 1,
+        "printed_number": 1
+    },
     "number": 1,
     "printed_number": 1,
     "text": "नैतां ते॑ दे॒वा अ॑ददु॒स्तुभ्यं॑ नृपते॒ अत्त॑वे।\nमा ब्रा॑ह्म॒णस्य॑ राजन्य॒ गां जि॑घत्सो अना॒द्याम् ।।",

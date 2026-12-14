@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 6,
+        "sukta": 35,
+        "mantra": 2,
+        "printed_number": 2
+    },
     "number": 2,
     "printed_number": 2,
     "text": "वै॑श्वान॒रो न॒ आग॑मदि॒मं य॒ज्ञं स॒जूरुप॑।\nअ॒ग्निरु॒क्थेष्वंह॑सु ।।",

@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 8,
+        "sukta": 6,
+        "mantra": 20,
+        "printed_number": 20
+    },
     "number": 20,
     "printed_number": 20,
     "text": "परि॑सृष्टं धरयतु॒ यद्धि॒तं माव॑ पादि॒ तत्।\nगर्भं॑ त उ॒ग्रौ र॑क्षताम्भेष॒जौ नी॑विभा॒र्यौ॑ ।।",

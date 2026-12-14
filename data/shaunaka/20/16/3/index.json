@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 20,
+        "sukta": 16,
+        "mantra": 3,
+        "printed_number": 3
+    },
     "number": 3,
     "printed_number": 3,
     "text": "सा॑ध्व॒र्या अ॑ति॒थिनी॑रिषि॒रा स्पा॒र्हाः सु॒वर्णा॑ अनव॒द्यरू॑पाः।\nबृह॒स्पतिः॒ पर्व॑तेभ्यो वि॒तूर्या॒ निर्गा ऊ॑पे॒ यव॑मिव स्थि॒विभ्य॑ह् ।।",

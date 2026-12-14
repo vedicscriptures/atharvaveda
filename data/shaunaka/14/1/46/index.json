@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 14,
+        "sukta": 1,
+        "mantra": 46,
+        "printed_number": 46
+    },
     "number": 46,
     "printed_number": 46,
     "text": "जी॒वं रु॑दन्ति॒ वि न॑यन्त्यध्व॒रं दी॒र्घामनु॒ प्रसि॑तिं दीध्यु॒र्नरः॑।\nवा॒मं पि॒तृभ्यो॒ य इ॒दं स॑मीरि॒रे मयः॒ पति॑भ्यो ज॒नये॑ परि॒ष्वजे॑ ।।",

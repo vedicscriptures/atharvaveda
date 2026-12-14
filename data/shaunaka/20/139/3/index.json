@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 20,
+        "sukta": 139,
+        "mantra": 3,
+        "printed_number": 3
+    },
     "number": 3,
     "printed_number": 3,
     "text": "ये वा॒म्दंसां॑स्यश्विना॒ विप्रा॑सः परिमामृ॒शुः।\nए॒वेत्का॒ण्वस्य॑ बोधतम् ।।",

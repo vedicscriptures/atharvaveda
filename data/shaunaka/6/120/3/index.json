@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 6,
+        "sukta": 120,
+        "mantra": 3,
+        "printed_number": 3
+    },
     "number": 3,
     "printed_number": 3,
     "text": "यत्रा॑ सु॒हार्दः॑ सु॒कृतो॒ मद॑न्ति वि॒हाय॒ रोगं॑ त॒न्व॑१ः॒ स्वायाः॑।\nअश्लो॑ना॒ अङ्गै॒रह्रु॑ताः स्व॒र्गे तत्र॑ पश्येम पि॒तरौ॑ च पु॒त्रान् ।।",

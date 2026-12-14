@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 7,
+        "sukta": 20,
+        "mantra": 5,
+        "printed_number": 5
+    },
     "number": 5,
     "printed_number": 5,
     "text": "एमं य॒ज्ञमनु॑मतिर्जगाम सुक्षे॒त्रता॑यै सुवी॒रता॑यै॒ सुजा॑तम्।\nभ॒द्रा ह्य॑स्याः॒ प्रम॑तिर्ब॒भूव॒ सेमम्य॒ज्ञम॑वतु दे॒वगो॑पा ।।",

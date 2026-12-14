@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 6,
+        "sukta": 5,
+        "mantra": 1,
+        "printed_number": 1
+    },
     "number": 1,
     "printed_number": 1,
     "text": "उदे॑नमुत्त॒रं न॒याग्ने॑ घृ॒तेना॑हुत।\nसमे॑नं॒ वर्च॑सा सृज प्र॒जया॑ च ब॒हुं कृ॑धि ।।",

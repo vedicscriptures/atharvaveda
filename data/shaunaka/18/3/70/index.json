@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 18,
+        "sukta": 3,
+        "mantra": 70,
+        "printed_number": 70
+    },
     "number": 70,
     "printed_number": 70,
     "text": "पुन॑र्देहि वनस्पते॒ य ए॒ष निहि॑त॒स्त्वयि॑।\nयथा॑ य॒मस्य॒ साद॑न॒ आसा॑तौ वि॒दथा॒ वद॑न् ।।",

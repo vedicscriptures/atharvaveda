@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 10,
+        "sukta": 9,
+        "mantra": 7,
+        "printed_number": 7
+    },
     "number": 7,
     "printed_number": 7,
     "text": "ये ते॑ देवि शमि॒तारः॑ प॒क्तारो॒ ये च॑ ते॒ जनाः॑।\nते त्वा॒ सर्वे॑ गोप्स्यन्ति॒ मैभ्यो॑ भैषीः शतौदने ।।",

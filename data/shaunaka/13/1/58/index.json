@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 13,
+        "sukta": 1,
+        "mantra": 58,
+        "printed_number": 58
+    },
     "number": 58,
     "printed_number": 58,
     "text": "यो अ॒द्य दे॑व सूर्य॒ त्वां च॒ मां चा॑न्त॒राय॑ति।\nदु॒ष्वप्न्यं॒ तस्मिं॒ छम॑लं दुरि॒तानि॑ च मृज्महे ।।",

@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 14,
+        "sukta": 1,
+        "mantra": 63,
+        "printed_number": 63
+    },
     "number": 63,
     "printed_number": 63,
     "text": "मा हिं॑सिष्टं कुमा॒र्य॑१ं॒ स्थूणे॑ दे॒वकृ॑ते प॒थि।\nशाला॑या दे॒व्या द्वारं॑ स्यो॒नं कृ॑ण्मो वधूप॒थम् ।।",

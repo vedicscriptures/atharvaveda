@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 20,
+        "sukta": 136,
+        "mantra": 2,
+        "printed_number": 2
+    },
     "number": 2,
     "printed_number": 2,
     "text": "यदा॑ स्थू॒लेन॒ पस॑साणौ मु॒ष्का उपा॑वधीत्।\nविष्व॑ञ्चा व॒स्या वर्ध॑तः॒ सिक॑तास्वेव॒ गर्द॑भौ ।।",

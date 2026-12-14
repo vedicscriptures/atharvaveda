@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 13,
+        "sukta": 1,
+        "mantra": 9,
+        "printed_number": 9
+    },
     "number": 9,
     "printed_number": 9,
     "text": "यास्ते॒ रुहः॑ प्र॒रुहो॒ यास्त॑ आ॒रुहो॒ याभि॑रापृ॒णासि॒ दिव॑म॒न्तरि॑क्षम्।\nतासां॒ ब्रह्म॑णा॒ पय॑सा ववृधा॒नो वि॒शि रा॒ष्ट्रे जा॑गृहि॒ रोहि॑तस्य ।।",

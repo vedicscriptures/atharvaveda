@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 20,
+        "sukta": 122,
+        "mantra": 2,
+        "printed_number": 2
+    },
     "number": 2,
     "printed_number": 2,
     "text": "आ घ॒ त्वावा॒न्त्मना॒प्त स्तो॒तृभ्यो॑ धृष्णविया॒नः।\nऋ॒णोरक्षं॒ न च॑क्र॒योः॑ ।।",

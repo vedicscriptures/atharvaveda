@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 14,
+        "sukta": 2,
+        "mantra": 33,
+        "printed_number": 33
+    },
     "number": 33,
     "printed_number": 33,
     "text": "उत्ति॑ष्ठे॒तो वि॑श्वावसो॒ नम॑सेडामहे त्वा।\nजा॒मिमि॑छ पितृ॒षदं॒ न्य॑क्तां॒ स ते॑ भा॒गो ज॒नुषा॒ तस्य॑ विद्धि ।।",

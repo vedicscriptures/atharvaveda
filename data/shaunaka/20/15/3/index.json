@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 20,
+        "sukta": 15,
+        "mantra": 3,
+        "printed_number": 3
+    },
     "number": 3,
     "printed_number": 3,
     "text": "अ॒स्मै भी॒माय॒ नम॑सा॒ सम॑ध्व॒र उषो॒ न शु॑भ्र॒ आ भ॑रा॒ पनी॑यसे।\nयस्य॒ धाम॒ श्रव॑से॒ नामे॑न्द्रि॒यं ज्योति॒रका॑रि ह॒रितो॒ नाय॑से ।।",

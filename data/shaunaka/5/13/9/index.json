@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 5,
+        "sukta": 13,
+        "mantra": 9,
+        "printed_number": 9
+    },
     "number": 9,
     "printed_number": 9,
     "text": "क॒र्णा श्वा॒वित्तद॑ब्रवीद्गि॒रेर॑वचरन्ति॒का।\nयाः काश्चे॒माः ख॑नि॒त्रिमा॒स्तासा॑मर॒सत॑मं वि॒षम् ।।",

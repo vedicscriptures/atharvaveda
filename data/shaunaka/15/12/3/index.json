@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 15,
+        "sukta": 12,
+        "mantra": 3,
+        "printed_number": 3
+    },
     "number": 3,
     "printed_number": 3,
     "text": "स चा॑तिसृ॒जेज्जु॑हु॒यान्न चा॑तिसृ॒जेन्न जु॑हुयात् ।।",

@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 19,
+        "sukta": 9,
+        "mantra": 9,
+        "printed_number": 9
+    },
     "number": 9,
     "printed_number": 9,
     "text": "नक्ष॑त्रमु॒ल्काभिह॑तं॒ शम॑स्तु नः॒ शं नो॑ ऽभिचा॒राः शमु॑ सन्तु कृ॒त्याः।\nशं नो॒ निखा॑ता व॒ल्गाः शमु॒ल्का दे॑शोपस॒र्गाः शमु॑ नो भवन्तु ।।",

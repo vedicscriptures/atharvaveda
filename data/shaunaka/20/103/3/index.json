@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 20,
+        "sukta": 103,
+        "mantra": 3,
+        "printed_number": 3
+    },
     "number": 3,
     "printed_number": 3,
     "text": "अछ॒ हि त्वा॑ सहसः सूनो अङ्गिरः॒ स्रुच॒श्चर॑न्त्यध्व॒रे।\nऊ॒र्जो नपा॑तं घृ॒तके॑शमीमहे॒ ऽग्निं य॒ज्ञेषु॑ पू॒र्व्यम् ।।",

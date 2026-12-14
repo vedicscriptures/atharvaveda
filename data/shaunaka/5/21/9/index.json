@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 5,
+        "sukta": 21,
+        "mantra": 9,
+        "printed_number": 9
+    },
     "number": 9,
     "printed_number": 9,
     "text": "ज्या॑घो॒षा दु॑न्दु॒भयो॒ ऽभि क्रो॑शन्तु॒ या दिशः॑।\nसेनाः॒ परा॑जिता य॒तीर॒मित्रा॑णामनीक॒शः ।।",

@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 12,
+        "sukta": 4,
+        "mantra": 47,
+        "printed_number": 47
+    },
     "number": 47,
     "printed_number": 47,
     "text": "त्रीणि॒ वै व॑शाजा॒तानि॑ विलि॒प्ती सू॒तव॑शा व॒शा।\nताः प्र य॑छेद्ब्र॒ह्मभ्यः॒ सो ऽना॑व्र॒स्कः प्र॒जाप॑तौ ।।",

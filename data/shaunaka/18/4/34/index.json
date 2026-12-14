@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 18,
+        "sukta": 4,
+        "mantra": 34,
+        "printed_number": 34
+    },
     "number": 34,
     "printed_number": 34,
     "text": "एनी॑र्धा॒ना हरि॑णीः॒ श्येनी॑रस्य कृ॒ष्णा धा॒ना रोहि॑णीर्धे॒नव॑स्ते।\nति॒लव॑त्सा॒ ऊर्ज॑म॒स्मै दुहा॑ना वि॒श्वाहा॑ स॒न्त्वन॑पस्पुरन्तीः ।।",

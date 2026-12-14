@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 4,
+        "sukta": 22,
+        "mantra": 4,
+        "printed_number": 4
+    },
     "number": 4,
     "printed_number": 4,
     "text": "अ॒स्मै द्या॑वापृथिवी॒ भूरि॑ वा॒मं दु॑हाथां घर्म॒दुघे॑ इ॒व धे॒नू।\nअ॒यं राजा॑ प्रि॒य इन्द्र॑स्य भूयात्प्रि॒यो गवा॒मोष॑धीनां पशू॒नाम् ।।",

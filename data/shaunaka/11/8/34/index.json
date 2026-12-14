@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 11,
+        "sukta": 8,
+        "mantra": 34,
+        "printed_number": null
+    },
     "number": 34,
     "printed_number": null,
     "text": "अ॒प्सु स्ती॒मासु॑ वृ॒द्धासु॒ शरी॑रमन्त॒रा हि॒तम्।\nतस्मिं॒ छवो ऽधि॑ अन्त॒रा तस्मा॒च्छवो ऽध्यु॑च्यते ।।",

@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 14,
+        "sukta": 2,
+        "mantra": 51,
+        "printed_number": 51
+    },
     "number": 51,
     "printed_number": 51,
     "text": "ये अन्ता॒ याव॑तीः॒ सिचो॒ य ओत॑वो॒ ये च॒ तन्त॑वः।\nवासो॒ यत्पत्नी॑भिरु॒तं तन्न॑ स्यो॒नमुप॑ स्पृशात् ।।",

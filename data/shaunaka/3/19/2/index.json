@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 3,
+        "sukta": 19,
+        "mantra": 2,
+        "printed_number": 2
+    },
     "number": 2,
     "printed_number": 2,
     "text": "सम॒हमे॒षां रा॒ष्ट्रं स्या॑मि॒ समोजो॑ वी॒र्य॑१ं॒ बल॑म्।\nवृ॒श्चामि॒ शत्रू॑णां बा॒हून॒नेन॑ ह॒विषा॑ अ॒हम् ।।",

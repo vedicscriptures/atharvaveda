@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 18,
+        "sukta": 4,
+        "mantra": 61,
+        "printed_number": 61
+    },
     "number": 61,
     "printed_number": 61,
     "text": "अक्ष॒न्नमी॑मदन्त॒ ह्यव॑ प्रि॒याँ अ॑धूषत।\nअस्तो॑षत॒ स्वभा॑नवो॒ विप्रा॒ यवि॑ष्ठा ईमहे ।।",

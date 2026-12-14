@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 20,
+        "sukta": 20,
+        "mantra": 6,
+        "printed_number": 6
+    },
     "number": 6,
     "printed_number": 6,
     "text": "इन्द्र॑श्च मृ॒लया॑ति नो॒ न नः॑ प॒श्चाद॒घं न॑शत्।\nभ॒द्रं भ॑वाति नः पु॒रः ।।",

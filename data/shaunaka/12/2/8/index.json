@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 12,
+        "sukta": 2,
+        "mantra": 8,
+        "printed_number": 8
+    },
     "number": 8,
     "printed_number": 8,
     "text": "क्र॒व्याद॑म॒ग्निं प्र हि॑णोमि दू॒रम्य॒मरा॑ज्ञो गछतु रिप्रवा॒हः।\nइ॒हायमित॑रो जा॒तवे॑दा दे॒वो दे॒वेभ्यो॑ ह॒व्यं व॑हतु प्रजा॒नन् ।।",

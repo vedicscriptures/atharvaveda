@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 13,
+        "sukta": 1,
+        "mantra": 32,
+        "printed_number": 32
+    },
     "number": 32,
     "printed_number": 32,
     "text": "उ॒द्यंस्त्वं दे॑व सूर्य स॒पत्ना॒नव॑ मे जहि।\nअवै॑ना॒नश्म॑ना जहि॒ ते य॑न्त्वध॒मं तमः॑ ।।",

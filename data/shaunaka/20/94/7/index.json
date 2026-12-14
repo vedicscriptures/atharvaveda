@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 20,
+        "sukta": 94,
+        "mantra": 7,
+        "printed_number": 7
+    },
     "number": 7,
     "printed_number": 7,
     "text": "ए॒वैवापा॒गप॑रे सन्तु दू॒ध्यो ऽश्वा॒ येषां॑ दु॒र्युग॑ आयुयु॒ज्रे।\nइ॒त्था ये प्रागुप॑रे सन्ति दा॒वने॑ पु॒रूणि॒ यत्र॑ व॒युना॑नि॒ भोज॑ना ।।",

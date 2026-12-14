@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 4,
+        "sukta": 6,
+        "mantra": 3,
+        "printed_number": 3
+    },
     "number": 3,
     "printed_number": 3,
     "text": "सु॑प॒र्णस्त्वा॑ ग॒रुत्मा॒न्विष॑ प्रथ॒ममा॑वयत्।\nनामी॑मदो॒ नारू॑रुप उ॒तास्मा॑ अभवः पि॒तुः ।।",

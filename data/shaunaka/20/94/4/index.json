@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 20,
+        "sukta": 94,
+        "mantra": 4,
+        "printed_number": 4
+    },
     "number": 4,
     "printed_number": 4,
     "text": "ए॒वा पतिं॑ द्रोण॒साचं॒ सचे॑तसमू॒र्ज स्क॒म्भं ध॒रुण॒ आ वृ॑षायसे।\nओजः॑ कृष्व॒ सं गृ॑भाय॒ त्वे अप्यसो॒ यथा॑ केनि॒पाना॑मि॒नो वृ॒धे ।।",

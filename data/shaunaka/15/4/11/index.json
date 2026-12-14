@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 15,
+        "sukta": 4,
+        "mantra": 11,
+        "printed_number": 11
+    },
     "number": 11,
     "printed_number": 11,
     "text": "शा॑र॒दौ मासौ॑ गो॒प्तारा॒वकु॑र्वं छ्यै॒तं च॑ नौध॒सं चा॑नुष्ठा॒तारौ॑ ।।",

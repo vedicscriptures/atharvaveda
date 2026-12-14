@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 8,
+        "sukta": 10,
+        "mantra": 12,
+        "printed_number": 11
+    },
     "number": 12,
     "printed_number": 11,
     "text": "तस्या॒ इन्द्रो॑ व॒त्स आसी॑द्गाय॒त्र्य॑भि॒धान्य॒भ्रमूधः॑ ।।",

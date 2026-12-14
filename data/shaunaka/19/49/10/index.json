@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 19,
+        "sukta": 49,
+        "mantra": 10,
+        "printed_number": 10
+    },
     "number": 10,
     "printed_number": 10,
     "text": "प्र पा॑दौ॒ न यथाय॑ति॒ प्र हस्तौ॒ न यथाशि॑षत्।\nयो म॑लि॒म्लुरु॒पाय॑ति॒ स संपि॑ष्टो॒ अपा॑यति।\nअपा॑यति॒ स्वपा॑यति॒ शुष्के॑ स्था॒णावपा॑यति ।।",

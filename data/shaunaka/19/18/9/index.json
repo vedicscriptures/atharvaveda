@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 19,
+        "sukta": 18,
+        "mantra": 9,
+        "printed_number": 9
+    },
     "number": 9,
     "printed_number": 9,
     "text": "प्र॒जाप॑तिं॒ ते प्र॒जन॑नवन्तमृछन्तु।\nये मा॑घा॒यवो॑ ध्रु॒वाया॑ दि॒शो ऽभि॒दासा॑न् ।।",

@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 20,
+        "sukta": 136,
+        "mantra": 6,
+        "printed_number": 6
+    },
     "number": 6,
     "printed_number": 6,
     "text": "म॑हान॒ग्न्यु॑लूखलमति॒क्राम॑न्त्यब्रवीत्।\nयथा॒ तव॑ वनस्पते॒ निर॑घ्नन्ति॒ तथै॑वेति ।।",

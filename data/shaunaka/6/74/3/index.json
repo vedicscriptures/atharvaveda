@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 6,
+        "sukta": 74,
+        "mantra": 3,
+        "printed_number": 3
+    },
     "number": 3,
     "printed_number": 3,
     "text": "यथा॑दि॒त्या वसु॑भिः सम्बभू॒वुर्म॒रुद्भि॑रु॒ग्रा अहृ॑णीयमानाः।\nए॒वा त्रि॑णाम॒न्नहृ॑णीयमान इ॒मान्जना॒न्त्संम॑नसस्कृधी॒ह ।।",

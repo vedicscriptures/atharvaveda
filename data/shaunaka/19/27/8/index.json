@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 19,
+        "sukta": 27,
+        "mantra": 8,
+        "printed_number": 8
+    },
     "number": 8,
     "printed_number": 8,
     "text": "आयु॑षायुः॒कृतां॑ जी॒वायु॑ष्मान्जीव॒ मा मृ॑थाः।\nप्रा॒णेना॑त्म॒न्वता॑म्जीव मा मृ॒त्योरुद॑गा॒ वश॑म् ।।",

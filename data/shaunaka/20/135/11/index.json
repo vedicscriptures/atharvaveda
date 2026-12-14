@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 20,
+        "sukta": 135,
+        "mantra": 11,
+        "printed_number": 11
+    },
     "number": 11,
     "printed_number": 11,
     "text": "त्वमि॑न्द्र श॒र्मरि॑णा ह॒व्यं पारा॑वतेभ्यः।\nविप्रा॑य स्तुव॒ते व॑सु॒वनिं॑ दुरश्रव॒से व॑ह ।।",

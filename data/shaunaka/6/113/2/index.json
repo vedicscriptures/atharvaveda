@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 6,
+        "sukta": 113,
+        "mantra": 2,
+        "printed_number": 2
+    },
     "number": 2,
     "printed_number": 2,
     "text": "मरी॑चीर्धू॒मान्प्र वि॒शानु॑ पाप्मन्नुदा॒रान्ग॑छो॒त वा॑ नीहा॒रान्।\nन॒दीनं॒ पेना॒मनु॒ तान्वि न॑श्य भ्रूण॒घ्नि पू॑षन्दुरि॒तानि॑ मृक्ष्व ।।",

@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 6,
+        "sukta": 130,
+        "mantra": 4,
+        "printed_number": 4
+    },
     "number": 4,
     "printed_number": 4,
     "text": "उन्मा॑दयत मरुत॒ उद॑न्तरिक्ष मादय।\nअग्न॒ उन्मा॑दया॒ त्वम॒सौ मामनु॑ शोचतु ।।",

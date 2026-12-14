@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 10,
+        "sukta": 10,
+        "mantra": 31,
+        "printed_number": 31
+    },
     "number": 31,
     "printed_number": 31,
     "text": "व॒शाया॑ दु॒ग्धं पी॒त्वा सा॒ध्या वस॑वश्च ये।\nते वै ब्र॒ध्नस्य॑ वि॒ष्टपि॒ पयो॑ अस्या॒ उपा॑सते ।।",

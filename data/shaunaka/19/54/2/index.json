@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 19,
+        "sukta": 54,
+        "mantra": 2,
+        "printed_number": 2
+    },
     "number": 2,
     "printed_number": 2,
     "text": "का॒लेन॒ वातः॑ पवते का॒लेन॑ पृथि॒वी म॒ही।\nद्यौर्म॒ही का॒ल आहि॑ता ।।",

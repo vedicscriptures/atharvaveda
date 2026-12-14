@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 13,
+        "sukta": 2,
+        "mantra": 13,
+        "printed_number": 13
+    },
     "number": 13,
     "printed_number": 13,
     "text": "उ॒भावन्तौ॒ सम॑र्षसि व॒त्सः सं॑मा॒तरा॑विव।\nन॒न्वे॑३तदि॒तः पु॒रा ब्रह्म॑ दे॒वा अ॒मी वि॑दुः ।।",

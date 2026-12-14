@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 12,
+        "sukta": 4,
+        "mantra": 8,
+        "printed_number": 8
+    },
     "number": 8,
     "printed_number": 8,
     "text": "यद॑स्या॒ गोप॑तौ स॒त्या लोम॒ ध्वाङ्क्षो॒ अजी॑हिडत्।\nततः॑ कुमा॒रा म्रि॑यन्ते॒ यक्ष्मो॑ विन्दत्यनाम॒नात् ।।",

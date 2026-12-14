@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 12,
+        "sukta": 2,
+        "mantra": 4,
+        "printed_number": 4
+    },
     "number": 4,
     "printed_number": 4,
     "text": "यद्य॒ग्निः क्र॒व्याद्यदि॒ वा व्या॒घ्र इ॒मं गो॒ष्ठं प्र॑वि॒वेशान्यो॑काः।\nतं माषा॑ज्यं कृ॒त्वा प्र हि॑णोमि दू॒रं स ग॑छत्वप्सु॒षदो ऽप्य॒ग्नीन् ।।",

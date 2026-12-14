@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 9,
+        "sukta": 5,
+        "mantra": 5,
+        "printed_number": 5
+    },
     "number": 5,
     "printed_number": 5,
     "text": "ऋ॒चा कु॒म्भीमध्य॒ग्नौ श्र॑या॒म्या सि॑ञ्चोद॒कमव॑ धेह्येनम्।\nप॒र्याध॑त्ता॒ग्निना॑ शमितारः सृ॒तो ग॑छतु सु॒कृतां॒ यत्र॑ लो॒कः ।।",

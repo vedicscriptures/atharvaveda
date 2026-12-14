@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 18,
+        "sukta": 4,
+        "mantra": 52,
+        "printed_number": 52
+    },
     "number": 52,
     "printed_number": 52,
     "text": "एदं ब॒र्हिर॑सदो॒ मेध्यो॑ ऽभूः॒ प्रति॑ त्वा जानन्तु पि॒तरः॒ परे॑तम्।\nय॑थाप॒रु त॒न्व॑१ं॒ सं भ॑रस्व गात्राणि ते॒ ब्रह्म॑णा कल्पयामि ।।",

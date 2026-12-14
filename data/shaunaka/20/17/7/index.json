@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 20,
+        "sukta": 17,
+        "mantra": 7,
+        "printed_number": 7
+    },
     "number": 7,
     "printed_number": 7,
     "text": "आपो॒ न सिन्धु॑म॒भि यत्स॒मक्ष॑र॒न्त्सोमा॑स॒ इन्द्रं॑ कु॒ल्या इ॑व ह्र॒दम्।\nवर्ध॑न्ति॒ विप्रा॒ महो॑ अस्य॒ साद॑ने॒ यवं॒ न वृ॒ष्टिर्दि॒व्येन॒ दानु॑ना ।।",

@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 6,
+        "sukta": 83,
+        "mantra": 3,
+        "printed_number": 3
+    },
     "number": 3,
     "printed_number": 3,
     "text": "अ॒सूति॑का रामाय॒ण्य॑प॒चित्प्र प॑तिष्यति।\nग्लौरि॒तः प्र प॑तिष्यति॒ स ग॑लु॒न्तो न॑शिष्यति ।।",

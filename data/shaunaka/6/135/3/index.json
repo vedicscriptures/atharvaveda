@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 6,
+        "sukta": 135,
+        "mantra": 3,
+        "printed_number": 3
+    },
     "number": 3,
     "printed_number": 3,
     "text": "यद्गिरा॑मि॒ सं गिरा॑मि समु॒द्र इ॑व संगि॒रः।\nप्रा॒णान॒मुष्य॑ सं॒गीर्य॒ सं गि॑रामो अ॒मुम्व॒यम् ।।",

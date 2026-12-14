@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 11,
+        "sukta": 8,
+        "mantra": 3,
+        "printed_number": null
+    },
     "number": 3,
     "printed_number": null,
     "text": "दश॑ सा॒कम॑जायन्त दे॒वा दे॒वेभ्यः॑ पु॒रा।\nयो वै तान्वि॒द्यात्प्र॒त्यक्षं॒ स वा अ॒द्य म॒हद्व॑देत् ।।",

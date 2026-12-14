@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 8,
+        "sukta": 9,
+        "mantra": 6,
+        "printed_number": 6
+    },
     "number": 6,
     "printed_number": 6,
     "text": "वै॑श्वान॒रस्य॑ प्रति॒मोपरि॒ द्यौर्याव॒द्रोद॑सी विबबा॒धे अ॒ग्निः।\nततः॑ ष॒ष्ठादामुतो॑ यन्ति॒ स्तोमा॒ उदि॒तो य॑न्त्य॒भि ष॒ष्ठमह्नः॑ ।।",

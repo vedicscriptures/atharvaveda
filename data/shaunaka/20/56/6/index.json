@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 20,
+        "sukta": 56,
+        "mantra": 6,
+        "printed_number": 6
+    },
     "number": 6,
     "printed_number": 6,
     "text": "ए॒ते त॑ इन्द्र ज॒न्तवो॑ विश्वं पुष्यन्ति॒ वार्य॑म्।\nअ॒न्तर्हि ख्यो जना॑नाम॒र्यो वेदो॒ अदा॑शुषां॒ तेषां॑ नो॒ वेद॒ आ भ॑र ।।",

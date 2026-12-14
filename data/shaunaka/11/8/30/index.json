@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 11,
+        "sukta": 8,
+        "mantra": 30,
+        "printed_number": null
+    },
     "number": 30,
     "printed_number": null,
     "text": "या आपो॒ याश्च॑ दे॒वता॒ या वि॒राट्ब्रह्म॑णा स॒ह।\nशरी॑रं॒ ब्रह्म॒ प्रावि॑श॒च्छरी॒रे ऽधि॑ प्र॒जाप॑तिः ।।",

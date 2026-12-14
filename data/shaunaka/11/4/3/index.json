@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 11,
+        "sukta": 4,
+        "mantra": 3,
+        "printed_number": null
+    },
     "number": 3,
     "printed_number": null,
     "text": "यत्प्रा॒ण स्त॑नयि॒त्नुना॑भि॒क्रन्द॒त्योष॑धीः।\nप्र वी॑यन्ते॒ गर्भा॑न्दध॒ते ऽथो॑ ब॒ह्वीर्वि जा॑यन्ते ।।",

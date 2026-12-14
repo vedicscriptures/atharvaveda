@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 18,
+        "sukta": 4,
+        "mantra": 51,
+        "printed_number": 51
+    },
     "number": 51,
     "printed_number": 51,
     "text": "इ॒दं पि॒तृभ्यः॒ प्र भ॑रामि ब॒र्हिर्जी॒वं दे॒वेभ्य॒ उत्त॑रं स्तृणामि।\nतदा रो॑ह पुरुष॒ मेध्यो॒ भव॒न्प्रति॑ त्वा जानन्तु पि॒तर॒ह्परे॑तम् ।।",

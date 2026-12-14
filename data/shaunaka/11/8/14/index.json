@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 11,
+        "sukta": 8,
+        "mantra": 14,
+        "printed_number": null
+    },
     "number": 14,
     "printed_number": null,
     "text": "ऊ॒रू पादा॑वष्ठी॒वन्तौ॒ शिरो॒ हस्ता॒वथो॒ मुख॑म्।\nपृ॒ष्टीर्ब॑र्जह्ये पा॒र्श्वे कस्तत्सम॑दधा॒दृषिः॑ ।।",

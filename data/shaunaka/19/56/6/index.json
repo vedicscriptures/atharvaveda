@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 19,
+        "sukta": 56,
+        "mantra": 6,
+        "printed_number": 6
+    },
     "number": 6,
     "printed_number": 6,
     "text": "वि॒द्म ते॒ सर्वाः॑ परि॒जाः पु॒रस्ता॑द्वि॒द्म स्व॑प्न॒ यो अ॑धि॒पा इ॒हा ते॑।\nय॑श॒श्विनो॑ नो॒ यश॑से॒ह पा॑ह्या॒राद्द्वि॒षेभि॒रप॑ याहि दू॒रम् ।।",

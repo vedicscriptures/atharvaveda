@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 7,
+        "sukta": 76,
+        "mantra": 2,
+        "printed_number": 2
+    },
     "number": 2,
     "printed_number": 2,
     "text": "या ग्रैव्या॑ अप॒चितो ऽथो॒ या उ॑पप॒क्ष्याः॑।\nवि॒जाम्नि॒ या अ॑प॒चितः॑ स्वयं॒स्रसः॑ ।।",

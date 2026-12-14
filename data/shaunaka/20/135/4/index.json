@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 20,
+        "sukta": 135,
+        "mantra": 4,
+        "printed_number": 4
+    },
     "number": 4,
     "printed_number": 4,
     "text": "वी॑मे दे॒वा अ॑क्रंस॒ताध्व॒र्यो क्षि॒प्रं प्र॒चर॑।\nसु॑स॒त्यमिद्गवा॑म॒स्यसि॑ प्रखु॒दसि॑ ।।",

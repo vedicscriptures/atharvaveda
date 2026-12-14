@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 8,
+        "sukta": 9,
+        "mantra": 5,
+        "printed_number": 5
+    },
     "number": 5,
     "printed_number": 5,
     "text": "बृ॑ह॒ती परि॒ मात्रा॑या मा॒तुर्मात्राधि॒ निर्मि॑ता।\nमा॒या ह॑ जज्ञे मा॒याया॑ मा॒याया॒ मात॑ली॒ परि॑ ।।",

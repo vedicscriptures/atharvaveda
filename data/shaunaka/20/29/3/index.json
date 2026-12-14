@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 20,
+        "sukta": 29,
+        "mantra": 3,
+        "printed_number": 3
+    },
     "number": 3,
     "printed_number": 3,
     "text": "अ॒पां पेने॑न॒ नमु॑चेः॒ शिर॑ इ॒न्द्रोद॑वर्तयः।\nविश्वा॒ यदज॑य॒ स्पृधः॑ ।।",

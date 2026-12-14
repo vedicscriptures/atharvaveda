@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 7,
+        "sukta": 20,
+        "mantra": 2,
+        "printed_number": 2
+    },
     "number": 2,
     "printed_number": 2,
     "text": "अन्विद॑नुमते॒ त्वं मंस॑से॒ शं च॑ नस्कृधि।\nजुषस्व॑ ह॒व्यमाहु॑तं प्र॒जां दे॑वि ररास्व नः ।।",

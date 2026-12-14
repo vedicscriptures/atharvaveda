@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 20,
+        "sukta": 134,
+        "mantra": 3,
+        "printed_number": 3
+    },
     "number": 3,
     "printed_number": 3,
     "text": "इ॒हेत्थ प्रागपा॒गुद॑ग॒धरा॒क्स्थाली॑पाको॒ वि ली॑यते ।।",

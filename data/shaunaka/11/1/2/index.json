@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 11,
+        "sukta": 1,
+        "mantra": 2,
+        "printed_number": null
+    },
     "number": 2,
     "printed_number": null,
     "text": "कृ॑णु॒त धू॒मं वृ॑षणः सखा॒यो ऽद्रो॑घाविता॒ वाच॒मछ॑।\nअ॒यम॒ग्निः पृ॑तना॒षात्सु॒वीरो॒ येन॑ दे॒वा अस॑हन्त॒ दस्यू॑न् ।।",

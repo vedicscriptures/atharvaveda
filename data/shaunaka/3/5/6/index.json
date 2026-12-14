@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 3,
+        "sukta": 5,
+        "mantra": 6,
+        "printed_number": 6
+    },
     "number": 6,
     "printed_number": 6,
     "text": "ये धीवा॑नो रथका॒राः क॒र्मारा॒ ये म॑नी॒षिणः॑।\nउ॑प॒स्तीन्प॑र्ण॒ मह्यं॑ त्वं॒ सर्वा॑न्कृण्व॒भितो॒ जना॑न् ।।",

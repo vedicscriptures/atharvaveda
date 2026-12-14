@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 1,
+        "sukta": 34,
+        "mantra": 4,
+        "printed_number": 4
+    },
     "number": 4,
     "printed_number": 4,
     "text": "मधो॑रस्मि॒ मधु॑तरो म॒दुघा॒न्मधु॑मत्तरः।\nमामित्किल॒ त्वं वनाः॒ शाखां॒ मधु॑मतीमिव ।।",

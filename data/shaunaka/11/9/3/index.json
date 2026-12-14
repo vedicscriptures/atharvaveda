@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 11,
+        "sukta": 9,
+        "mantra": 3,
+        "printed_number": null
+    },
     "number": 3,
     "printed_number": null,
     "text": "उत्ति॑ष्ठत॒मा र॑भेतामादानसंदा॒नाभ्या॑म्।\nअ॒मित्रा॑णां॒ सेना॑ अ॒भि ध॑त्तमर्बुदे ।।",

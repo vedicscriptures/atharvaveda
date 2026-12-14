@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 13,
+        "sukta": 1,
+        "mantra": 16,
+        "printed_number": 16
+    },
     "number": 16,
     "printed_number": 16,
     "text": "अ॒यं व॑स्ते॒ गर्भं॑ पृथि॒व्या दिवं॑ वस्ते॒ ऽयम॒न्तरि॑क्षम्।\nअ॒यं ब्र॒ध्नस्य॑ वि॒ष्टपि॒ स्व॑र्लो॒कान्व्या॑नशे ।।",

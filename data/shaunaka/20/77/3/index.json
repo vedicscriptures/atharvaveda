@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 20,
+        "sukta": 77,
+        "mantra": 3,
+        "printed_number": 3
+    },
     "number": 3,
     "printed_number": 3,
     "text": "क॒विर्न नि॒ण्यं वि॒दथा॑नि॒ साध॒न्वृषा॒ यत्सेकं॑ विपिपा॒नो अर्चा॑त्।\nदि॒व इ॒त्था जी॑जनत्स॒प्त का॒रूनह्ना॑ चिच्चक्रुर्व॒युना॑ गृ॒णन्तः॑ ।।",

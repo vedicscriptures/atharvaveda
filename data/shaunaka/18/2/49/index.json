@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 18,
+        "sukta": 2,
+        "mantra": 49,
+        "printed_number": 49
+    },
     "number": 49,
     "printed_number": 49,
     "text": "ये न॑ पि॒तुः पि॒तरो॒ ये पि॑ताम॒हा य आ॑विवि॒शुरु॒र्व॒न्तरि॑क्षम्।\nय आ॑क्षि॒यन्ति॑ पृथि॒वीमु॒त द्यां तेभ्यः॑ पि॒तृभ्यो॒ नम॑सा विधेम ।।",

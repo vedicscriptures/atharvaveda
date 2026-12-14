@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 11,
+        "sukta": 10,
+        "mantra": 27,
+        "printed_number": null
+    },
     "number": 27,
     "printed_number": null,
     "text": "यां दे॒वा अ॑नु॒तिस्ठ॑न्ति॒ यस्या॒ नास्ति॑ वि॒राध॑नम्।\nतयेन्द्रो॑ हन्तु वृत्र॒हा वज्रे॑ण॒ त्रिषं॑धिना ।।",

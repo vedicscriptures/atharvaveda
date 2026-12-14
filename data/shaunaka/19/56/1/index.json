@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 19,
+        "sukta": 56,
+        "mantra": 1,
+        "printed_number": 1
+    },
     "number": 1,
     "printed_number": 1,
     "text": "य॒मस्य॑ लो॒कादध्या ब॑भूविथ॒ प्रम॑दा॒ मर्त्या॒न्प्र यु॑नक्षि॒ धीरः॑।\nए॑का॒किना॑ स॒रथं॑ यासि वि॒द्वान्त्स्वप्नं॒ मिमा॑नो॒ असु॑रस्य॒ योनौ॑ ।।",

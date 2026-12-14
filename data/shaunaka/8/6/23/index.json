@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 8,
+        "sukta": 6,
+        "mantra": 23,
+        "printed_number": 23
+    },
     "number": 23,
     "printed_number": 23,
     "text": "य आ॒मं माम्स॑मदन्ति॒ पौरु॑षेयं च॒ ये क्र॒विः।\nगर्भा॒न्खाद॑न्ति केश॒वास्तानि॒तो ना॑शयामसि ।।",

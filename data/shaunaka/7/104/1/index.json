@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 7,
+        "sukta": 104,
+        "mantra": 1,
+        "printed_number": 1
+    },
     "number": 1,
     "printed_number": 1,
     "text": "कः पृश्निं॑ धे॒नुं वरु॑णेन द॒त्तामथ॑र्वने सु॒दुघां॒ नित्य॑वत्साम्।\nबृह॒स्पति॑ना स॒ख्यं॑ जुष॒णो य॑थाव॒शं त॒न्वः॑ कल्पयाति ।।",

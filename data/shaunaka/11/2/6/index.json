@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 11,
+        "sukta": 2,
+        "mantra": 6,
+        "printed_number": null
+    },
     "number": 6,
     "printed_number": null,
     "text": "अङ्गे॑भ्यस्त उ॒दरा॑य जि॒ह्वाया॑ आ॒स्या॑य ते।\nद॒द्भ्यो ग॒न्धाय॑ ते॒ नमः॑ ।।",

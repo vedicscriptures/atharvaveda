@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 19,
+        "sukta": 6,
+        "mantra": 6,
+        "printed_number": 6
+    },
     "number": 6,
     "printed_number": 6,
     "text": "ब्रा॑ह्म॒णो ऽस्य॒ मुख॑मासीद्बा॒हू रा॑ज॒न्यो॑ ऽभवत्।\nमध्यं॒ तद॑स्य॒ यद्वैश्यः॑ प॒द्भ्यां शू॒द्रो अ॑जायत ।।",

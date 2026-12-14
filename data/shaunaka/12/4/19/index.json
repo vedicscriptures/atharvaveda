@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 12,
+        "sukta": 4,
+        "mantra": 19,
+        "printed_number": 19
+    },
     "number": 19,
     "printed_number": 19,
     "text": "दु॑रद॒भ्नैन॒मा श॑ये याचि॒तां च॒ न दित्स॑ति।\nनास्मै॒ कामाः॒ समृ॑ध्यन्ते॒ यामद॑त्त्वा॒ चिकी॑र्षति ।।",

@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 19,
+        "sukta": 29,
+        "mantra": 4,
+        "printed_number": 4
+    },
     "number": 4,
     "printed_number": 4,
     "text": "मृ॒ण द॑र्भ स॒पत्ना॑न्मे मृ॒ण मे॑ पृतनाय॒तः।\nमृ॒ण मे॒ सर्वा॑न्दु॒र्हार्दो॑ मृ॒ण मे॑ द्विष॒तो म॑णे ।।",

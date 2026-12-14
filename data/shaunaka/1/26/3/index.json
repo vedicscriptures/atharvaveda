@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 1,
+        "sukta": 26,
+        "mantra": 3,
+        "printed_number": 3
+    },
     "number": 3,
     "printed_number": 3,
     "text": "यू॒यम्नः॑ प्रवतो नपा॒न्मरु॑तः॒ सूर्य॑त्वचसः।\nशर्म॑ यछथ स॒प्रथाः॑ ।।",

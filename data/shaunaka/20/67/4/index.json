@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 20,
+        "sukta": 67,
+        "mantra": 4,
+        "printed_number": 4
+    },
     "number": 4,
     "printed_number": 4,
     "text": "य॒ज्ञैः संमि॑श्लाः॒ पृष॑तीभिरृ॒ष्टिभि॒र्यामं॑ छु॒भ्रासो॑ अ॒ञ्जिषु॑ प्रि॒या उ॒त।\nआ॒सद्या॑ ब॒र्हिर्भ॑रतस्य सूनवः पो॒त्रादा सोमं॑ पिबता दिवो नरः ।।",

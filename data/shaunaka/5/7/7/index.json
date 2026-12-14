@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 5,
+        "sukta": 7,
+        "mantra": 7,
+        "printed_number": 7
+    },
     "number": 7,
     "printed_number": 7,
     "text": "प॒रो ऽपे॑ह्यसमृद्धे॒ वि ते॑ हे॒तिम्न॑यामसि।\nवेद॑ त्वा॒हं नि॒मीव॑न्तीं नितु॒दन्ती॑मराते ।।",

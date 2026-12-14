@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 11,
+        "sukta": 5,
+        "mantra": 17,
+        "printed_number": null
+    },
     "number": 17,
     "printed_number": null,
     "text": "ब्र॑ह्म॒चर्ये॑ण॒ तप॑सा॒ राजा॑ रा॒ष्ट्रं वि र॑क्षति।\nआ॑चा॒र्यो॑ ब्रह्म॒चर्ये॑ण ब्रह्मचा॒रिण॑मिछते ।।",

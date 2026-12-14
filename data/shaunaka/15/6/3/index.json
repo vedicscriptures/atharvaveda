@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 15,
+        "sukta": 6,
+        "mantra": 3,
+        "printed_number": 3
+    },
     "number": 3,
     "printed_number": 3,
     "text": "भूमे॑श्च॒ वै सो॑३ ऽग्नेश्चौष॑धीनां च॒ वन॒स्पती॑नां च वानस्प॒त्यानां॑।\nच॑ वी॒रुधां॑ च प्रि॒यं धाम॑ भवति॒ य ए॒वं वेद॑ ।।",

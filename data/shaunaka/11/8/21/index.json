@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 11,
+        "sukta": 8,
+        "mantra": 21,
+        "printed_number": null
+    },
     "number": 21,
     "printed_number": null,
     "text": "भूति॑श्च॒ वा अभू॑तिश्च रा॒तयो ऽरा॑तयश्च॒ याः।\nक्षुध॑श्च॒ सर्वा॒स्तृष्णा॑श्च॒ शरी॑र॒मनु॒ प्रावि॑शन् ।।",

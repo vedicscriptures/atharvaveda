@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 15,
+        "sukta": 2,
+        "mantra": 16,
+        "printed_number": 16
+    },
     "number": 16,
     "printed_number": 16,
     "text": "तं वै॑रू॒पं च॑ वैरा॒जं चाप॑श्च॒ वरु॑णश्च॒ राजा॑नु॒व्य॑चलन् ।।",

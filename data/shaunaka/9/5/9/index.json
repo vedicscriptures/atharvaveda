@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 9,
+        "sukta": 5,
+        "mantra": 9,
+        "printed_number": 9
+    },
     "number": 9,
     "printed_number": 9,
     "text": "अजा रो॑ह सु॒कृतां॒ यत्र॑ लो॒कः श॑र॒भो न च॒त्तो ऽति॑ दु॒र्गान्ये॑षः।\nपञ्चौ॑दनो ब्र॒ह्मणे॑ दी॒यमा॑नः॒ स दा॒तारं॒ तृप्त्या॑ तर्पयाति ।।",

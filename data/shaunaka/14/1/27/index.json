@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 14,
+        "sukta": 1,
+        "mantra": 27,
+        "printed_number": 27
+    },
     "number": 27,
     "printed_number": 27,
     "text": "अ॑श्ली॒ला त॒नूर्भ॑वति॒ रुश॑ती पा॒पया॑मु॒या।\nपति॒र्यद्व॒ध्वो॑३ वास॑सः॒ स्वमङ्ग॑मभ्यूर्णु॒ते ।।",

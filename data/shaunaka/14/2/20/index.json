@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 14,
+        "sukta": 2,
+        "mantra": 20,
+        "printed_number": 20
+    },
     "number": 20,
     "printed_number": 20,
     "text": "य॒दा गार्ह॑पत्य॒मस॑पर्यै॒त्पूर्व॑म॒ग्निं व॒धूरि॒यम्।\nअधा॒ सर॑स्वत्यै नारि पि॒तृभ्य॑श्च॒ नम॑स्कुरु ।।",

@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 12,
+        "sukta": 4,
+        "mantra": 27,
+        "printed_number": 27
+    },
     "number": 27,
     "printed_number": 27,
     "text": "याव॑दस्या॒ गोप॑ति॒र्नोप॑शृणु॒यादृचः॑ स्व॒यम्।\nचरे॑दस्य॒ ताव॒द्गोषु॒ नास्य॑ श्रु॒त्वा गृ॒हे व॑सेत् ।।",

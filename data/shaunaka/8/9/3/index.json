@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 8,
+        "sukta": 9,
+        "mantra": 3,
+        "printed_number": 3
+    },
     "number": 3,
     "printed_number": 3,
     "text": "यानि॒ त्रीणि॑ बृ॒हन्ति॒ येषां॑ चतु॒र्थं वि॑यु॒नक्ति॒ वाच॑म्।\nब्र॒ह्मैन॑द्विद्या॒त्तप॑सा विप॒श्चिद्यस्मि॒न्नेकं॑ यु॒ज्यते॒ यस्मि॒न्नेक॑म् ।।",

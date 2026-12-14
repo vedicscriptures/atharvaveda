@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 12,
+        "sukta": 1,
+        "mantra": 14,
+        "printed_number": 14
+    },
     "number": 14,
     "printed_number": 14,
     "text": "यो नो॒ द्वेष॑त्पृथिवि॒ यः पृ॑त॒न्याद्यो ऽभि॒दासा॒न्मन॑सा॒ यो व॒धेन॑।\nतं नो॑ भूमे रन्धय पूर्वकृत्वरि ।।",

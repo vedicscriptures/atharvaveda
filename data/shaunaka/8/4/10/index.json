@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 8,
+        "sukta": 4,
+        "mantra": 10,
+        "printed_number": 10
+    },
     "number": 10,
     "printed_number": 10,
     "text": "यो नो॒ रसं॒ दिप्स॑ति पि॒त्वो अ॑ग्ने॒ अश्वा॑नां॒ गवां॒ यस्त॒नूना॑म्।\nरि॒पु स्ते॒न स्ते॑य॒कृद्द॒भ्रमे॑तु॒ नि ष ही॑यतां त॒न्वा॑३ तना॑ च ।।",

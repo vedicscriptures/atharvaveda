@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 1,
+        "sukta": 29,
+        "mantra": 6,
+        "printed_number": 6
+    },
     "number": 6,
     "printed_number": 6,
     "text": "स॑पत्न॒क्षय॑णो॒ वृषा॒भिर॑ष्ट्रो विषास॒हिः।\nयथा॒हमे॒षां वी॒राणां॑ वि॒राजा॑नि॒ जन॑स्य च ।।",

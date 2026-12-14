@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 20,
+        "sukta": 93,
+        "mantra": 5,
+        "printed_number": 5
+    },
     "number": 5,
     "printed_number": 5,
     "text": "त्वमि॑न्द्र॒ बला॒दधि॒ सह॑सो जा॒त ओज॑सः।\nत्वं वृ॑ष॒न्वृषेद॑सि ।।",

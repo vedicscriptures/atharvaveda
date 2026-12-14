@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 9,
+        "sukta": 8,
+        "mantra": 5,
+        "printed_number": 5
+    },
     "number": 5,
     "printed_number": 5,
     "text": "अ॑ङ्गभे॒दम॑ङ्गज्व॒रम्वि॑श्वा॒ङ्ग्यं॑ वि॒सल्प॑कम्।\nसर्वं॑ शीर्ष॒न्यं॑ ते॒ रोगं॑ ब॒हिर्निर्म॑न्त्रयामहे ।।",

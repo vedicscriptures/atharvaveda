@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 11,
+        "sukta": 7,
+        "mantra": 14,
+        "printed_number": null
+    },
     "number": 14,
     "printed_number": null,
     "text": "नव॒ भूमीः॑ समु॒द्रा उच्छि॑स्टे॒ अधि॑ श्रि॒ता दिवः॑।\nआ॒ सूर्यो॑ भा॒त्युच्छि॑ष्टे ऽहोरा॒त्रे अपि॒ तन्मयि॑ ।।",

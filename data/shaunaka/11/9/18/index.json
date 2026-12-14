@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 11,
+        "sukta": 9,
+        "mantra": 18,
+        "printed_number": null
+    },
     "number": 18,
     "printed_number": null,
     "text": "उद्वे॑पय॒ त्वम॑र्बुदे॒ ऽमित्रा॑णाम॒मूः सिचः॑।\nजयां॑श्च जि॒ष्णुश्चा॒मित्राँ॒ जय॑ता॒मिन्द्र॑मेदिनौ ।।",

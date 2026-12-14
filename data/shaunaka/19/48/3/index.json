@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 19,
+        "sukta": 48,
+        "mantra": 3,
+        "printed_number": 3
+    },
     "number": 3,
     "printed_number": 3,
     "text": "यत्किं चे॒दं प॒तय॑ति॒ यत्किं चे॒दं स॑रीसृ॒पम्।\nयत्किं च॒ पर्व॑ताया॒सत्वं॒ तस्मा॒त्त्वं रा॑त्रि पाहि नः ।।",

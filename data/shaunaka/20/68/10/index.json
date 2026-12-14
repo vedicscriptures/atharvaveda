@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 20,
+        "sukta": 68,
+        "mantra": 10,
+        "printed_number": 10
+    },
     "number": 10,
     "printed_number": 10,
     "text": "यो रा॒यो॑३ ऽवनि॑र्म॒हान्त्सु॑पा॒रः सु॑न्व॒तः सखा॑।\nतस्मा॒ इन्द्रा॑य गायत ।।",

@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 5,
+        "sukta": 30,
+        "mantra": 11,
+        "printed_number": 11
+    },
     "number": 11,
     "printed_number": 11,
     "text": "अ॒यम॒ग्निरु॑प॒सद्य॑ इ॒ह सूर्य॒ उदे॑तु ते।\nउ॒देहि॑ मृ॒त्योर्ग॑म्भी॒रात्कृ॒ष्णाच्चि॒त्तम॑स॒स्परि॑ ।।",

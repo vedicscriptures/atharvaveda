@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 6,
+        "sukta": 29,
+        "mantra": 2,
+        "printed_number": 2
+    },
     "number": 2,
     "printed_number": 2,
     "text": "यौ ते॑ दू॒तौ नि॑रृत इ॒दमे॒तो ऽप्र॑हितौ॒ प्रहि॑तौ वा गृ॒हं नः॑।\nक॑पोतोलू॒काभ्या॒मप॑दं॒ तद॑स्तु ।।",

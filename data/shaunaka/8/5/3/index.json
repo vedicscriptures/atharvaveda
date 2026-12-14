@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 8,
+        "sukta": 5,
+        "mantra": 3,
+        "printed_number": 3
+    },
     "number": 3,
     "printed_number": 3,
     "text": "अ॒नेनेन्द्रो॑ म॒णिना॑ वृ॒त्रम॑हन्न॒नेनासु॑रा॒न्परा॑भावयन्मनी॒षी।\nअ॒नेना॑जय॒द्द्यावा॑पृथि॒वी उ॒भे इ॒मे अ॒नेना॑जयत्प्र॒दिश॒श्चत॑स्रः ।।",

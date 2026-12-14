@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 1,
+        "sukta": 20,
+        "mantra": 3,
+        "printed_number": 3
+    },
     "number": 3,
     "printed_number": 3,
     "text": "इ॒तश्च॒ यद॒मुत॑श्च॒ यद्व॒धं व॑रुण यावय।\nवि म॒हच्छर्म॑ यछ॒ वरी॑यो यावया व॒धम् ।।",

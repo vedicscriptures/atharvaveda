@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 2,
+        "sukta": 4,
+        "mantra": 2,
+        "printed_number": 2
+    },
     "number": 2,
     "printed_number": 2,
     "text": "ज॑ङ्गि॒डो ज॒म्भाद्वि॑श॒राद्विष्क॑न्धादभि॒शोच॑नात्।\nम॒णिः स॒हस्र॑वीर्यः॒ परि॑ णः पातु वि॒श्वतः॑ ।।",

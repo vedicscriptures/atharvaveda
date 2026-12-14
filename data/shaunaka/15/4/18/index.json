@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 15,
+        "sukta": 4,
+        "mantra": 18,
+        "printed_number": 18
+    },
     "number": 18,
     "printed_number": 18,
     "text": "शै॑शि॒रावे॑नं॒ मासा॑वू॒र्ध्वाया॑ दि॒शो गो॑पायतो॒ द्यौश्चा॑दि॒त्यश्चानु॑ तिष्ठतो॒ य ए॒वं वेद॑ ।।",

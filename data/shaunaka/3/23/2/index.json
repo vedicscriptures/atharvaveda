@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 3,
+        "sukta": 23,
+        "mantra": 2,
+        "printed_number": 2
+    },
     "number": 2,
     "printed_number": 2,
     "text": "आ ते॒ योनिं॒ गर्भ॑ एतु॒ पुमा॒न्बाण॑ इवेषु॒धिम्।\nआ वी॒रो ऽत्र॑ जायतां पु॒त्रस्ते॒ दश॑मास्यः ।।",

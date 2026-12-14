@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 12,
+        "sukta": 2,
+        "mantra": 20,
+        "printed_number": 20
+    },
     "number": 20,
     "printed_number": 20,
     "text": "सीसे॒ मलं॑ सादयि॒त्वा शी॑र्ष॒क्तिमु॑प॒बर्ह॑णे।\nअव्या॒मसि॑क्न्यां मृ॒ष्ट्वा शु॒द्धा भ॑वत य॒ज्ञियाः॑ ।।",

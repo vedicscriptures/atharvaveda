@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 5,
+        "sukta": 13,
+        "mantra": 8,
+        "printed_number": 8
+    },
     "number": 8,
     "printed_number": 8,
     "text": "उ॑रु॒गूला॑या दुहि॒ता जा॒ता दा॒स्यसि॑क्न्या।\nप्र॒तङ्कं॑ द॒द्रुषी॑णां॒ सर्वा॑सामर॒सम्वि॒षम् ।।",

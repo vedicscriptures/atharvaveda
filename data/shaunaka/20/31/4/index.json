@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 20,
+        "sukta": 31,
+        "mantra": 4,
+        "printed_number": 4
+    },
     "number": 4,
     "printed_number": 4,
     "text": "श्रुवे॑व यस्य॒ हरि॑णी विपे॒ततुः॒ शिप्रे॒ वाजा॑य॒ हरि॑णी॒ दवि॑ध्वतः।\nप्र यत्कृ॒ते च॑म॒से मर्मृ॑ज॒द्धरी॑ पी॒त्वा मद॑स्य हर्य॒तस्यान्ध॑सः ।।",

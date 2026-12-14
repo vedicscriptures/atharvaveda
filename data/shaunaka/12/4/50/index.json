@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 12,
+        "sukta": 4,
+        "mantra": 50,
+        "printed_number": 50
+    },
     "number": 50,
     "printed_number": 50,
     "text": "उ॒तैनां॑ भे॒दो नाद॑दाद्व॒शामिन्द्रे॑ण याचि॒तः।\nतस्मा॒त्तं दे॒वा आग॒सो ऽवृ॑श्चन्नहमुत्त॒रे ।।",

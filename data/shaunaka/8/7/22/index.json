@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 8,
+        "sukta": 7,
+        "mantra": 22,
+        "printed_number": 22
+    },
     "number": 22,
     "printed_number": 22,
     "text": "तस्या॒मृत॑स्ये॒मं बलं॒ पुरु॑षं पययामसि।\nअथो॑ कृणोमि भेष॒जं यथास॑च्छ॒तहा॑यनः ।।",

@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 20,
+        "sukta": 24,
+        "mantra": 3,
+        "printed_number": 3
+    },
     "number": 3,
     "printed_number": 3,
     "text": "इन्द्र॑मि॒त्था गिरो॒ ममाछा॑गुरिषि॒ता इ॒तः।\nआ॒वृते॒ सोम॑पीतये ।।",

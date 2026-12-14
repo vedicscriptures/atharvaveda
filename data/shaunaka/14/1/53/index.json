@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 14,
+        "sukta": 1,
+        "mantra": 53,
+        "printed_number": 53
+    },
     "number": 53,
     "printed_number": 53,
     "text": "त्वष्टा॒ वासो॒ व्य॑दधाच्छु॒भे कं बृह॒स्पतेः॑ प्र॒शिषा॑ कवी॒नाम्।\nतेने॒मां नारीं॑ सवि॒ता भग॑श्च सू॒र्यामि॑व॒ परि॑ धत्तां प्र॒जया॑ ।।",

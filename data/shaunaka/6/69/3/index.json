@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 6,
+        "sukta": 69,
+        "mantra": 3,
+        "printed_number": 3
+    },
     "number": 3,
     "printed_number": 3,
     "text": "मयि॒ वर्चो॒ अथो॒ यशो ऽथो॑ य॒ज्ञस्य॒ यत्पयः॑।\nतन्मयि॑ प्र॒जाप॑तिर्दि॒वि द्यामि॑व दृंहतु ।।",

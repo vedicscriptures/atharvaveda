@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 12,
+        "sukta": 1,
+        "mantra": 54,
+        "printed_number": 54
+    },
     "number": 54,
     "printed_number": 54,
     "text": "अ॒हम॑स्मि॒ सह॑मान॒ उत्त॑रो॒ नाम॒ भूम्या॑म्।\nअ॑भी॒षाड॑स्मि विश्वा॒षाडाशा॑माशां विषास॒हिः ।।",

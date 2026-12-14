@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 20,
+        "sukta": 137,
+        "mantra": 10,
+        "printed_number": 10
+    },
     "number": 10,
     "printed_number": 10,
     "text": "त्वं ह॒ त्यत्स॒प्तभ्यो॒ जाय॑मानो ऽश॒त्रुभ्यो॑ अभवः॒ शत्रु॑रिन्द्र।\nगू॒ल्हे द्यावा॑पृथि॒वी अन्व॑विन्दो विभु॒मद्भ्यो॒ भुव॑नेभ्यो॒ रणं॑ धाः ।।",

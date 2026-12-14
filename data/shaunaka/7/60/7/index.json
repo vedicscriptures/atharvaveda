@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 7,
+        "sukta": 60,
+        "mantra": 7,
+        "printed_number": 7
+    },
     "number": 7,
     "printed_number": 7,
     "text": "इ॒हैव॑ स्त॒ मानु॑ गात॒ विश्वा॑ रू॒पाणि॑ पुष्यत।\nअैष्या॑मि भ॒द्रेणा॑ स॒ह भूयां॑सो भवता॒ मया॑ ।।",

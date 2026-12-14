@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 20,
+        "sukta": 118,
+        "mantra": 2,
+        "printed_number": 2
+    },
     "number": 2,
     "printed_number": 2,
     "text": "पौ॒रो अश्व॑स्य पुरु॒कृद्गवा॑म॒स्युत्सो॑ देव हिर॒ण्ययः॑।\nनकि॒र्हि दानं॑ परि॒मर्धि॑ष॒त्त्वे यद्य॒द्यामि॒ तदा भ॑र ।।",

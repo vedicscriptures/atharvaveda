@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 20,
+        "sukta": 36,
+        "mantra": 3,
+        "printed_number": 3
+    },
     "number": 3,
     "printed_number": 3,
     "text": "तमी॑महे॒ इन्द्र॑मस्य रा॒यः पु॑रु॒वीर॑स्य नृ॒वतः॑ पुरु॒क्षोः।\nयो अष्कृ॑धोयुर॒जरः॒ स्व॑र्वा॒न्तमा भ॑र हरिवो माद॒यध्यै॑ ।।",

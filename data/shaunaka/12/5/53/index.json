@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 12,
+        "sukta": 5,
+        "mantra": 53,
+        "printed_number": 53
+    },
     "number": 53,
     "printed_number": 53,
     "text": "वै॑श्वदे॒वी ह्यु॑१च्यसे॑ कृ॒त्या कूल्ब॑ज॒मावृ॑ता ।।",

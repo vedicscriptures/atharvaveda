@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 12,
+        "sukta": 2,
+        "mantra": 28,
+        "printed_number": 28
+    },
     "number": 28,
     "printed_number": 28,
     "text": "वै॑श्वदे॒वीं वर्च॑सा॒ आ र॑भध्वं शु॒द्धा भव॑न्तः॒ शुच॑यः पाव॒काः।\nअ॑ति॒क्राम॑न्तो दुरि॒ता प॒दानि॑ श॒तं हिमाः॒ सर्व॑वीरा मदेम ।।",

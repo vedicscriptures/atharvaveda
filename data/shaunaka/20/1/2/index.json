@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 20,
+        "sukta": 1,
+        "mantra": 2,
+        "printed_number": 2
+    },
     "number": 2,
     "printed_number": 2,
     "text": "मरु॑तो॒ यस्य॒ हि क्षये॑ पा॒था दि॒वो वि॑महसः।\nस सु॑गो॒पात॑मो॒ जनः॑ ।।",

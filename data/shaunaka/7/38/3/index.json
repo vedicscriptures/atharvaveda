@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 7,
+        "sukta": 38,
+        "mantra": 3,
+        "printed_number": 3
+    },
     "number": 3,
     "printed_number": 3,
     "text": "प्र॒तीची॒ सोम॑मसि प्र॒तीची॑ उ॒त सूर्य॑म्।\nप्र॒तीची॒ विश्वा॑न्दे॒वान्तां त्वा॒छाव॑दामसि ।।",

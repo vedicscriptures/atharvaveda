@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 11,
+        "sukta": 4,
+        "mantra": 17,
+        "printed_number": null
+    },
     "number": 17,
     "printed_number": null,
     "text": "य॒दा प्रा॒णो अ॒भ्यव॑र्षीद्व॒र्षेण॑ पृथि॒वीम्म॒हीम्।\nओष॑धयः॒ प्र जा॑य॒न्ते ऽथो॒ याः काश्च॑ वी॒रुधः॑ ।।",

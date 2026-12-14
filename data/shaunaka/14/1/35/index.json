@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 14,
+        "sukta": 1,
+        "mantra": 35,
+        "printed_number": 35
+    },
     "number": 35,
     "printed_number": 35,
     "text": "यच्च॒ वर्चो॑ अ॒क्षेषु॒ सुरा॑यां च॒ यदाहि॑तम्।\nयद्गोष्व॑श्विना॒ वर्च॒स्तेने॒मां वर्च॑सावतम् ।।",

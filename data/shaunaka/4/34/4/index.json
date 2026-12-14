@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 4,
+        "sukta": 34,
+        "mantra": 4,
+        "printed_number": 4
+    },
     "number": 4,
     "printed_number": 4,
     "text": "वि॑ष्टा॒रिण॑मोद॒नम्ये पच॑न्ति॒ नैना॑न्य॒मः परि॑ मुष्णाति॒ रेतः॑।\nर॒थी ह॑ भू॒त्वा र॑थ॒यान॑ ईयते प॒क्षी ह॑ भू॒त्वाति॒ दिवः॒ समे॑ति ।।",

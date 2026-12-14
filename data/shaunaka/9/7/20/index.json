@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 9,
+        "sukta": 7,
+        "mantra": 20,
+        "printed_number": 20
+    },
     "number": 20,
     "printed_number": 20,
     "text": "इन्द्रः॒ प्राङ्तिष्ठ॑न्दक्षि॒णा तिष्ठ॑न्य॒मः ।।",

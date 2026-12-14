@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 3,
+        "sukta": 5,
+        "mantra": 4,
+        "printed_number": 4
+    },
     "number": 4,
     "printed_number": 4,
     "text": "सोम॑स्य प॒र्णः सह॑ उ॒ग्रमाग॒न्निन्द्रे॑ण द॒त्तो वरु॑णेन शि॒ष्टः।\nतं प्रि॑यासं ब॒हु रोच॑मानो दीर्घायु॒त्वाय॑ श॒तशा॑रदाय ।।",

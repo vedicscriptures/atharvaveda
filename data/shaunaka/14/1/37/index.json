@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 14,
+        "sukta": 1,
+        "mantra": 37,
+        "printed_number": 37
+    },
     "number": 37,
     "printed_number": 37,
     "text": "यो अ॑नि॒ध्मो दी॒दय॑द॒प्स्व॑१न्तर्यं विप्रा॑स॒ ईड॑ते अध्व॒रेषु॑।\nअपां॑ नपा॒न्मधु॑मतीर॒पो दा॒ याभि॒रिन्द्रो॑ वावृ॒धे वी॒र्या॑वान् ।।",

@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 20,
+        "sukta": 84,
+        "mantra": 2,
+        "printed_number": 2
+    },
     "number": 2,
     "printed_number": 2,
     "text": "इन्द्रा या॑हि धि॒येषि॒तो विप्र॑जुतः सु॒ताव॑तः।\nउप॒ ब्रह्मा॑णि वा॒घतः॑ ।।",

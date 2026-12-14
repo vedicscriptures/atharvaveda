@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 20,
+        "sukta": 140,
+        "mantra": 4,
+        "printed_number": 4
+    },
     "number": 4,
     "printed_number": 4,
     "text": "यद॒द्य वां॑ नासत्यो॒क्थैरा॑चुच्युवी॒महि॑।\nयद्वा॒ वाणी॑भिरश्विने॒वेत्क॒ण्वस्य॑ बोधतम् ।।",

@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 11,
+        "sukta": 10,
+        "mantra": 16,
+        "printed_number": null
+    },
     "number": 16,
     "printed_number": null,
     "text": "वा॒युर॒मित्रा॑णामिष्व॒ग्राण्याञ्च॑तु।\nइन्द्र॑ एषां ब॒हून्प्रति॑ भनक्तु॒ मा श॑कन्प्रति॒धामिषु॑म्।\nआ॑दि॒त्य ए॑षाम॒स्त्रं वि ना॑शयतु च॒न्द्रमा॑ युता॒मग॑तस्य॒ पन्था॑म् ।।",

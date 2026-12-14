@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 12,
+        "sukta": 5,
+        "mantra": 71,
+        "printed_number": 71
+    },
     "number": 71,
     "printed_number": 71,
     "text": "सर्वा॒स्याङ्गा॒ पर्वा॑णि॒ वि श्र॑थय ।।",

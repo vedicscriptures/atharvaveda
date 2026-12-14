@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 3,
+        "sukta": 30,
+        "mantra": 6,
+        "printed_number": 6
+    },
     "number": 6,
     "printed_number": 6,
     "text": "स॑मा॒नी प्र॒पा स॒ह वो॑ ऽन्नभा॒गः स॑मा॒ने योक्त्रे॑ स॒ह वो॑ युनज्मि।\nस॒म्यञ्चो॒ ऽग्निं स॑पर्यता॒रा नाभि॑मिवा॒भितः॑ ।।",

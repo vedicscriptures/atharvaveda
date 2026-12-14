@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 1,
+        "sukta": 23,
+        "mantra": 3,
+        "printed_number": 3
+    },
     "number": 3,
     "printed_number": 3,
     "text": "असि॑तं ते प्र॒लय॑नमा॒स्थान॒मसि॑तं॒ तव॑।\nअसि॑क्नी अस्योषधे॒ निरि॒तो ना॑शया॒ पृष॑त् ।।",

@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 18,
+        "sukta": 1,
+        "mantra": 59,
+        "printed_number": 59
+    },
     "number": 59,
     "printed_number": 59,
     "text": "अङ्गि॑रोभिर्य॒ज्ञियै॒रा ग॑ही॒ह यम॑ वैरू॒पैरि॒ह मा॑दयस्व।\nवव॑स्वन्तं हुवे॒ यः पि॒ता ते॒ ऽस्मिन्ब॒र्हिष्या नि॒षद्य॑ ।।",

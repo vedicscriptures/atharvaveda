@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 13,
+        "sukta": 2,
+        "mantra": 33,
+        "printed_number": 33
+    },
     "number": 33,
     "printed_number": 33,
     "text": "ति॒ग्मो वि॒भ्राज॑न्त॒न्व॑१ं॒ शिशा॑नो ऽरंग॒मासः॑ प्र॒वतो॒ ररा॑णः।\nज्योति॑ष्मान्प॒क्षी म॑हि॒षो व॑यो॒धा विश्वा॒ आस्था॑त्प्र॒दिशः॒ कल्प॑मानः ।।",

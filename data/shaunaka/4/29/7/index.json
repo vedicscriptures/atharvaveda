@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 4,
+        "sukta": 29,
+        "mantra": 7,
+        "printed_number": 7
+    },
     "number": 7,
     "printed_number": 7,
     "text": "ययो॒ रथः॑ स॒त्यव॑र्त्म॒ र्जुर॑श्मिर्मिथु॒या चर॑न्तमभि॒याति॑ दू॒षय॑न्।\nस्तौमि॑ मि॒त्रावरु॑णौ नाथि॒तो जो॑हवीमि तौ नो मुञ्चत॒मंह॑सः ।।",

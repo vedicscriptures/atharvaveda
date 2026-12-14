@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 20,
+        "sukta": 85,
+        "mantra": 3,
+        "printed_number": 3
+    },
     "number": 3,
     "printed_number": 3,
     "text": "यच्चि॒द्धि त्वा॒ जना॑ इ॒मे नाना॒ हव॑न्त ऊ॒तये॑।\nअ॒स्माकं॒ ब्रह्मे॒दमि॑न्द्र भूतु॒ ते ऽहा॒ विश्वा॑ च॒ वर्ध॑नम् ।।",

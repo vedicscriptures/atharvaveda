@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 18,
+        "sukta": 2,
+        "mantra": 26,
+        "printed_number": 26
+    },
     "number": 26,
     "printed_number": 26,
     "text": "यत्ते॒ अङ्ग॒मति॑हितं परा॒चैर॑पा॒नः प्रा॒णो य उ॑ वा ते॒ परे॑तः।\nतत्ते॑ सं॒गत्य॑ पि॒तरः॒ सनी॑डा घा॒साद्घा॒सं पुन॒रा वे॑शयन्तु ।।",

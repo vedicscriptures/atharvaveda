@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 14,
+        "sukta": 2,
+        "mantra": 41,
+        "printed_number": 41
+    },
     "number": 41,
     "printed_number": 41,
     "text": "दे॒वैर्द॒त्तं मनु॑ना सा॒कमे॒तद्वाधू॑यं॒ वासो॑ व॒ध्व॑श्च॒ वस्त्र॑म्।\nयो ब्र॒ह्मणे॑ चिकि॒तुषे॒ ददा॑ति॒ स इद्रक्षां॑सि॒ तल्पा॑नि हन्ति ।।",

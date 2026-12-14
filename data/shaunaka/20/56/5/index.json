@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 20,
+        "sukta": 56,
+        "mantra": 5,
+        "printed_number": 5
+    },
     "number": 5,
     "printed_number": 5,
     "text": "मा॒दय॑स्व सु॒ते सचा॒ शव॑से शूर॒ राध॑से।\nवि॒द्मा हि त्वा॑ पुरू॒वसु॒मुप॒ कामा॑न्त्ससृ॒ज्महे ऽथा॑ नो ऽवि॒ता भ॑व ।।",

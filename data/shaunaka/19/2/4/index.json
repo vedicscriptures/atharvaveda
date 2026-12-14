@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 19,
+        "sukta": 2,
+        "mantra": 4,
+        "printed_number": 4
+    },
     "number": 4,
     "printed_number": 4,
     "text": "अ॒पामह॑ दि॒व्याना॑म॒पां स्रो॑त॒स्या॑नाम्।\nअ॒पामह॑ प्र॒णेज॒ने ऽश्वा॑ भवथ वा॒जिनः॑ ।।",

@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 20,
+        "sukta": 116,
+        "mantra": 2,
+        "printed_number": 2
+    },
     "number": 2,
     "printed_number": 2,
     "text": "अम॑न्म॒हीद॑ना॒शवो॑ ऽनु॒ग्रास॑श्च वृत्रहन्।\nसु॒कृत्सु ते॑ मह॒ता शू॑र॒ राध॒सानु॒ स्तोमं॑ मुदीमहि ।।",

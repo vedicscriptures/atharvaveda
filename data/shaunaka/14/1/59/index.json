@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 14,
+        "sukta": 1,
+        "mantra": 59,
+        "printed_number": 59
+    },
     "number": 59,
     "printed_number": 59,
     "text": "उद्य॑छध्व॒मप॒ रक्षो॑ हनाथे॒मं नारीं॑ सुकृ॒ते द॑धात।\nधा॒ता वि॑प॒श्चित्पति॑मस्यै विवेद॒ भगो॒ राजा॑ पु॒र ए॑तु प्रजा॒नन् ।।",

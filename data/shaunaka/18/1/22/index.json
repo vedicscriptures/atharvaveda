@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 18,
+        "sukta": 1,
+        "mantra": 22,
+        "printed_number": 22
+    },
     "number": 22,
     "printed_number": 22,
     "text": "सदा॑सि र॒ण्वो यव॑सेव॒ पुष्य॑ते॒ होत्रा॑भिरग्ने॒ मनु॑षः स्वध्व॒रः।\nविप्र॑स्य वा॒ यच्छ॑शमा॒न उ॒क्थ्यो॑३ वाजं॑ सस॒वाँ उ॑प॒यासि॒ भूरि॑भिः ।।",

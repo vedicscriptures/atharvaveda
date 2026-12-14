@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 12,
+        "sukta": 4,
+        "mantra": 10,
+        "printed_number": 10
+    },
     "number": 10,
     "printed_number": 10,
     "text": "जाय॑माना॒भि जा॑यते दे॒वान्त्सब्रा॑ह्मणान्व॒शा।\nतस्मा॑द्ब्र॒ह्मभ्यो॒ देयै॒षा तदा॑हुः॒ स्वस्य॒ गोप॑नम् ।।",

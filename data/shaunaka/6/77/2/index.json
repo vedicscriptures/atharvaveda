@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 6,
+        "sukta": 77,
+        "mantra": 2,
+        "printed_number": 2
+    },
     "number": 2,
     "printed_number": 2,
     "text": "य उ॒दान॑त्प॒राय॑णं॒ य उ॒दान॒ण्न्याय॑नम्।\nआ॒वर्त॑नम्नि॒वर्त॑नं॒ यो गो॒पा अपि॒ तं हु॑वे ।।",

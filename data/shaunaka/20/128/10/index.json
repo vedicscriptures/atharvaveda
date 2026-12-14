@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 20,
+        "sukta": 128,
+        "mantra": 10,
+        "printed_number": 10
+    },
     "number": 10,
     "printed_number": 10,
     "text": "परि॑वृ॒क्ता च॒ महि॑षी स्व॒स्त्या॑ च यु॒धिं ग॒मः।\nअना॑शु॒रश्चाया॒मी तो॒ता कल्पे॑षु सं॒मिता॑ ।।",

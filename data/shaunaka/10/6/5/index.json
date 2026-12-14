@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 10,
+        "sukta": 6,
+        "mantra": 5,
+        "printed_number": 5
+    },
     "number": 5,
     "printed_number": 5,
     "text": "तस्मै॑ घृ॒तं सुरं॒ मध्वन्न॑मन्नम्क्षदामहे।\nस नः॑ पि॒तेव॑ पु॒त्रेभ्यः॒ श्रेयः॑श्रेयश्चिकित्सतु॒ भूयो॑भूयः॒ श्वःश्वो॑ दे॒वेभ्यो॑ म॒णिरेत्य॑ ।।",

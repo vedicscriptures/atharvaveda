@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 5,
+        "sukta": 1,
+        "mantra": 7,
+        "printed_number": 7
+    },
     "number": 7,
     "printed_number": 7,
     "text": "उ॒तामृता॑सु॒र्व्रत॑ एमि कृ॒न्वन्नसु॑रा॒त्मा त॒न्व॑१स्तत्सु॒मद्गुः॑।\nउ॒त वा॑ श॒क्रो रत्नं॒ दधा॑त्यू॒र्जया॑ वा॒ यत्सच॑ते हवि॒र्दाः ।।",

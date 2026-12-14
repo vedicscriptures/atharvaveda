@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 5,
+        "sukta": 30,
+        "mantra": 17,
+        "printed_number": 17
+    },
     "number": 17,
     "printed_number": 17,
     "text": "अ॒यं लो॒कः प्रि॒यत॑मो दे॒वाना॒मप॑राजितः।\nयस्मै॒ त्वमि॒ह मृ॒त्यवे॑ दि॒ष्टः पु॑रुष जज्ञि॒षे।\nस च॒ त्वानु॑ ह्वयामसि॒ मा पु॒रा ज॒रसो॑ मृथाः ।।",

@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 20,
+        "sukta": 127,
+        "mantra": 3,
+        "printed_number": 3
+    },
     "number": 3,
     "printed_number": 3,
     "text": "ए॒ष इ॒षाय॑ मामहे श॒तं नि॒ष्कान्दश॒ स्रजः॑।\nत्रीणि॑ श॒तान्यर्व॑तां स॒हस्रा॒ दश॒ गोना॑म् ।।",

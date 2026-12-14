@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 20,
+        "sukta": 143,
+        "mantra": 9,
+        "printed_number": 9
+    },
     "number": 9,
     "printed_number": 9,
     "text": "प॒नाय्यं॒ तद॑श्विना कृ॒तं वां॑ वृष॒भो दि॒वो रज॑सः पृथि॒व्याः।\nस॒हस्रं॒ शंसा॑ उ॒त ये गवि॑ष्टौ॒ सर्वाँ॒ इत्ताँ उप॑ याता॒ पिब॑ध्यै ।।",

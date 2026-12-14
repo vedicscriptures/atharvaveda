@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 11,
+        "sukta": 2,
+        "mantra": 14,
+        "printed_number": null
+    },
     "number": 14,
     "printed_number": null,
     "text": "भ॑वारु॒द्रौ स॒युजा॑ संविदा॒नावु॒भावु॒ग्रौ च॑रतो वी॒र्या॑य।\nतभ्यां॒ नमो॑ यत॒मस्या॑म्दि॒शीतः ।।",

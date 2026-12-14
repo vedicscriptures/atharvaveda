@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 15,
+        "sukta": 11,
+        "mantra": 11,
+        "printed_number": 11
+    },
     "number": 11,
     "printed_number": 11,
     "text": "अैनं॑ निका॒मो ग॑छति निका॒मे नि॑का॒मस्य॑ भवति॒ य ए॒वं वेद॑ ।।",

@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 12,
+        "sukta": 5,
+        "mantra": 25,
+        "printed_number": 25
+    },
     "number": 25,
     "printed_number": 25,
     "text": "श॑र॒व्या॑३ मुखे॑ ऽपिन॒ह्यमा॑न॒ ऋति॑र्ह॒न्यमा॑ना ।।",

@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 7,
+        "sukta": 61,
+        "mantra": 2,
+        "printed_number": 2
+    },
     "number": 2,
     "printed_number": 2,
     "text": "अग्ने॒ तप॑स्तप्यामह॒ उप॑ तप्यामहे॒ तपः॑।\nश्रु॒तानि॑ शृ॒ण्वन्तः॑ व॒यमायु॑ष्मन्तः सुमे॒धसः॑ ।।",

@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 19,
+        "sukta": 69,
+        "mantra": 2,
+        "printed_number": 2
+    },
     "number": 2,
     "printed_number": 2,
     "text": "उ॑पजी॒वा स्थोप॑ जीव्यासं॒ सर्व॒मायु॑र्जीव्यासम् ।।",

@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 11,
+        "sukta": 10,
+        "mantra": 4,
+        "printed_number": null
+    },
     "number": 4,
     "printed_number": null,
     "text": "अ॒न्तर्धे॑हि जातवेद॒ आदि॑त्य॒ कुण॑पम्ब॒हु।\nत्रिस॑न्धेरि॒यं सेना॒ सुहि॑तास्तु मे॒ वशे॑ ।।",

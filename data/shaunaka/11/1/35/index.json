@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 11,
+        "sukta": 1,
+        "mantra": 35,
+        "printed_number": null
+    },
     "number": 35,
     "printed_number": null,
     "text": "वृ॑ष॒भो ऽसि॑ स्व॒र्ग ऋषी॑नार्षे॒यान्ग॑छ।\nसु॒कृतां॑ लो॒के सी॑द॒ तत्र॑ नौ संस्कृ॒तम् ।।",

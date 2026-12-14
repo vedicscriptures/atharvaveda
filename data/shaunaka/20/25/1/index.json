@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 20,
+        "sukta": 25,
+        "mantra": 1,
+        "printed_number": 1
+    },
     "number": 1,
     "printed_number": 1,
     "text": "अश्वा॑वति प्रथ॒मो गोषु॑ गछति सुप्रा॒वीरि॑न्द्र॒ मर्त्य॒स्तवो॒तिभिः॑।\nतमित्पृ॑णक्षि॒ वसु॑ना॒ भवी॑यसा॒ सिन्धु॒मापो॒ यथा॒भितो॒ विचे॑तसः ।।",

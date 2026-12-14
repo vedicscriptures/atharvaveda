@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 10,
+        "sukta": 8,
+        "mantra": 16,
+        "printed_number": 16
+    },
     "number": 16,
     "printed_number": 16,
     "text": "यतः॒ सूर्यः॑ उ॒देत्यस्तं॒ यत्र॑ च॒ गछ॑ति।\nतदे॒व म॑न्ये॒ ऽहं ज्ये॒ष्ठं तदु॒ नात्ये॑ति॒ किं च॒न ।।",

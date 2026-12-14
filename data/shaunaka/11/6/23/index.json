@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 11,
+        "sukta": 6,
+        "mantra": 23,
+        "printed_number": null
+    },
     "number": 23,
     "printed_number": null,
     "text": "यन्मात॑ली रथक्री॒तम॒मृतं॒ वेद॑ भेष॒जम्।\nतदिन्द्रो॑ अ॒प्सु प्रावे॑शय॒त्तदा॑पो दत्त भेष॒जम् ।।",

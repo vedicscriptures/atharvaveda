@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 20,
+        "sukta": 18,
+        "mantra": 4,
+        "printed_number": 4
+    },
     "number": 4,
     "printed_number": 4,
     "text": "व॒यमि॑न्द्र त्वा॒यवो॒ ऽभि प्र णो॑नुमो वृषन्।\nवि॒द्धि त्व॒स्य नो॑ वसो ।।",

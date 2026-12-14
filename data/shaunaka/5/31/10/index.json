@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 5,
+        "sukta": 31,
+        "mantra": 10,
+        "printed_number": 10
+    },
     "number": 10,
     "printed_number": 10,
     "text": "अप॑थे॒ना ज॑भारैनां॒ तां प॒थेतः प्र हि॑ण्मसि।\nअधी॑रो मर्या॒धीरे॑भ्यः॒ सं ज॑भा॒राचि॑त्त्या ।।",

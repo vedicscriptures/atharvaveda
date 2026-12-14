@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 15,
+        "sukta": 2,
+        "mantra": 6,
+        "printed_number": 6
+    },
     "number": 6,
     "printed_number": 6,
     "text": "भू॒तं च॑ भवि॒ष्यच्च॑ परिष्क॒न्दौ मनो॑ विप॒थम् ।।",

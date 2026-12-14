@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 20,
+        "sukta": 135,
+        "mantra": 10,
+        "printed_number": 10
+    },
     "number": 10,
     "printed_number": 10,
     "text": "देवा॑ दद॒त्वासु॑रं॒ तद्वो॑ अस्तु॒ सुचे॑तनम्।\nयुष्माँ॑ अस्तु॒ दिवे॑दिवे प्र॒त्येव॑ गृभायत् ।।",

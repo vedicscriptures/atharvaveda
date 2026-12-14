@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 11,
+        "sukta": 5,
+        "mantra": 16,
+        "printed_number": null
+    },
     "number": 16,
     "printed_number": null,
     "text": "आ॑चा॒र्यो॑ ब्रह्मचा॒री ब्र॑ह्मच॒री प्र॒जाप॑तिः।\nप्र॒जाप॑ति॒र्वि रा॑जति वि॒राडिन्द्रो॑ ऽभवद्व॒शी ।।",

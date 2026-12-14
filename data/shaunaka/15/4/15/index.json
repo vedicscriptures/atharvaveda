@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 15,
+        "sukta": 4,
+        "mantra": 15,
+        "printed_number": 15
+    },
     "number": 15,
     "printed_number": 15,
     "text": "है॑म॒नावे॑नं॒ मासौ॑ ध्रु॒वाया॑ दि॒शो गो॑पायतो॒ भूमि॑श्चा॒ग्निश्चानु॑ तिष्ठतो॒ य ए॒वं वेद॑ ।।",

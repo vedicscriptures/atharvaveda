@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 12,
+        "sukta": 2,
+        "mantra": 16,
+        "printed_number": 16
+    },
     "number": 16,
     "printed_number": 16,
     "text": "अन्ये॑भ्यस्त्वा॒ पुरु॑षेभ्यो॒ गोभ्यो॒ अश्वे॑भ्यस्त्वा।\nनिः क्र॒व्यादं॑ नुदामसि॒ यो अ॒ग्निर्जी॑वित॒योप॑नः ।।",

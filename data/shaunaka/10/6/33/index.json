@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 10,
+        "sukta": 6,
+        "mantra": 33,
+        "printed_number": 33
+    },
     "number": 33,
     "printed_number": 33,
     "text": "यथा॒ बीज॑मु॒र्वरा॑यां कृ॒ष्टे पाले॑न॒ रोह॑ति।\nए॒वा मयि॑ प्र॒जा प॒शवो ऽन्न॑मन्नं॒ वि रो॑हतु ।।",

@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 20,
+        "sukta": 17,
+        "mantra": 5,
+        "printed_number": 5
+    },
     "number": 5,
     "printed_number": 5,
     "text": "कृ॒तं न श्व॒घ्नी वि चि॑नोति॒ देव॑ने सं॒वर्गं॒ यन्म॒घवा॒ सूर्यं॒ जय॑त्।\nन तत्ते॑ अ॒न्यो अनु॑ वी॒र्यं॑ शक॒न्न पु॑रा॒णो म॑घव॒न्नोत नूत॑नः ।।",

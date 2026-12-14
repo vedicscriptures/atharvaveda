@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 9,
+        "sukta": 6,
+        "mantra": 60,
+        "printed_number": 60
+    },
     "number": 60,
     "printed_number": 60,
     "text": "स उप॑हूत॒ उप॑हूतः ।।",

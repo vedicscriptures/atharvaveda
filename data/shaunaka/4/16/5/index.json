@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 4,
+        "sukta": 16,
+        "mantra": 5,
+        "printed_number": 5
+    },
     "number": 5,
     "printed_number": 5,
     "text": "सर्वं॒ तद्राजा॒ वरु॑णो॒ वि च॑ष्टे॒ यद॑न्त॒रा रोद॑सी॒ यत्प॒रस्ता॑त्।\nसंख्या॑ता अस्य नि॒मिषो॒ जना॑नाम॒क्षानि॑व श्व॒घ्नी नि मि॑नोति॒ तानि॑ ।।",

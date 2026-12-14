@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 4,
+        "sukta": 37,
+        "mantra": 3,
+        "printed_number": 3
+    },
     "number": 3,
     "printed_number": 3,
     "text": "न॒दीं य॑न्त्वप्स॒रसो॒ ऽपां ता॒रम॑वश्व॒सम्।\nगु॑ल्गु॒लूः पीला॑ नल॒द्यौ॑३क्षग॑न्धिः प्रमन्द॒नी।\nतत्परे॑ताप्सरसः॒ प्रति॑बुद्धा अभूतन ।।",

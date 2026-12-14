@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 12,
+        "sukta": 4,
+        "mantra": 4,
+        "printed_number": 4
+    },
     "number": 4,
     "printed_number": 4,
     "text": "वि॑लोहि॒तो अ॑धि॒ष्ठाना॑च्छ॒क्नो वि॑न्दति॒ गोप॑तिम्।\nतथा॑ व॒शायाः॒ संवि॑द्यं दुरद॒भ्ना ह्यु॒च्यसे॑ ।।",

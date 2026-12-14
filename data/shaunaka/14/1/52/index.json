@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 14,
+        "sukta": 1,
+        "mantra": 52,
+        "printed_number": 52
+    },
     "number": 52,
     "printed_number": 52,
     "text": "ममे॒यम॑स्तु॒ पोष्या॒ मह्यं॑ त्वादा॒द्बृह॒स्पतिः॑।\nमया॒ पत्या॑ प्रजावति॒ सं जी॑व श॒रदः॑ श॒तम् ।।",

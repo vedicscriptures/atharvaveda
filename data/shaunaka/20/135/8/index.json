@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 20,
+        "sukta": 135,
+        "mantra": 8,
+        "printed_number": 8
+    },
     "number": 8,
     "printed_number": 8,
     "text": "उ॒त श्वेत॒ आशु॑पत्वा उ॒तो पद्या॑भि॒र्यवि॑ष्ठः।\nउ॒तेमाशु॒ मानं॑ पिपर्ति ।।",

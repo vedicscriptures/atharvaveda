@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 16,
+        "sukta": 7,
+        "mantra": 1,
+        "printed_number": 1
+    },
     "number": 1,
     "printed_number": 1,
     "text": "तेनै॑नं विध्या॒म्यभू॑त्यैनं विध्यामि॒ निर्भू॑त्यैनं विध्यामि॒ परा॑भूत्यैनं विध्यामि॒ ग्राह्यै॑नं विध्यामि॒ तम॑सैनं विध्यामि ।।",

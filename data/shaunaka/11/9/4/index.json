@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 11,
+        "sukta": 9,
+        "mantra": 4,
+        "printed_number": null
+    },
     "number": 4,
     "printed_number": null,
     "text": "अर्बु॑दि॒र्नाम॒ यो दे॒व ईशा॑नश्च॒ न्य॑र्बुदिः।\nयाभ्या॑म॒न्तरि॑क्ष॒मावृ॑तमि॒यं च॑ पृथि॒वी म॒ही।\nताभ्या॒मिन्द्र॑मेदिभ्याम॒हं जि॒तमन्वे॑मि॒ सेन॑या ।।",

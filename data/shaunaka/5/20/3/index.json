@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 5,
+        "sukta": 20,
+        "mantra": 3,
+        "printed_number": 3
+    },
     "number": 3,
     "printed_number": 3,
     "text": "वृषे॑व यू॒थे सह॑सा विदा॒नो ग॒व्यन्न॒भि रु॑व संधनाजित्।\nशु॒चा वि॑ध्य॒ हृद॑यं॒ परे॑षां हि॒त्वा ग्रामा॒न्प्रच्यु॑ता यन्तु॒ शत्र॑वः ।।",

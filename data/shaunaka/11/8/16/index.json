@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 11,
+        "sukta": 8,
+        "mantra": 16,
+        "printed_number": null
+    },
     "number": 16,
     "printed_number": null,
     "text": "यत्तच्छरी॑र॒मश॑यत्सं॒धया॒ संहि॑तं म॒हत्।\nयेने॒दम॒द्य रोच॑ते॒ को अ॑स्मि॒न्वर्ण॒माभ॑रत् ।।",

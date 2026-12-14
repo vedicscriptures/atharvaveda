@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 14,
+        "sukta": 2,
+        "mantra": 40,
+        "printed_number": 40
+    },
     "number": 40,
     "printed_number": 40,
     "text": "आ वां॑ प्र॒जां ज॑नयतु प्र॒जाप॑तिरहोरा॒त्राभ्यां॒ सम॑नक्त्वर्य॒मा।\nअदु॑र्मङ्गली पतिलो॒कमा वि॑शे॒मं शं नो॑ भव द्वि॒पदे॒ शं चतु॑ष्पदे ।।",

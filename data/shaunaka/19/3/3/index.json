@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 19,
+        "sukta": 3,
+        "mantra": 3,
+        "printed_number": 3
+    },
     "number": 3,
     "printed_number": 3,
     "text": "यस्ते॑ दे॒वेषु॑ महि॒मा स्व॒र्गो या ते॑ त॒नुः पि॒तृष्वा॑वि॒वेश॑।\nपुष्टि॒र्या ते॑ मनु॒ष्ये॑षु पप्र॒थे ऽग्ने॒ तया॑ र॒यिम॒स्मासु॑ धेहि ।।",

@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 12,
+        "sukta": 2,
+        "mantra": 17,
+        "printed_number": 17
+    },
     "number": 17,
     "printed_number": 17,
     "text": "यस्मि॑न्दे॒वा अमृ॑जत॒ यस्मि॑न्मनु॒ष्या॑ उ॒त।\nतस्मि॑न्घृत॒स्तावो॑ मृ॒ष्ट्वा त्वम॑ग्ने॒ दिवं॑ रुह ।।",

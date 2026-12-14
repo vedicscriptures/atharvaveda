@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 15,
+        "sukta": 6,
+        "mantra": 6,
+        "printed_number": 6
+    },
     "number": 6,
     "printed_number": 6,
     "text": "ऋ॒तस्य॑ च॒ वै स स॒त्यस्य॑ च॒ सूर्य॑स्य च च॒न्द्रस्य॑ च॒ नक्ष॑त्राणां च।\nप्रि॒यं धाम॑ भवति॒ य ए॒वं वेद॑ ।।",

@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 3,
+        "sukta": 5,
+        "mantra": 1,
+        "printed_number": 1
+    },
     "number": 1,
     "printed_number": 1,
     "text": "आयम॑गन्पर्णम॒णिर्ब॒ली बले॑न प्रमृ॒णन्त्स॒पत्ना॑न्।\nओजो॑ दे॒वानां॒ पय॒ ओष॑धीनां॒ वर्च॑सा मा जिन्व॒न्त्वप्र॑यावन् ।।",

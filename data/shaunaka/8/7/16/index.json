@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 8,
+        "sukta": 7,
+        "mantra": 16,
+        "printed_number": 16
+    },
     "number": 16,
     "printed_number": 16,
     "text": "मु॑मुचा॒ना ओष॑धयो॒ ऽग्नेर्वै॑श्वान॒रादधि॑।\nभूमिं॑ संतव॒तीरि॑त॒ यासां॒ राजा॒ वन॒स्पतिः॑ ।।",

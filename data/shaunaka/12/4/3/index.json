@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 12,
+        "sukta": 4,
+        "mantra": 3,
+        "printed_number": 3
+    },
     "number": 3,
     "printed_number": 3,
     "text": "कू॒टया॑स्य॒ सं शी॑र्यन्ते श्लो॒णया॑ का॒तम॑र्दति।\nब॒ण्डया॑ दह्यन्ते गृ॒हाः का॒णया॑ दीयते॒ स्वम् ।।",

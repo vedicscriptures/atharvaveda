@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 19,
+        "sukta": 10,
+        "mantra": 8,
+        "printed_number": 8
+    },
     "number": 8,
     "printed_number": 8,
     "text": "शं नः॒ सूर्य॑ उरु॒चक्षा॒ उदे॑तु॒ शं नो॑ भवन्तु प्र॒दिश॒श्चत॑स्रः।\nशं नः॒ पर्व॑ता ध्रु॒वयो॑ भवन्तु॒ शं नः॒ सिन्ध॑वः॒ शमु॑ स॒न्त्वाप॑ह् ।।",

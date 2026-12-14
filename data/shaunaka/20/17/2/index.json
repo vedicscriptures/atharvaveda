@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 20,
+        "sukta": 17,
+        "mantra": 2,
+        "printed_number": 2
+    },
     "number": 2,
     "printed_number": 2,
     "text": "न घा॑ त्व॒द्रिगप॑ वेति मे॒ मन॒स्त्वे इत्कामं॑ पुरुहूत शिश्रय।\nराजे॑व दस्म॒ नि ष॒दो ऽधि॑ ब॒र्हिष्य॒स्मिन्त्सु सोमे॑ ऽव॒पान॑मस्तु ते ।।",

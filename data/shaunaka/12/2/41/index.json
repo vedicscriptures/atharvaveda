@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 12,
+        "sukta": 2,
+        "mantra": 41,
+        "printed_number": 41
+    },
     "number": 41,
     "printed_number": 41,
     "text": "ता अ॑ध॒रादुदी॑ची॒राव॑वृत्रन्प्रजानै॒तीः प॒थिभि॑र्देव॒यानैः॑।\nपर्व॑तस्य वृष॒भस्याधि॑ पृ॒ष्ठे नवा॑श्चरन्ति स॒रितः॑ पुरा॒णीः ।।",

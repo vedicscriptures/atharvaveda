@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 5,
+        "sukta": 30,
+        "mantra": 5,
+        "printed_number": 5
+    },
     "number": 5,
     "printed_number": 5,
     "text": "यत्ते॑ मा॒ता यत्ते॑ पि॒ता ज॒मिर्भ्राता॑ च॒ सर्ज॑तः।\nप्र॒त्यक्से॑वस्व भेष॒जं ज॒रद॑ष्टिं कृणोमि त्वा ।।",

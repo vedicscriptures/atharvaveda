@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 20,
+        "sukta": 115,
+        "mantra": 2,
+        "printed_number": 2
+    },
     "number": 2,
     "printed_number": 2,
     "text": "अ॒हं प्र॒त्नेन॒ मन्म॑ना॒ गिरः॑ शुम्भामि कण्व॒वत्।\nयेनेन्द्रः॒ शुष्म॒मिद्द॒धे ।।",

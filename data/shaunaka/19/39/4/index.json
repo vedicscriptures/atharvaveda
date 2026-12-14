@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 19,
+        "sukta": 39,
+        "mantra": 4,
+        "printed_number": 4
+    },
     "number": 4,
     "printed_number": 4,
     "text": "उ॑त्त॒मो अ॒स्योष॑धीनामन॒ड्वान्जग॑तामिव व्या॒घ्रः श्वप॑दामिव।\nनद्या॒यं पुरु॑षो रिषत्।\nयस्मै॑ परि॒ब्रवी॑मि त्वा सा॒यंप्रा॑त॒रथो॑ दिवा ।।",

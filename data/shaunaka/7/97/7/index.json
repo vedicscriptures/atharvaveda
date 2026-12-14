@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 7,
+        "sukta": 97,
+        "mantra": 7,
+        "printed_number": 7
+    },
     "number": 7,
     "printed_number": 7,
     "text": "वष॑ड्धु॒तेभ्यो॒ वष॒डहु॑तेभ्यः।\nदेवा॑ गातुविदो गा॒तुं वि॒त्त्वा गा॒तुमि॑त ।।",

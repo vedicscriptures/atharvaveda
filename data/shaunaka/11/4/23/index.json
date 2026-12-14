@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 11,
+        "sukta": 4,
+        "mantra": 23,
+        "printed_number": null
+    },
     "number": 23,
     "printed_number": null,
     "text": "यो अ॒स्य वि॒श्वज॑न्मन॒ ईशे॒ विश्व॑स्य॒ चेष्ट॑तः।\nअन्ये॑षु क्षि॒प्रध॑न्वने॒ तस्मै॑ प्राण॒ नमो॑ ऽस्तु ते ।।",

@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 7,
+        "sukta": 65,
+        "mantra": 1,
+        "printed_number": 1
+    },
     "number": 1,
     "printed_number": 1,
     "text": "प्र॑ती॒चीन॑पलो॒ हि त्वमपा॑मार्ग रु॒रोहि॑थ।\nसर्वा॒न्मच्छ॒पथा॒मधि॒ वरी॑यो यवया इ॒तः ।।",

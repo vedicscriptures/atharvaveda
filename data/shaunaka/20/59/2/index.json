@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 20,
+        "sukta": 59,
+        "mantra": 2,
+        "printed_number": 2
+    },
     "number": 2,
     "printed_number": 2,
     "text": "कण्वा॑ इव॒ भृग॑वः॒ सूर्य॑ इव॒ विश्व॒मिद्धी॒तमा॑नशुः।\nइन्द्रं॒ स्तोमे॑भिर्म॒हय॑न्त आ॒यवः॑ प्रि॒यमे॑धासो अस्वरन् ।।",

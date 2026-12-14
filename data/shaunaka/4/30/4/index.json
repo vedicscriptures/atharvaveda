@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 4,
+        "sukta": 30,
+        "mantra": 4,
+        "printed_number": 4
+    },
     "number": 4,
     "printed_number": 4,
     "text": "मया॒ सो ऽन्न॑मत्ति॒ यो वि॒पश्य॑ति॒ यः प्रा॒णति॒ य ई॑म्शृ॒णोत्यु॒क्तम्।\nअ॑म॒न्तवो॒ मां त उप॑ क्षियन्ति श्रु॒धि श्रु॑त श्रु॒द्धेयं॑ ते वदामि ।।",

@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 4,
+        "sukta": 12,
+        "mantra": 2,
+        "printed_number": 2
+    },
     "number": 2,
     "printed_number": 2,
     "text": "यत्ते॑ रि॒ष्टं यत्ते॑ द्यु॒त्तमस्ति॒ पेष्ट्रं॑ त आ॒त्मनि॑।\nधा॒ता तद्भ॒द्रया॒ पुनः॒ सं द॑ध॒त्परु॑षा॒ परुः॑ ।।",

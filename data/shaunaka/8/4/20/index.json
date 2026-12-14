@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 8,
+        "sukta": 4,
+        "mantra": 20,
+        "printed_number": 20
+    },
     "number": 20,
     "printed_number": 20,
     "text": "ए॒त उ॒ त्ये प॑तयन्ति॒ श्वया॑तव॒ इन्द्रं॑ दिप्सन्ति दि॒प्सवो ऽदा॑भ्यम्।\nशिशी॑ते श॒क्रः पिशु॑नेभ्यो व॒धं नु॒नं सृ॑जद॒शनिं॑ यातु॒मद्भ्यः॑ ।।",

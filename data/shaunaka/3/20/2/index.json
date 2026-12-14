@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 3,
+        "sukta": 20,
+        "mantra": 2,
+        "printed_number": 2
+    },
     "number": 2,
     "printed_number": 2,
     "text": "अग्ने॒ अछा॑ वदे॒ह नः॑ प्र॒त्यङ्नः॑ सु॒मना॑ भव।\nप्र णो॑ यछ विशां पते धन॒दा अ॑सि न॒स्त्वम् ।।",

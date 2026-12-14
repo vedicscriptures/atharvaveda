@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 4,
+        "sukta": 7,
+        "mantra": 2,
+        "printed_number": 2
+    },
     "number": 2,
     "printed_number": 2,
     "text": "अ॑र॒सं प्रा॒च्यं॑ वि॒षम॑र॒सं यदु॑दी॒च्य॑म्।\nअथे॒दम॑धरा॒च्यं॑ कर॒म्भेण॒ वि क॑ल्पते ।।",

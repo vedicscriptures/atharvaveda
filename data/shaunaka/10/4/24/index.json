@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 10,
+        "sukta": 4,
+        "mantra": 24,
+        "printed_number": 24
+    },
     "number": 24,
     "printed_number": 24,
     "text": "तौदी॒ नामा॑सि क॒न्या॑ घृ॒ताची॒ नाम॒ वा अ॑सि।\nअ॑धस्प॒देन॑ ते प॒दमा द॑दे विष॒दूष॑णम् ।।",

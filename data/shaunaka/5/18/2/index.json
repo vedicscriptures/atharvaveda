@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 5,
+        "sukta": 18,
+        "mantra": 2,
+        "printed_number": 2
+    },
     "number": 2,
     "printed_number": 2,
     "text": "अ॒क्षद्रु॑ग्धो राज॒न्यः॑ पा॒प आ॑त्मपराजि॒तः।\nस ब्रा॑ह्म॒णस्य॒ गाम॑द्याद॒द्य जी॒वानि॒ मा श्वः ।।",

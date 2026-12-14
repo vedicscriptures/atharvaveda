@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 19,
+        "sukta": 28,
+        "mantra": 2,
+        "printed_number": 2
+    },
     "number": 2,
     "printed_number": 2,
     "text": "द्वि॑ष॒तस्ता॒पय॑न्हृ॒दः शत्रू॑णां ता॒पय॒न्मनः॑।\nदु॒र्हार्दः॒ सर्वां॒स्त्वं द॑र्भ घ॒र्म इ॑वा॒भीन्त्सं॑ता॒पय॑न् ।।",

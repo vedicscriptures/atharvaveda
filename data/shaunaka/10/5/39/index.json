@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 10,
+        "sukta": 5,
+        "mantra": 39,
+        "printed_number": 39
+    },
     "number": 39,
     "printed_number": 39,
     "text": "स॑प्तऋ॒षीन॒भ्याव॑र्ते।\nते मे॒ द्रवि॑णं यछन्तु॒ ते मे॑ ब्राह्मणवर्च॒सम् ।।",

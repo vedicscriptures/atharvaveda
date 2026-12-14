@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 20,
+        "sukta": 62,
+        "mantra": 6,
+        "printed_number": 6
+    },
     "number": 6,
     "printed_number": 6,
     "text": "त्वमि॑न्द्राभि॒भूर॑सि॒ त्वं सूर्य॑मरोचयः।\nवि॒श्वक॑र्मा वि॒श्वदे॑वो म॒हाँ अ॑सि ।।",

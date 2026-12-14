@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 9,
+        "sukta": 1,
+        "mantra": 23,
+        "printed_number": 23
+    },
     "number": 23,
     "printed_number": 23,
     "text": "मधु॑मान्भवति॒ मधु॑मदस्याहा॒र्यं॑ भवति।\nमधु॑मतो लो॒कान्ज॑यति॒ य ए॒वं वेद॑ ।।",

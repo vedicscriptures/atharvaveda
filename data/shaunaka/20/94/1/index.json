@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 20,
+        "sukta": 94,
+        "mantra": 1,
+        "printed_number": 1
+    },
     "number": 1,
     "printed_number": 1,
     "text": "आ या॒त्विन्द्रः॒ स्वप॑ति॒र्मदा॑य॒ यो धर्म॑णा तूतुजा॒नस्तुवि॑ष्मान्।\nप्र॑त्वक्षा॒णो अति॒ विश्वा॒ सहां॑स्यपा॒रेण॑ मह॒ता वृष्ण्ये॑न ।।",

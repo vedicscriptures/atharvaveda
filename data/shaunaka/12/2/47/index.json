@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 12,
+        "sukta": 2,
+        "mantra": 47,
+        "printed_number": 47
+    },
     "number": 47,
     "printed_number": 47,
     "text": "इ॒ममिन्द्रं॒ वह्निं॒ पप्रि॑म॒न्वार॑भध्वं॒ स वो॒ निर्व॑क्षद्दुरि॒ताद॑व॒द्यात्।\nतेनाप॑ हत॒ शरु॑मा॒पत॑न्तं॒ तेन॑ रु॒द्रस्य॒ परि॑ पाता॒स्ताम् ।।",

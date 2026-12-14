@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 20,
+        "sukta": 27,
+        "mantra": 3,
+        "printed_number": 3
+    },
     "number": 3,
     "printed_number": 3,
     "text": "धे॒नुष्ट॑ इन्द्र सू॒नृता॒ यज॑मानाय सुन्व॒ते।\nगामश्वं॑ पि॒प्युषी॑ दुहे ।।",

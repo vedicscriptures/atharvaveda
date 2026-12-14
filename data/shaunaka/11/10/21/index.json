@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 11,
+        "sukta": 10,
+        "mantra": 21,
+        "printed_number": null
+    },
     "number": 21,
     "printed_number": null,
     "text": "मू॒ढा अ॒मित्रा॑ न्यर्बुदे ज॒ह्ये॑षां॒ वरं॑वरम्।\nअ॒नया॑ जहि॒ सेन॑या ।।",

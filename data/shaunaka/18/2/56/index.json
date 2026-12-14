@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 18,
+        "sukta": 2,
+        "mantra": 56,
+        "printed_number": 56
+    },
     "number": 56,
     "printed_number": 56,
     "text": "इ॒मौ यु॑नज्मि ते॒ वह्नी॒ असु॑नीताय॒ वोढ॑वे।\nताभ्यां॑ य॒मस्य॒ साद॑नं॒ समि॑ति॒श्चाव॑ गछतात् ।।",

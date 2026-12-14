@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 4,
+        "sukta": 3,
+        "mantra": 7,
+        "printed_number": 7
+    },
     "number": 7,
     "printed_number": 7,
     "text": "यत्सं॒यमो॒ न वि य॑मो॒ वि य॑मो॒ यन्न सं॒यमः॑।\nइ॑न्द्र॒जाह्सो॑म॒जा आ॑थर्व॒णम॑सि व्याघ्र॒जम्भ॑नम् ।।",

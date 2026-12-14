@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 19,
+        "sukta": 18,
+        "mantra": 10,
+        "printed_number": 10
+    },
     "number": 10,
     "printed_number": 10,
     "text": "बृह॒स्पतिं॒ ते वि॒श्वदे॑ववन्तमृछन्तु।\nये मा॑घा॒यव॑ ऊ॒र्ध्वाया॑ दि॒शो ऽभि॒दासा॑न् ।।",

@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 8,
+        "sukta": 4,
+        "mantra": 11,
+        "printed_number": 11
+    },
     "number": 11,
     "printed_number": 11,
     "text": "प॒रः सो अ॑स्तु त॒न्वा॑३ तना॑ च ति॒स्रः पृ॑थि॒वीर॒धो अ॑स्तु॒ विश्वाः॑।\nप्रति॑ शुष्यतु॒ यशो॑ अस्य देवा॒ यो मा॒ दिवा॒ दिप्स॑ति॒ यश्च॒ नक्त॑म् ।।",

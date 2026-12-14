@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 5,
+        "sukta": 18,
+        "mantra": 14,
+        "printed_number": 14
+    },
     "number": 14,
     "printed_number": 14,
     "text": "अ॒ग्निर्वै नः॑ पदवा॒यः सोमो॑ दाया॒द उ॑च्यते।\nह॒न्ताभिश॒स्तेन्द्र॒स्तथा॒ तद्वे॒धसो॑ विदुः ।।",

@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 5,
+        "sukta": 1,
+        "mantra": 6,
+        "printed_number": 6
+    },
     "number": 6,
     "printed_number": 6,
     "text": "स॒प्त म॒र्यादाः॑ क॒वय॑स्ततक्षु॒स्तासा॒मिदेका॑म॒भ्यं॑हु॒रो गा॑त्।\nआ॒योर्ह॑ स्क॒म्भ उ॑प॒मस्य॑ नी॒डे प॒थां वि॑स॒र्गे ध॒रुणे॑षु तस्थौ ।।",

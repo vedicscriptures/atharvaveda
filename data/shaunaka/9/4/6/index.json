@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 9,
+        "sukta": 4,
+        "mantra": 6,
+        "printed_number": 6
+    },
     "number": 6,
     "printed_number": 6,
     "text": "सोमे॑न पू॒र्णं क॒लशं॑ बिभर्षि॒ त्वस्ता॑ रु॒पाणां॑ जनि॒ता प॑शू॒नाम्।\nशि॒वास्ते॑ सन्तु प्रज॒न्व॑ इ॒ह या इ॒मा न्य॒स्मभ्यं॑ स्वधिते यछ॒ या अ॒मूः ।।",

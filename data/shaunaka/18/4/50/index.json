@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 18,
+        "sukta": 4,
+        "mantra": 50,
+        "printed_number": 50
+    },
     "number": 50,
     "printed_number": 50,
     "text": "एयम॑ग॒न्दक्षि॑णा भद्र॒तो नाअ॒नेन॑ द॒त्ता सु॒दुघा॑ वयो॒धाः।\nयौव॑ने जी॒वानु॑पपृञ्च॒ती ज॒रा पि॒तृभ्य॑ उपसं॒परा॑णयादि॒मान् ।।",

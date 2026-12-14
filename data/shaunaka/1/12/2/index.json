@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 1,
+        "sukta": 12,
+        "mantra": 2,
+        "printed_number": 2
+    },
     "number": 2,
     "printed_number": 2,
     "text": "अङ्गेअ॑ङ्गे शो॒चिषा॑ शिश्रिया॒णं न॑म॒स्यन्त॑स्त्वा ह॒विषा॑ विधेम।\nअ॒ङ्कान्त्स॑म॒ङ्कान्ह॒विषा॑ विधेम॒ यो अग्र॑भी॒त्पर्वा॑स्या॒ ग्रभी॑ता ।।",

@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 15,
+        "sukta": 13,
+        "mantra": 11,
+        "printed_number": 11
+    },
     "number": 11,
     "printed_number": 11,
     "text": "अथ॒ यस्याव्रा॑त्यो व्रात्यब्रु॒वो ना॑मबिभ्र॒त्यति॑थिर्गृ॒हाना॒गछे॑त् ।।",

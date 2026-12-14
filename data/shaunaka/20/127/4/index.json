@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 20,
+        "sukta": 127,
+        "mantra": 4,
+        "printed_number": 4
+    },
     "number": 4,
     "printed_number": 4,
     "text": "वच्य॑स्व॒ रेभ॑ वच्यस्व वृ॒क्षे न॑ प॒क्वे श॒कुनः॑।\nनष्टे॑ जि॒ह्वा च॑र्चरीति क्षु॒रो न भु॒रिजो॑रिव ।।",

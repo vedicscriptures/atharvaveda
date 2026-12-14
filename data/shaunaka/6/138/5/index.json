@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 6,
+        "sukta": 138,
+        "mantra": 5,
+        "printed_number": 5
+    },
     "number": 5,
     "printed_number": 5,
     "text": "यथा॑ न॒डम्क॒शिपु॑ने॒ स्त्रियो॑ भि॒न्दन्त्यश्म॑ना।\nए॒वा भि॑नद्मि ते॒ शेपो॒ ऽमुष्या॒ अधि॑ मु॒ष्कयोः॑ ।।",

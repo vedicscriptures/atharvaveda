@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 7,
+        "sukta": 60,
+        "mantra": 5,
+        "printed_number": 5
+    },
     "number": 5,
     "printed_number": 5,
     "text": "उप॑हूता इ॒ह गाव॒ उप॑हूता अजा॒वयः॑।\nअथो॒ अन्न॑स्य की॒लाल॒ उप॑हूतो गृ॒हेषु॑ ।।",

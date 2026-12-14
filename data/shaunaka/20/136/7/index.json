@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 20,
+        "sukta": 136,
+        "mantra": 7,
+        "printed_number": 7
+    },
     "number": 7,
     "printed_number": 7,
     "text": "म॑हान॒ग्न्युप॑ ब्रूते भ्र॒ष्टोथाप्य॑भूभुवः।\nयथै॒व ते॑ वनस्पते॒ पिप्प॑ति॒ तथै॑वेति ।।",

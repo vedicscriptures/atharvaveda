@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 11,
+        "sukta": 4,
+        "mantra": 24,
+        "printed_number": null
+    },
     "number": 24,
     "printed_number": null,
     "text": "यो अ॒स्य स॒र्वज॑न्मन॒ ईशे॒ सर्व॑स्य॒ चेष्ट॑तः।\nअत॑न्द्रो॒ ब्रह्म॑णा॒ धीरः॑ प्रा॒णो मानु॑ तिष्ठातु ।।",

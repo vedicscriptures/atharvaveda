@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 10,
+        "sukta": 1,
+        "mantra": 8,
+        "printed_number": 8
+    },
     "number": 8,
     "printed_number": 8,
     "text": "यस्ते॒ परूं॑षि संद॒धौ रथ॑स्येव॒ र्भुर्धि॒या।\nतं ग॑छ॒ तत्र॒ ते ऽय॑न॒मज्ञा॑तस्ते॒ ऽयं जनः॑ ।।",

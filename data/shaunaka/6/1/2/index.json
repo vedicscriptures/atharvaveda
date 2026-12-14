@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 6,
+        "sukta": 1,
+        "mantra": 2,
+        "printed_number": 2
+    },
     "number": 2,
     "printed_number": 2,
     "text": "तमु॑ ष्टुहि॒ यो अ॒न्तः सिन्धौ॑ सू॒नुः।\nस॒त्यस्य॒ युवा॑न॒मद्रो॑घवाचं सु॒शेव॑म् ।।",

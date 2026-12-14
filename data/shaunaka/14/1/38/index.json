@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 14,
+        "sukta": 1,
+        "mantra": 38,
+        "printed_number": 38
+    },
     "number": 38,
     "printed_number": 38,
     "text": "इ॒दम॒हं रुश॑न्तं ग्रा॒भं त॑नू॒दूषि॒मपो॑हामि।\nयो भ॒द्रो रो॑च॒नस्तमुद॑चामि ।।",

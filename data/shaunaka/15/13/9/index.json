@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 15,
+        "sukta": 13,
+        "mantra": 9,
+        "printed_number": 9
+    },
     "number": 9,
     "printed_number": 9,
     "text": "तद्यस्यै॒वं वि॒द्वान्व्रात्यो ऽप॑रिमिता॒ रात्री॒रति॑थिर्गृ॒हे वस॑ति ।।",

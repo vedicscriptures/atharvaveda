@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 6,
+        "sukta": 28,
+        "mantra": 2,
+        "printed_number": 2
+    },
     "number": 2,
     "printed_number": 2,
     "text": "परी॒मे ऽग्निम॑र्षत॒ परी॒मे गाम॑नेषत।\nदे॒वेष्व॑क्रत॒ श्रवः॒ क इ॒माँ आ द॑धर्षति ।।",

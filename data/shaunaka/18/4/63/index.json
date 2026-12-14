@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 18,
+        "sukta": 4,
+        "mantra": 63,
+        "printed_number": 63
+    },
     "number": 63,
     "printed_number": 63,
     "text": "परा॑ यात पितरः सो॒म्यासो॑ गम्भी॒रैः प॒थिभिः॑ पू॒र्याणैः॑।\nअधा॑ मासि॒ पुन॒रा या॑त नो गृ॒हान्ह॒विरत्तुं॑ सुप्र॒जसः॑ सु॒वीराः॑ ।।",

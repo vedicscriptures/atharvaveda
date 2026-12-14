@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 10,
+        "sukta": 5,
+        "mantra": 38,
+        "printed_number": 38
+    },
     "number": 38,
     "printed_number": 38,
     "text": "दिशो॒ ज्योति॑ष्मतीर॒भ्याव॑र्ते।\nता मे॒ द्रवि॑णं यछन्तु॒ ता मे॑ ब्राह्मणवर्च॒सम् ।।",

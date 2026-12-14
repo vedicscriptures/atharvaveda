@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 1,
+        "sukta": 27,
+        "mantra": 4,
+        "printed_number": 4
+    },
     "number": 4,
     "printed_number": 4,
     "text": "प्रेतं॑ पादौ॒ प्र स्पु॑रतं॒ वह॑तं पृण॒तो गृ॒हान्।\nइ॑न्द्रा॒न्ये॑तु प्रथ॒माजी॒तामु॑षिता पु॒रः ।।",

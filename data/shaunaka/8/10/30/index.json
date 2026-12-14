@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 8,
+        "sukta": 10,
+        "mantra": 30,
+        "printed_number": 30
+    },
     "number": 30,
     "printed_number": 30,
     "text": "तद्यस्मा॑ ए॒वं वि॒दुषे॒ ऽलाबु॑नाभिषि॒ञ्चेत्प्र॒त्याह॑न्यात् ।।",

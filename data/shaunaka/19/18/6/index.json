@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 19,
+        "sukta": 18,
+        "mantra": 6,
+        "printed_number": 6
+    },
     "number": 6,
     "printed_number": 6,
     "text": "अ॒पस्त ओष॑धीमतीरृछन्तु।\nये मा॑घा॒यव॑ ए॒तस्या॑ दि॒शो ऽभि॒दासा॑न् ।।",

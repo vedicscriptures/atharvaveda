@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 20,
+        "sukta": 16,
+        "mantra": 6,
+        "printed_number": 6
+    },
     "number": 6,
     "printed_number": 6,
     "text": "य॒दा व॒लस्य॒ पीय॑तो॒ जसुं॒ भेद्बृह॒स्पति॑रग्नि॒तपो॑भिर॒र्कैः।\nद॒द्भिर्न जि॒ह्वा परि॑विष्ट॒माद॑दा॒विर्नि॒धीँर॑कृणोदु॒स्रिया॑णाम् ।।",

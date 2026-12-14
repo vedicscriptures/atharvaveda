@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 18,
+        "sukta": 1,
+        "mantra": 16,
+        "printed_number": 16
+    },
     "number": 16,
     "printed_number": 16,
     "text": "अ॒न्यमू॒ षु य॑म्य॒न्य उ॒ त्वां परि॑ ष्वजातौ॒ लिबु॑जेव वृ॒क्षम्।\nतस्य॑ वा॒ त्वं मन॑ इछा॒ स वा॒ तवाधा॑ कृणुष्व संविदं॒ सुभ॑द्राम् ।।",

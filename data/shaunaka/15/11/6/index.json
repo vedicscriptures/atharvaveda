@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 15,
+        "sukta": 11,
+        "mantra": 6,
+        "printed_number": 6
+    },
     "number": 6,
     "printed_number": 6,
     "text": "यदे॑न॒माह॒ व्रात्य॒ यथा॑ ते प्रि॒यं तथा॒स्त्विति॑ प्रि॒यमे॒व तेनाव॑ रुन्द्धे ।।",

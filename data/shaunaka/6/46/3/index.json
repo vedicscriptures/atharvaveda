@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 6,
+        "sukta": 46,
+        "mantra": 3,
+        "printed_number": 3
+    },
     "number": 3,
     "printed_number": 3,
     "text": "यथा॑ क॒लां यथा॑ श॒पं यथ॒र्णं सं॒नय॑न्ति।\nए॒वा दु॒ष्वप्न्यं॒ सर्वं॑ द्विष॒ते सं न॑यामसि ।।",

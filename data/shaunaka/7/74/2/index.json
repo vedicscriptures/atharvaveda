@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 7,
+        "sukta": 74,
+        "mantra": 2,
+        "printed_number": 2
+    },
     "number": 2,
     "printed_number": 2,
     "text": "विध्या॑म्यासां प्रथ॒मां वि॑ध्यामि उ॒त म॑ध्य॒माम्।\nइ॒दं ज॑घ॒न्या॑मासा॒मा छि॑नद्मि॒ स्तुका॑मिव ।।",

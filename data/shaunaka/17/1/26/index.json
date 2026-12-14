@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 17,
+        "sukta": 1,
+        "mantra": 26,
+        "printed_number": 26
+    },
     "number": 26,
     "printed_number": 26,
     "text": "सू॑र्य नावमारुक्षः श॒तारि॑त्रां स्व॒स्तये॑।\nरात्रिं॒ मात्य॑पीप॒रो ऽहः॑ स॒त्राति॑ पारय ।।",

@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 4,
+        "sukta": 7,
+        "mantra": 6,
+        "printed_number": 6
+    },
     "number": 6,
     "printed_number": 6,
     "text": "प॒वस्तै॑स्त्वा॒ पर्य॑क्रीणन्दू॒र्शेभि॑र॒जिनै॑रु॒त।\nप्र॒क्रीर॑सि॒ त्वमो॑ष॒धे ऽभ्रि॑खाते॒ न रू॑रुपः ।।",

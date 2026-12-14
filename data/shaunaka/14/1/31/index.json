@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 14,
+        "sukta": 1,
+        "mantra": 31,
+        "printed_number": 31
+    },
     "number": 31,
     "printed_number": 31,
     "text": "यु॒वं भगं॒ सं भ॑रतं॒ समृ॑द्धमृ॒तं वद॑न्तावृ॒तोद्ये॑षु।\nब्रह्म॑णस्पते॒ पति॑म॒स्यै रो॑चय॒ चारु॑ संभ॒लो व॑दतु॒ वाच॑मे॒ताम् ।।",

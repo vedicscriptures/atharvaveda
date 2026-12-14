@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 20,
+        "sukta": 137,
+        "mantra": 11,
+        "printed_number": 11
+    },
     "number": 11,
     "printed_number": 11,
     "text": "त्वं ह॒ त्यद॑प्रतिमा॒नमोजो॒ वज्रे॑ण वज्रिन्धृषि॒तो ज॑घन्थ।\nत्वं शुष्ण॒स्यावा॑तिरो॒ वध॑त्रै॒स्त्वं गा इ॑न्द्र॒ शच्येद॑विन्दः ।।",

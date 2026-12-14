@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 8,
+        "sukta": 10,
+        "mantra": 14,
+        "printed_number": 13
+    },
     "number": 14,
     "printed_number": 13,
     "text": "ओष॑धीरे॒व र॑थंत॒रेण॑ दे॒वा अ॑दुह्र॒न्व्यचो॑ बृ॒हत् ।।",

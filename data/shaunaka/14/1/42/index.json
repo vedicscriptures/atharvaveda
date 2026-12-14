@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 14,
+        "sukta": 1,
+        "mantra": 42,
+        "printed_number": 42
+    },
     "number": 42,
     "printed_number": 42,
     "text": "आ॒शासा॑ना सौमन॒सं प्र॒जां सौभा॑ग्यं र॒यिम्।\nपत्यु॒रनु॑व्रता भू॒त्वा सं न॑ह्यस्वा॒मृता॑य॒ कम् ।।",

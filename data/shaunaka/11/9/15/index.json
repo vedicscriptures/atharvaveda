@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 11,
+        "sukta": 9,
+        "mantra": 15,
+        "printed_number": null
+    },
     "number": 15,
     "printed_number": null,
     "text": "श्व॑न्वतीरप्स॒रसो॑ रूपका उ॒तार्बु॑दे।\nअ॑न्तःपा॒त्रे रेरि॑हतीं रि॒शां दु॑र्णिहितै॒षिणी॑म्।\nसर्वा॒स्ता अ॑र्बुदे॒ त्वम॒मित्रे॑भ्यो दृ॒शे कु॑रूदा॒रांश्च॒ प्र द॑र्शय ।।",

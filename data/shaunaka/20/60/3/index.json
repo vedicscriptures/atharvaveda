@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 20,
+        "sukta": 60,
+        "mantra": 3,
+        "printed_number": 3
+    },
     "number": 3,
     "printed_number": 3,
     "text": "मो षु ब्र॒ह्मेव॑ तन्द्र॒युर्भुवो॑ वाजानां पते।\nमत्स्वा॑ सु॒तस्य॒ गोम॑तः ।।",

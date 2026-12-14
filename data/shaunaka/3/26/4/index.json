@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 3,
+        "sukta": 26,
+        "mantra": 4,
+        "printed_number": 4
+    },
     "number": 4,
     "printed_number": 4,
     "text": "ये॑३ ऽस्यां स्थोदी॑च्यां दि॒शि प्र॒विध्य॑न्तो॒ नाम॑ दे॒वास्तेषां॑ वो॒ वात॒ इष॑वः।\nते नो॑ मृडत॒ ते नो ऽधि॑ ब्रूत॒ तेभ्यो॑ वो॒ नम॒स्तेभ्यो॑ वः॒ स्वाहा॑ ।।",

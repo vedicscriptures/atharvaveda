@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 11,
+        "sukta": 8,
+        "mantra": 25,
+        "printed_number": null
+    },
     "number": 25,
     "printed_number": null,
     "text": "आ॑ला॒पाश्च॑ प्रला॒पाश्चा॑भिलाप॒लप॑श्च॒ ये।\nशरी॑रं॒ सर्वं॒ प्रावि॑शन्ना॒युजः॑ प्र॒युजो॒ युजः॑ ।।",

@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 5,
+        "sukta": 10,
+        "mantra": 3,
+        "printed_number": 3
+    },
     "number": 3,
     "printed_number": 3,
     "text": "अ॑श्मव॒र्म मे॑ ऽसि॒ यो मा॑ प्र॒तीच्या॑ दि॒शो ऽघा॒युर॑भि॒दासा॑त्।\nए॒तत्स ऋ॑छात् ।।",

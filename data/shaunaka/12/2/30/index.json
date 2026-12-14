@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 12,
+        "sukta": 2,
+        "mantra": 30,
+        "printed_number": 30
+    },
     "number": 30,
     "printed_number": 30,
     "text": "मृ॒त्योः प॒दं यो॒पय॑न्त॒ एत॒ द्राघी॑य॒ आयुः॑ प्रत॒रं दधा॑नाः।\nआसी॑ना मृ॒त्युं नु॑दता स॒धस्थे ऽथ॑ जी॒वासो॑ वि॒दथ॒मा व॑देम ।।",

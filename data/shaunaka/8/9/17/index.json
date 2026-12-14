@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 8,
+        "sukta": 9,
+        "mantra": 17,
+        "printed_number": 17
+    },
     "number": 17,
     "printed_number": 17,
     "text": "षडा॑हुः शी॒तान्षडु॑ मा॒स उ॒ष्णानृ॒तुं नो॒ ब्रूत॑ यत॒मो ऽति॑रिक्तः।\nस॒प्त सु॑प॒र्णाः क॒वयो॒ नि षे॑दुः स॒प्त छन्दां॒स्यनु॑ स॒प्त दी॒क्षाः ।।",

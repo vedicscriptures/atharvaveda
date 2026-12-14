@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 5,
+        "sukta": 30,
+        "mantra": 13,
+        "printed_number": 13
+    },
     "number": 13,
     "printed_number": 13,
     "text": "अैतु॑ प्रा॒ण अैतु॒ मन॒ अैतु॒ चक्षु॒रथो॒ बल॑म्।\nशरी॑रमस्य॒ सम्वि॑दां॒ तत्प॒द्भ्यां प्रति॑ तिष्ठतु ।।",

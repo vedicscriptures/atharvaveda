@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 11,
+        "sukta": 8,
+        "mantra": 29,
+        "printed_number": null
+    },
     "number": 29,
     "printed_number": null,
     "text": "अस्थि॑ कृ॒त्वा ष॒मिधं॒ तद॒ष्ट आपो॑ असादयन्।\nरेतः॑ कृति॒वाज्यं॑ दे॒वाः पुरु॑ष॒मावि॑शन् ।।",

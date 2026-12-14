@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 20,
+        "sukta": 135,
+        "mantra": 3,
+        "printed_number": 3
+    },
     "number": 3,
     "printed_number": 3,
     "text": "अला॑बूनि पृ॒षात॑का॒न्यश्व॑त्थ॒पला॑शम्।\nपिपी॑लिका॒वत॒श्वसो॑ वि॒द्युत्स्वाप॑र्णश॒पो गोश॒पो जरित॒रोथामो॑ दै॒व ।।",

@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 12,
+        "sukta": 2,
+        "mantra": 33,
+        "printed_number": 33
+    },
     "number": 33,
     "printed_number": 33,
     "text": "यो नो॑ अ॒ग्निः पि॑तरो हृ॒त्स्व॒न्तरा॑वि॒वेशा॒मृतो॒ मर्त्ये॑षु।\nमय्य॒हं तं॒ परि॑ गृह्णामि दे॒वं मा सो अ॒स्मान्द्वि॑क्षत॒ मा व॒यं तम् ।।",

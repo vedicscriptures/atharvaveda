@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 3,
+        "sukta": 7,
+        "mantra": 7,
+        "printed_number": 7
+    },
     "number": 7,
     "printed_number": 7,
     "text": "अ॑पवा॒से नक्ष॑त्राणामपवा॒स उ॒षसा॑मु॒त।\nअपा॒स्मत्सर्वं॑ दुर्भू॒तमप॑ क्षेत्रि॒यमु॑छतु ।।",

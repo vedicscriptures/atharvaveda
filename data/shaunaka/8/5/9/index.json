@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 8,
+        "sukta": 5,
+        "mantra": 9,
+        "printed_number": 9
+    },
     "number": 9,
     "printed_number": 9,
     "text": "याः कृ॒त्या आ॑ङ्गिर॒सीर्याः कृ॒त्या आ॑सु॒रीर्याः।\nकृ॒त्याः स्व॒यंकृ॑ता॒ या उ॑ चा॒न्येभि॒राभृ॑ताः।\nउ॒भयी॒स्ताः परा॑ यन्तु परा॒वतो॑ नव॒तिं ना॒व्या॑३ अति॑ ।।",

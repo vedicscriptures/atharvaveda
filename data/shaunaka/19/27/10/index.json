@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 19,
+        "sukta": 27,
+        "mantra": 10,
+        "printed_number": 10
+    },
     "number": 10,
     "printed_number": 10,
     "text": "त्रय॑स्त्रिंशद्दे॒वता॒स्त्रीणि॑ च वी॒र्या॑णि प्रिया॒यमा॑ना जुगुपुर॒प्स्व॒न्तः।\nअ॒स्मिंश्च॒न्द्रे अधि॒ यद्धिर॑ण्यं॒ तेना॒यं कृ॑णवद्वी॒र्या॑णि ।।",

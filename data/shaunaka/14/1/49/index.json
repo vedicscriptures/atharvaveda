@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 14,
+        "sukta": 1,
+        "mantra": 49,
+        "printed_number": 49
+    },
     "number": 49,
     "printed_number": 49,
     "text": "दे॒वस्ते॑ सवि॒ता हस्तं॑ गृह्णातु॒ सोमो॒ राजा॑ सुप्र॒जसं॑ कृणोतु।\nअ॒ग्निः सु॒भगां॑ ज॒तवे॑दाः॒ पत्ये॒ पत्नीं॑ ज॒रद॑ष्टिम्कृणोतु ।।",

@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 20,
+        "sukta": 16,
+        "mantra": 2,
+        "printed_number": 2
+    },
     "number": 2,
     "printed_number": 2,
     "text": "सं गोभि॑रङ्गिर॒सो नक्ष॑माणो॒ भग॑ इ॒वेद॑र्य॒मणं॑ निनाय।\nजने॑ मि॒त्रो न दम्प॑ती अनक्ति॒ बृह॑स्पते वा॒जया॒शूँरि॑वा॒जौ ।।",

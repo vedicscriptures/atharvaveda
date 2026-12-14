@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 15,
+        "sukta": 9,
+        "mantra": 3,
+        "printed_number": 3
+    },
     "number": 3,
     "printed_number": 3,
     "text": "स॒भाया॑श्च॒ वै स समि॑तेश्च॒ सेना॑याश्च॒ सुरा॑याश्च प्रि॒यं धाम॑ भवति॒ य ए॒वं वेद॑ ।।",

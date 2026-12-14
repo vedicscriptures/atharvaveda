@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 20,
+        "sukta": 69,
+        "mantra": 3,
+        "printed_number": 3
+    },
     "number": 3,
     "printed_number": 3,
     "text": "सु॑त॒पाव्ने॑ सु॒ता इ॒मे शुच॑यो यन्ति वी॒तये॑।\nसोमा॑सो॒ दध्या॑शिरः ।।",

@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 13,
+        "sukta": 1,
+        "mantra": 33,
+        "printed_number": 33
+    },
     "number": 33,
     "printed_number": 33,
     "text": "व॒त्सो वि॒राजो॑ वृष॒भो म॑ती॒नामा रु॑रोह शु॒क्रपृ॑ष्ठो॒ ऽन्तरि॑क्षम्।\nघृ॒तेना॒र्कम॒भ्य॑र्चन्ति व॒त्सं ब्रह्म॒ सन्तं॒ ब्रह्म॑णा वर्धयन्ति ।।",

@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 20,
+        "sukta": 128,
+        "mantra": 2,
+        "printed_number": 2
+    },
     "number": 2,
     "printed_number": 2,
     "text": "यो जा॒म्या अप्र॑थय॒स्तद्यत्सखा॑यं॒ दुधू॑र्षति।\nज्येष्ठो॒ यद॑प्रचेता॒स्तदा॑हु॒रध॑रा॒गिति॑ ।।",

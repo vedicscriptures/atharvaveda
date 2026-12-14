@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 20,
+        "sukta": 135,
+        "mantra": 6,
+        "printed_number": 6
+    },
     "number": 6,
     "printed_number": 6,
     "text": "आदि॑त्या ह जरित॒रङ्गि॑रोभ्यो॒ दक्षि॑णाम॒नय॑न्।\nतां ह॑ जरितः॒ प्रत्या॑यं॒स्तामु ह॑ जरितः॒ प्रत्या॑यन् ।।",

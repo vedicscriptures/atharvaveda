@@ -1,4 +1,10 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 11,
+        "sukta": 10
+    },
     "number": 10,
     "alternate_sukta": 12
 }

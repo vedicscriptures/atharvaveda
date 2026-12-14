@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 11,
+        "sukta": 8,
+        "mantra": 31,
+        "printed_number": null
+    },
     "number": 31,
     "printed_number": null,
     "text": "सूर्य॒श्चक्षु॒र्वातः॑ प्रा॒णं पुरु॑षस्य॒ वि भे॑जिरे।\nअथा॒स्येत॑रमा॒त्मानं॑ दे॒वाः प्राय॑छन्न॒ग्नये॑ ।।",

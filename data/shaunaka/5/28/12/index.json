@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 5,
+        "sukta": 28,
+        "mantra": 12,
+        "printed_number": 12
+    },
     "number": 12,
     "printed_number": 12,
     "text": "आ त्वा॑ चृतत्वर्य॒मा पू॒षा बृह॒स्पतिः॑।\nअह॑र्जातस्य॒ यन्नाम॒ तेन॒ त्वाति॑ चृतामसि ।।",

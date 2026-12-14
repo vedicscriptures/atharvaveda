@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 18,
+        "sukta": 4,
+        "mantra": 66,
+        "printed_number": 66
+    },
     "number": 66,
     "printed_number": 66,
     "text": "असौ॒ हा इ॒ह ते॒ मनः॒ ककु॑त्सलमिव जा॒मयः॑।\nअ॒भ्ये॑नं भूम ऊर्णुहि ।।",

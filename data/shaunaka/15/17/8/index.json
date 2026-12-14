@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 15,
+        "sukta": 17,
+        "mantra": 8,
+        "printed_number": 8
+    },
     "number": 8,
     "printed_number": 8,
     "text": "तस्य॒ व्रात्य॑स्य।\nस॑मा॒नमर्थं॒ परि॑ यन्ति दे॒वाः सं॑वत्स॒रं वा ए॒तदृ॒तवो॑ ऽनु॒परि॑यन्ति॒ व्रात्यं॑ च ।।",

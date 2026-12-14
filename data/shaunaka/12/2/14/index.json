@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 12,
+        "sukta": 2,
+        "mantra": 14,
+        "printed_number": 14
+    },
     "number": 14,
     "printed_number": 14,
     "text": "संक॑सुको॒ विक॑सुको निरृ॒थो यश्च॑ निस्व॒रः।\nते ते॒ यक्ष्मं॒ सवे॑दसो दू॒राद्दू॒रम॑नीनशन् ।।",

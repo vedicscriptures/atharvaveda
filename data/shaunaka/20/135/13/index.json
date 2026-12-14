@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 20,
+        "sukta": 135,
+        "mantra": 13,
+        "printed_number": 13
+    },
     "number": 13,
     "printed_number": 13,
     "text": "अ॑रंग॒रो वा॑वदीति त्रे॒धा ब॒द्धो व॑र॒त्रया॑।\nइरा॑मह॒ प्रशं॑स॒त्यनि॑रा॒मप॑ सेधति ।।",

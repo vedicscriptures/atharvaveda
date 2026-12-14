@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 14,
+        "sukta": 2,
+        "mantra": 70,
+        "printed_number": 70
+    },
     "number": 70,
     "printed_number": 70,
     "text": "सं त्वा॑ नह्यामि॒ पय॑सा पृथि॒व्याः सं त्वा॑ नह्यामि॒ पय॒सौष॑धीनाम्।\nसं त्वा॑ नह्यामि प्र॒जया॒ धने॑न॒ सा संन॑द्धा सनुहि॒ वाज॒मेमम् ।।",

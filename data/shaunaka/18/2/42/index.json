@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 18,
+        "sukta": 2,
+        "mantra": 42,
+        "printed_number": 42
+    },
     "number": 42,
     "printed_number": 42,
     "text": "निरि॒मां मात्रां॑ मिमीमहे॒ यथाप॑रं॒ न मासा॑तै।\nश॒ते श॒रत्सु॑ नो पु॒रा ।।",

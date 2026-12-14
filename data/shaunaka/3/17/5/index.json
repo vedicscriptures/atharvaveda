@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 3,
+        "sukta": 17,
+        "mantra": 5,
+        "printed_number": 5
+    },
     "number": 5,
     "printed_number": 5,
     "text": "शु॒नं सु॑पा॒ला वि तु॑दन्तु॒ भूमिं॑ शु॒नं की॒नाशा॒ अनु॑ यन्तु वा॒हान्।\nशुना॑सीरा ह॒विषा॒ तोश॑माना सुपिप्प॒ला ओष॑धीः कर्तम॒स्मै ।।",

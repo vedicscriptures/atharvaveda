@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 19,
+        "sukta": 31,
+        "mantra": 6,
+        "printed_number": 6
+    },
     "number": 6,
     "printed_number": 6,
     "text": "अ॒हं प॑शू॒नाम॑धि॒पा असा॑नि॒ मयि॑ पु॒ष्टं पु॑ष्ट॒पति॑र्दधातु।\nमह्य॒मौदु॑म्बरो म॒णिर्द्रवि॑णानि॒ नि य॑छतु ।।",

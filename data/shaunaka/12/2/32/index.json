@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 12,
+        "sukta": 2,
+        "mantra": 32,
+        "printed_number": 32
+    },
     "number": 32,
     "printed_number": 32,
     "text": "व्याक॑रोमि ह॒विषा॒हमे॒तौ तौ ब्रह्म॑णा॒ व्य॒हं क॑ल्पयामि।\nस्व॒धां पि॒तृभ्यो॑ अ॒जरां॑ कृणोमि दी॒र्घेणायु॑षा॒ समि॒मान्त्सृ॑जामि ।।",

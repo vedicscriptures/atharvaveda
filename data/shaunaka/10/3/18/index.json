@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 10,
+        "sukta": 3,
+        "mantra": 18,
+        "printed_number": 18
+    },
     "number": 18,
     "printed_number": 18,
     "text": "यथा॒ यश॑श्च॒न्द्रम॑स्यादि॒त्ये च॑ नृ॒चक्ष॑सि।\nए॒वा मे॑ वर॒णो म॒णिः की॒र्तिं भूतिं॒ नि य॑छतु।\nतेज॑सा मा॒ समु॑क्षतु॒ यश॑सा॒ सम॑नक्तु मा ।।",

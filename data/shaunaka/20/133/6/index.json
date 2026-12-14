@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 20,
+        "sukta": 133,
+        "mantra": 6,
+        "printed_number": 6
+    },
     "number": 6,
     "printed_number": 6,
     "text": "अव॑श्लक्स्ण॒मिव॑ भ्रंशद॒न्तर्लो॑म॒मति॑ ह्र॒दे।\nन वै॑ कुमारि॒ तत्तथा॒ यथा॑ कुमारि॒ मन्य॑से ।।",

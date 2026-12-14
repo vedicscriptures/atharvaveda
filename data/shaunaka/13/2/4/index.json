@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 13,
+        "sukta": 2,
+        "mantra": 4,
+        "printed_number": 4
+    },
     "number": 4,
     "printed_number": 4,
     "text": "वि॑प॒श्चितं॑ त॒रणिं॒ भ्राज॑मानं॒ वह॑न्ति॒ यं ह॒रितः॑ स॒प्त ब॒ह्वीः।\nस्रु॒ताद्यमत्त्रि॒र्दिव॑मुन्नि॒नाय॒ तं त्वा॑ पश्यन्ति परि॒यान्त॑मा॒जिम् ।।",

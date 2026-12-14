@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 12,
+        "sukta": 4,
+        "mantra": 53,
+        "printed_number": 53
+    },
     "number": 53,
     "printed_number": 53,
     "text": "यदि॑ हु॒तं यद्यहु॑ताम॒मा च॒ पच॑ते व॒शाम्।\nदे॒वान्त्सब्रा॑ह्मणानृ॒त्वा जि॒ह्मो लो॒कान्निरृ॑छति ।।",

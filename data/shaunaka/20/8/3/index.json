@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 20,
+        "sukta": 8,
+        "mantra": 3,
+        "printed_number": 3
+    },
     "number": 3,
     "printed_number": 3,
     "text": "आपू॑र्णो अस्य क॒लशः॒ स्वाहा॒ सेक्ते॑व॒ कोशं॑ सिषिचे॒ पिब॑ध्यै।\nसमु॑ प्रि॒या आव॑वृत्र॒न्मदा॑य प्रदक्षि॒णिद॒भि सोमा॑स॒ इन्द्र॑म् ।।",

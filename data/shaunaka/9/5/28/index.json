@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 9,
+        "sukta": 5,
+        "mantra": 28,
+        "printed_number": 28
+    },
     "number": 28,
     "printed_number": 28,
     "text": "स॑मा॒नलो॑को भवति पुन॒र्भुवाप॑रः॒ पतिः॑।\nयो॑३ ऽजं पञ्चौ॑दन॒म्दक्षि॑णाज्योतिषं॒ ददा॑ति ।।",

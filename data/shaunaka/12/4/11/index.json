@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 12,
+        "sukta": 4,
+        "mantra": 11,
+        "printed_number": 11
+    },
     "number": 11,
     "printed_number": 11,
     "text": "य ए॑नां व॒निमा॒यन्ति॒ तेषां॑ दे॒वकृ॑ता व॒शा।\nब्र॑ह्म॒ज्येयं॒ तद॑ब्रुव॒न्य ए॑नां निप्रिया॒यते॑ ।।",

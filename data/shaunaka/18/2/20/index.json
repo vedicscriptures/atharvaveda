@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 18,
+        "sukta": 2,
+        "mantra": 20,
+        "printed_number": 20
+    },
     "number": 20,
     "printed_number": 20,
     "text": "अ॑संबा॒धे पृ॑थि॒व्या उ॒रौ लो॒के नि धी॑यस्व।\nस्व॒धा याश्च॑कृ॒षे जीव॒न्तास्ते॑ सन्तु मधु॒श्चुतः॑ ।।",

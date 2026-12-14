@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 9,
+        "sukta": 5,
+        "mantra": 2,
+        "printed_number": 2
+    },
     "number": 2,
     "printed_number": 2,
     "text": "इन्द्रा॑य भा॒गं परि॑ त्वा नयाम्य॒स्मिन्य॒ज्ञे यज॑मानाय सू॒रिम्।\nये नो॑ द्वि॒षन्त्यनु॒ तान्र॑भ॒स्वाना॑गसो॒ यज॑मानस्य वी॒राः ।।",

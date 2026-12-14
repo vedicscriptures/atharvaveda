@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 20,
+        "sukta": 89,
+        "mantra": 3,
+        "printed_number": 3
+    },
     "number": 3,
     "printed_number": 3,
     "text": "किम॒ङ्ग त्वा॑ मघवन्भो॒जमा॑हुः शिशी॒हि मा॑ शिश॒यं त्वा॑ शृणोमि।\nअप्न॑स्वती॒ मम॒ धीर॑स्तु शक्र वसु॒विदं॒ भग॑मि॒न्द्रा भ॑रा नः ।।",

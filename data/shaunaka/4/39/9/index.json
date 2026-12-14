@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 4,
+        "sukta": 39,
+        "mantra": 9,
+        "printed_number": 9
+    },
     "number": 9,
     "printed_number": 9,
     "text": "अ॒ग्नाव॒ग्निश्च॑रति॒ प्रवि॑ष्ट॒ ऋषी॑णाम्पु॒त्रो अ॑भिशस्ति॒पा उ॑।\nन॑मस्का॒रेण॒ नम॑सा ते जुहोमि॒ मा दे॒वानां॑ मिथु॒या क॑र्म भा॒गम् ।।",

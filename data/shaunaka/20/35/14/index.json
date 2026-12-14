@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 20,
+        "sukta": 35,
+        "mantra": 14,
+        "printed_number": 14
+    },
     "number": 14,
     "printed_number": 14,
     "text": "अ॒स्येदु॑ भि॒या गि॒रय॑श्च दृ॒ल्हा द्यावा॑ च॒ भूमा॑ ज॒नुष॑स्तुजेते।\nउपो॑ वे॒नस्य॒ जोगु॑वान ओ॒णिं स॒द्यो भु॑वद्वी॒र्या॑य नो॒धाः ।।",

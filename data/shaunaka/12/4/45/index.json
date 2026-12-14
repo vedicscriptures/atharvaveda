@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 12,
+        "sukta": 4,
+        "mantra": 45,
+        "printed_number": 45
+    },
     "number": 45,
     "printed_number": 45,
     "text": "नम॑स्ते अस्तु नारदानु॒ष्ठु वि॒दुषे॑ व॒शा।\nक॑त॒मासां॑ भी॒मत॑मा॒ यामद॑त्त्वा परा॒भवे॑त् ।।",

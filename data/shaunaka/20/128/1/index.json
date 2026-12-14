@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 20,
+        "sukta": 128,
+        "mantra": 1,
+        "printed_number": 1
+    },
     "number": 1,
     "printed_number": 1,
     "text": "यः स॒भेयो॑ विद॒थ्यः॑ सु॒त्वा य॒ज्वाथ॒ पूरु॑षः।\nसूर्यं॒ चामू॑ रि॒शादस॒स्तद्दे॒वाः प्राग॑कल्पयन् ।।",

@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 15,
+        "sukta": 14,
+        "mantra": 3,
+        "printed_number": 3
+    },
     "number": 3,
     "printed_number": 3,
     "text": "स यद्दक्षि॑णां॒ दिश॒मनु॒ व्यच॑लद्भू॒त्वानु॒व्य॑चल॒द्बल॑मन्ना॒दं कृ॒त्वा ।।",

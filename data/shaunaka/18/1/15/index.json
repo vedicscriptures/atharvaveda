@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 18,
+        "sukta": 1,
+        "mantra": 15,
+        "printed_number": 15
+    },
     "number": 15,
     "printed_number": 15,
     "text": "ब॒तो ब॑तासि यम॒ नैव ते॒ मनो॒ हृद॑यं चाविदा॒मा।\nअ॒न्या किल॒ त्वां क॒क्ष्ये॑व यु॒क्तं परि॑ ष्वजातौ॒ लिबु॑जेव वृ॒क्षम् ।।",

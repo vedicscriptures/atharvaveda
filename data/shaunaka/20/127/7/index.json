@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 20,
+        "sukta": 127,
+        "mantra": 7,
+        "printed_number": 7
+    },
     "number": 7,
     "printed_number": 7,
     "text": "राज्ञो॑ विश्व॒जनी॑नस्य॒ यो दे॒वोमर्त्याँ॒ अति॑।\nवै॑श्वान॒रस्य॒ सुष्टु॑ति॒मा सु॒नोता॑ परि॒क्षितः॑ ।।",

@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 11,
+        "sukta": 10,
+        "mantra": 13,
+        "printed_number": null
+    },
     "number": 13,
     "printed_number": null,
     "text": "बृह॒स्पति॑राङ्गिर॒सो वज्रं॒ यमसि॑ञ्चतासुर॒क्षय॑णं व॒धम्।\nतेना॒हम॒मूं सेनां॒ नि लि॑म्पामि बृहस्पते॒ ऽमित्रा॑न्ह॒न्म्योज॑सा ।।",

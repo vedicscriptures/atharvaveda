@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 14,
+        "sukta": 1,
+        "mantra": 13,
+        "printed_number": 13
+    },
     "number": 13,
     "printed_number": 13,
     "text": "सू॒र्याया॑ वह॒तुः प्रागा॑त्सवि॒ता यम॒वासृ॑जत्।\nम॒घासु॑ ह॒न्यन्ते॒ गावः॒ पल्गु॑नीषु॒ व्यु॑ह्यते ।।",

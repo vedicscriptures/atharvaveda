@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 6,
+        "sukta": 2,
+        "mantra": 1,
+        "printed_number": 1
+    },
     "number": 1,
     "printed_number": 1,
     "text": "इन्द्रा॑य॒ सोम॑मृत्विजः सु॒नोता च॑ धावत।\nस्तो॒तुर्यो वचः॑ शृ॒णव॒द्धवं॑ च मे ।।",

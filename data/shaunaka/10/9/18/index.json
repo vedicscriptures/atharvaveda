@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 10,
+        "sukta": 9,
+        "mantra": 18,
+        "printed_number": 18
+    },
     "number": 18,
     "printed_number": 18,
     "text": "यत्ते॑ म॒ज्जा यदस्थि॒ यन्मं॒सं यच्च॒ लोहि॑तम्।\nआ॒मिक्षां॑ दुह्रतां दा॒त्रे क्सी॒रं स॒र्पिरथो॒ मधु॑ ।।",

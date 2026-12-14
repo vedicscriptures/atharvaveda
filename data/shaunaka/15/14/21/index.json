@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 15,
+        "sukta": 14,
+        "mantra": 21,
+        "printed_number": 21
+    },
     "number": 21,
     "printed_number": 21,
     "text": "स यत्प्र॒जा अनु॒ व्यच॑लत्प्र॒जाप॑तिर्भू॒त्वानु॒व्य॑चलत्प्रा॒णम॑न्ना॒दं कृ॒त्वा ।।",

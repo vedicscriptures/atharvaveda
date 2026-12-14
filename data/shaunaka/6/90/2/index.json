@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 6,
+        "sukta": 90,
+        "mantra": 2,
+        "printed_number": 2
+    },
     "number": 2,
     "printed_number": 2,
     "text": "यास्ते॑ श॒तं ध॒मन॒यो ऽङ्गा॒न्यनु॒ विष्ठि॑ताः।\nतासां॑ ते॒ सर्वा॑साम्व॒यं निर्वि॒षाणि॑ ह्वयामसि ।।",

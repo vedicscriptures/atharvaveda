@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 20,
+        "sukta": 27,
+        "mantra": 5,
+        "printed_number": 5
+    },
     "number": 5,
     "printed_number": 5,
     "text": "य॒ज्ञ इन्द्र॑मवर्धय॒द्यद्भूमिं॒ व्य॑वर्तयत्।\nच॑क्रा॒ण ओ॑प॒शं दि॒वि ।।",

@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 6,
+        "sukta": 4,
+        "mantra": 3,
+        "printed_number": 3
+    },
     "number": 3,
     "printed_number": 3,
     "text": "धि॒ये सम॑श्विना॒ प्राव॑तं न उरु॒ष्या ण॑ उरुज्म॒न्नप्र॑युछन्।\nद्यौ॑३ष्पित॑र्या॒वय॑ दु॒छुना॒ या ।।",

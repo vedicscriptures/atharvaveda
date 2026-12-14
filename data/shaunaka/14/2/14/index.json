@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 14,
+        "sukta": 2,
+        "mantra": 14,
+        "printed_number": 14
+    },
     "number": 14,
     "printed_number": 14,
     "text": "आ॑त्म॒न्वत्यु॒र्वरा॒ नारी॒यमाग॒न्तस्यां॑ नरो वपत॒ बीज॑मस्याम्।\nसा वः॑ प्र॒जां ज॑नयद्व॒क्षणा॑भ्यो॒ बिभ्र॑ती दु॒ग्धमृ॑ष॒भस्य॒ रेतः॑ ।।",

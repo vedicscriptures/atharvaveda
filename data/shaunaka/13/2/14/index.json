@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 13,
+        "sukta": 2,
+        "mantra": 14,
+        "printed_number": 14
+    },
     "number": 14,
     "printed_number": 14,
     "text": "यत्स॑मु॒द्रमनु॑ श्रि॒तं तत्सि॑षासति॒ सूर्यः॑।\nअध्वा॑स्य॒ वित॑तो म॒हान्पूर्व॒श्चाप॑रश्च॒ यः ।।",

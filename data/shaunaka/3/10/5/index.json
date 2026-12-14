@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 3,
+        "sukta": 10,
+        "mantra": 5,
+        "printed_number": 5
+    },
     "number": 5,
     "printed_number": 5,
     "text": "वा॑नस्प॒त्या ग्रावा॑णो॒ घोष॑मक्रत ह॒विष्कृ॒ण्वन्तः॑ परिवत्स॒रीण॑म्।\nएका॑ष्टके सुप्र॒जसः॑ सु॒वीरा॑ व॒यं स्या॑म॒ पत॑यो रयी॒णाम् ।।",

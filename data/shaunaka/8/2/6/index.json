@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 8,
+        "sukta": 2,
+        "mantra": 6,
+        "printed_number": 6
+    },
     "number": 6,
     "printed_number": 6,
     "text": "जी॑व॒लां न॑घारि॒षां जी॑व॒न्तीमोष॑धीम॒हम्।\nत्रा॑यमा॒णां सह॑मानां॒ सह॑स्वतीमि॒ह हु॑वे॒ ऽस्मा अ॑रि॒ष्टता॑तये ।।",

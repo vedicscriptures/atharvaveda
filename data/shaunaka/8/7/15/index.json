@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 8,
+        "sukta": 7,
+        "mantra": 15,
+        "printed_number": 15
+    },
     "number": 15,
     "printed_number": 15,
     "text": "सिंह॑स्येव स्त॒नथोः॒ सं वि॑जन्ते॒ ऽग्नेरि॑व विजन्ते॒ आभृ॑ताभ्यः।\nगवां॒ यक्ष्मः॒ पुरु॑षाणां वी॒रुद्भि॒रति॑नुत्तो ना॒व्या॑ एतु स्रो॒त्याः ।।",

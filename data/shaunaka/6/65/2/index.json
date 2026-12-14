@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 6,
+        "sukta": 65,
+        "mantra": 2,
+        "printed_number": 2
+    },
     "number": 2,
     "printed_number": 2,
     "text": "निर्ह॑स्तेभ्यो नैर्ह॒स्तम्यं दे॑वाः॒ शरु॒मस्य॑थ।\nवृ॒श्चामि॒ शत्रू॑णां बा॒हून॒नेन॑ ह॒विषा॒ ऽहम् ।।",

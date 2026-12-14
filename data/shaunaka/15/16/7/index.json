@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 15,
+        "sukta": 16,
+        "mantra": 7,
+        "printed_number": 7
+    },
     "number": 7,
     "printed_number": 7,
     "text": "तस्य॒ व्रात्य॑स्य।\nयो ऽस्य॑ सप्त॒मो ऽपा॒नस्ता इ॒मा दक्षि॑णाः ।।",

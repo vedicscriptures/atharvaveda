@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 10,
+        "sukta": 2,
+        "mantra": 15,
+        "printed_number": 15
+    },
     "number": 15,
     "printed_number": 15,
     "text": "को अ॑स्मै॒ वासः॒ पर्य॑दधा॒त्को अ॒स्यायु॑रकल्पयत्।\nबलं॒ को अ॑स्मै॒ प्राय॑छ॒त्को अ॑स्याकल्पयज्ज॒वम् ।।",

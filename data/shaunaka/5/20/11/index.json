@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 5,
+        "sukta": 20,
+        "mantra": 11,
+        "printed_number": 11
+    },
     "number": 11,
     "printed_number": 11,
     "text": "शत्रू॑षाण्नी॒षाद॑भिमातिषा॒हो ग॒वेष॑णः॒ सह॑मान उ॒द्भित्।\nवा॒ग्वीव॒ मन्त्रं॒ प्र भ॑रस्व॒ वाच॒म्सांग्रा॑मजित्या॒येष॒मुद्व॑दे॒ह ।।",

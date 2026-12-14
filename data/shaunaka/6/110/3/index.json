@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 6,
+        "sukta": 110,
+        "mantra": 3,
+        "printed_number": 3
+    },
     "number": 3,
     "printed_number": 3,
     "text": "व्या॒घ्रे ऽह्न्य॑जनिष्ट वी॒रो न॑क्षत्र॒जा जाय॑मानः सु॒वीरः॑।\nस मा व॑धीत्पि॒तरं॒ वर्ध॑मानो॒ मा मा॒तरं॒ प्र मि॑नी॒ज्जनि॑त्रीम् ।।",

@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 14,
+        "sukta": 2,
+        "mantra": 52,
+        "printed_number": 52
+    },
     "number": 52,
     "printed_number": 52,
     "text": "उ॑श॒तीः क॒न्यला॑ इ॒माः पि॑तृलो॒कात्पतिं॑ य॒तीः।\nअव॑ दी॒क्षाम॑सृक्षत॒ स्वाहा॑ ।।",

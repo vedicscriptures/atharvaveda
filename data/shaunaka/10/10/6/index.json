@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 10,
+        "sukta": 10,
+        "mantra": 6,
+        "printed_number": 6
+    },
     "number": 6,
     "printed_number": 6,
     "text": "य॑ज्ञप॒दीरा॑क्षीरा स्व॒धाप्रा॑णा म॒हीलु॑का।\nव॒शा प॒र्जन्य॑पत्नी दे॒वाँ अप्ये॑ति॒ ब्रह्म॑णा ।।",

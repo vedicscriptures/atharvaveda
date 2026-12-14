@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 10,
+        "sukta": 7,
+        "mantra": 11,
+        "printed_number": 11
+    },
     "number": 11,
     "printed_number": 11,
     "text": "यत्र॒ तपः॑ परा॒क्रम्य॑ व्र॒तं धा॒रय॒त्युत्त॑रम्।\nऋ॒तं च॒ यत्र॑ श्र॒द्धा चापो॒ ब्रह्म॑ स॒माहि॑ताः स्क॒म्भं तं ब्रू॑हि कत॒मः स्वि॑दे॒व सः ।।",

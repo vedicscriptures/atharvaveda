@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 19,
+        "sukta": 13,
+        "mantra": 7,
+        "printed_number": 7
+    },
     "number": 7,
     "printed_number": 7,
     "text": "अ॒भि गो॒त्राणि॒ सह॑सा॒ गाह॑मानो ऽदा॒य उ॒ग्रः श॒तम॑न्यु॒रिन्द्रः॑।\nदु॑श्च्यव॒नः पृ॑तना॒षाड॑यो॒ध्यो॑३ ऽस्माकं॒ सेना॑ अवतु॒ प्र यु॒त्सु ।।",

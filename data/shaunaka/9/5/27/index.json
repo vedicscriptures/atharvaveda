@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 9,
+        "sukta": 5,
+        "mantra": 27,
+        "printed_number": 27
+    },
     "number": 27,
     "printed_number": 27,
     "text": "या पूर्वं॒ पतिं॑ वि॒त्त्वा ऽथा॒न्यं वि॒न्दते ऽप॑रम्।\nपञ्चौ॑दनं च॒ ताव॒जं ददा॑तो॒ न वि यो॑षतः ।।",

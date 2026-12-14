@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 20,
+        "sukta": 48,
+        "mantra": 2,
+        "printed_number": 2
+    },
     "number": 2,
     "printed_number": 2,
     "text": "ता अ॑र्षन्ति शु॒भ्रियः॑ पृञ्च॒तीर्वर्च॑सा॒ पयः॑।\nजा॒तं जनि॒र्यथा॑ हृ॒दा ।।",

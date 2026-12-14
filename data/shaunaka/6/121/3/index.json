@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 6,
+        "sukta": 121,
+        "mantra": 3,
+        "printed_number": 3
+    },
     "number": 3,
     "printed_number": 3,
     "text": "उद॑गातां॒ भग॑वती वि॒चृतौ॒ नाम॒ तार॑के।\nप्रेहामृत॑स्य यछतां॒ प्रैतु॑ बद्धक॒मोच॑नम् ।।",

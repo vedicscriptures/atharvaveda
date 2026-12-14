@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 6,
+        "sukta": 78,
+        "mantra": 3,
+        "printed_number": 3
+    },
     "number": 3,
     "printed_number": 3,
     "text": "त्वष्टा॑ जा॒याम॑जनय॒त्त्वष्टा॑स्यै॒ त्वां पति॑म्।\nत्वष्टा॑ स॒हस्र॒मायुं॑षि दी॒र्घमायुः॑ कृणोतु वाम् ।।",

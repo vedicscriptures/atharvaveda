@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 14,
+        "sukta": 2,
+        "mantra": 7,
+        "printed_number": 7
+    },
     "number": 7,
     "printed_number": 7,
     "text": "या ओष॑धयो॒ या न॒द्यो॑३ यानि॒ क्षेत्रा॑णि॒ या वना॑।\nतास्त्वा॑ वधु प्र॒जाव॑तीं॒ पत्ये॑ रक्षन्तु र॒क्षसः॑ ।।",

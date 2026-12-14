@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 9,
+        "sukta": 5,
+        "mantra": 3,
+        "printed_number": 3
+    },
     "number": 3,
     "printed_number": 3,
     "text": "प्र प॒दो ऽव॑ नेनिग्धि॒ दुश्च॑रितं॒ यच्च॒चार॑ शु॒द्धैः श॒पैरा क्र॑मतां प्रजा॒नन्।\nती॒र्त्वा तमां॑सि बहु॒धा वि॒पश्य॑न्न॒जो नाक॒मा क्र॑मतां तृ॒तीय॑म् ।।",

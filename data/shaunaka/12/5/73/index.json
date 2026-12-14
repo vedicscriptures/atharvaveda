@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 12,
+        "sukta": 5,
+        "mantra": 73,
+        "printed_number": 73
+    },
     "number": 73,
     "printed_number": 73,
     "text": "सूर्य॑ एनं दि॒वः प्र णु॑दतां॒ न्यो॑षतु ।।",

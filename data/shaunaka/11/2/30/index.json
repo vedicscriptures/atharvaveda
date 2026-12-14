@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 11,
+        "sukta": 2,
+        "mantra": 30,
+        "printed_number": null
+    },
     "number": 30,
     "printed_number": null,
     "text": "रु॒द्रस्यै॑लबका॒रेभ्यो॑ ऽसंसूक्तगि॒लेभ्यः॑।\nइ॒दं म॒हास्ये॑भ्यः॒ श्वभ्यो॑ अकरं॒ नमः॑ ।।",

@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 15,
+        "sukta": 13,
+        "mantra": 14,
+        "printed_number": 14
+    },
     "number": 14,
     "printed_number": 14,
     "text": "तस्या॑मे॒वास्य॒ तद्दे॒वता॑यां हु॒तं भ॑वति॒ य ए॒वं वेद॑ ।।",

@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 9,
+        "sukta": 3,
+        "mantra": 6,
+        "printed_number": 6
+    },
     "number": 6,
     "printed_number": 6,
     "text": "यानि॑ ते॒ ऽन्तः शि॒क्या॑न्याबे॒धू र॒ण्या॑य॒ कम्।\nप्र ते॒ तानि॑ चृतामसि शि॒वा मा॑नस्य पत्नि न॒ उद्धि॑ता त॒न्वे॑ भव ।।",

@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 12,
+        "sukta": 5,
+        "mantra": 57,
+        "printed_number": 57
+    },
     "number": 57,
     "printed_number": 57,
     "text": "आ॒दाय॑ जी॒तं जी॒ताय॑ लो॒के॑३ ऽमुष्मि॒न्प्र य॑छसि ।।",

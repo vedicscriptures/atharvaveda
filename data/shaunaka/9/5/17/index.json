@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 9,
+        "sukta": 5,
+        "mantra": 17,
+        "printed_number": 17
+    },
     "number": 17,
     "printed_number": 17,
     "text": "येना॑ स॒हस्रं॒ वह॑सि॒ येना॑ग्ने सर्ववेद॒सम्।\nतेने॒मं य॒ज्ञं नो॑ वह॒ स्व॑र्दे॒वेषु॒ गन्त॑वे ।।",

@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 20,
+        "sukta": 18,
+        "mantra": 3,
+        "printed_number": 3
+    },
     "number": 3,
     "printed_number": 3,
     "text": "इ॒छन्ति॑ दे॒वाः सु॒न्वन्तं॒ न स्वप्ना॑य स्पृहयन्ति।\nयन्ति॑ प्र॒माद॒मत॑न्द्राः ।।",

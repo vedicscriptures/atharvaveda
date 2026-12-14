@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 6,
+        "sukta": 35,
+        "mantra": 3,
+        "printed_number": 3
+    },
     "number": 3,
     "printed_number": 3,
     "text": "वै॑श्वान॒रो ऽङ्गि॑रसां॒ स्तोम॑मु॒क्थं च॑ चाक्ळृपत्।\nअैषु॑ द्यु॒म्नं स्व॑र्यमत् ।।",

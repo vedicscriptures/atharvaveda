@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 12,
+        "sukta": 2,
+        "mantra": 38,
+        "printed_number": 38
+    },
     "number": 38,
     "printed_number": 38,
     "text": "मुहु॒र्गृध्यैः॒ प्र व॑द॒त्यार्ति॒म्मर्त्यो॒ नीत्य॑।\nक्र॒व्याद्यान॒ग्निर॑न्ति॒काद॑नुवि॒द्वान्वि॒ताव॑ति ।।",

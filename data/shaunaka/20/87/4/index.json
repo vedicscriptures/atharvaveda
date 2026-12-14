@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 20,
+        "sukta": 87,
+        "mantra": 4,
+        "printed_number": 4
+    },
     "number": 4,
     "printed_number": 4,
     "text": "यद्यो॒धया॑ मह॒तो मन्य॑माना॒न्साक्षा॑म॒ तान्बा॒हुभिः॒ शाश॑दानान्।\nयद्वा॒ नृभि॒र्वृत॑ इन्द्राभि॒युध्या॒स्तं त्वया॒जिं सौ॑श्रव॒सं ज॑येम ।।",

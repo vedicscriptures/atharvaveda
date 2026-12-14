@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 20,
+        "sukta": 25,
+        "mantra": 4,
+        "printed_number": 4
+    },
     "number": 4,
     "printed_number": 4,
     "text": "आदङ्गि॑राः प्रथ॒मं द॑धिरे॒ वय॑ इ॒द्धाग्न॑यः॒ शम्या॒ ये सु॑कृ॒त्यया॑।\nसर्वं॑ प॒णेः सम॑विन्दन्त॒ भोज॑न॒मश्वा॑वन्तं॒ गोम॑न्त॒मा प॒शुं नरः॑ ।।",

@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 4,
+        "sukta": 32,
+        "mantra": 6,
+        "printed_number": 6
+    },
     "number": 6,
     "printed_number": 6,
     "text": "अ॒यं ते॑ अ॒स्म्युप॑ न॒ एह्य॒र्वाङ्प्र॑तीची॒नः स॑हुरे विश्वदावन्।\nमन्यो॑ वज्रिन्न॒भि न॒ आ व॑वृत्स्व॒ हना॑व॒ दस्यूं॑रु॒त बो॑ध्या॒पेः ।।",

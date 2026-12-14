@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 20,
+        "sukta": 11,
+        "mantra": 9,
+        "printed_number": 9
+    },
     "number": 9,
     "printed_number": 9,
     "text": "स॒सानात्याँ॑ उ॒त सूर्यं॑ ससा॒नेन्द्रः॑ ससान पुरु॒भोज॑सं॒ गाम्।\nहि॑र॒ण्यय॑मु॒त भोगं॑ ससान ह॒त्वी दस्यू॒न्प्रार्यं॒ वर्ण॑मावत् ।।",

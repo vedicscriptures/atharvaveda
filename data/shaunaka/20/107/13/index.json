@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 20,
+        "sukta": 107,
+        "mantra": 13,
+        "printed_number": 13
+    },
     "number": 13,
     "printed_number": 13,
     "text": "चि॒त्रं दे॒वानां॑ के॒तुरनी॑कं॒ ज्योति॑ष्मान्प्र॒दिशः॒ सूर्य॑ उ॒द्यन्।\nदि॑वाक॒रो ऽति॑ द्यु॒म्नैस्तमां॑सि॒ विश्वा॑तारीद्दुरि॒तानि॑ शु॒क्रः ।।",

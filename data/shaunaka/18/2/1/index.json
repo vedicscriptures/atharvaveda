@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 18,
+        "sukta": 2,
+        "mantra": 1,
+        "printed_number": 1
+    },
     "number": 1,
     "printed_number": 1,
     "text": "य॒माय॒ सोमः॑ पवते य॒माय॑ क्रियते ह॒विः।\nय॒मं ह॑ य॒ज्ञो ग॑छत्य॒ग्निदू॑तो॒ अरं॑कृतः ।।",

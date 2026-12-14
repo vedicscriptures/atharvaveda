@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 14,
+        "sukta": 2,
+        "mantra": 32,
+        "printed_number": 32
+    },
     "number": 32,
     "printed_number": 32,
     "text": "दे॒वा अ॑ग्रे॒ न्य॑पद्यन्त॒ पत्नीः॒ सम॑स्पृशन्त त॒न्व॑स्त॒नूभिः॑।\nसू॒र्येव॑ नारि वि॒श्वरू॑पा महि॒त्वा प्र॒जाव॑ती॒ पत्या॒ सं भ॑वे॒ह ।।",

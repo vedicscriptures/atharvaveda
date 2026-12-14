@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 5,
+        "sukta": 22,
+        "mantra": 6,
+        "printed_number": 6
+    },
     "number": 6,
     "printed_number": 6,
     "text": "तक्म॒न्व्या॑ल॒ वि ग॑द॒ व्य॑ङ्ग॒ भूरि॑ यावय।\nदा॒सीं नि॒ष्टक्व॑रीमिछ॒ ताम्वज्रे॑ण॒ सम॑र्पय ।।",

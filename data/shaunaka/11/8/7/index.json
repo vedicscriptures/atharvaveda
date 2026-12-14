@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 11,
+        "sukta": 8,
+        "mantra": 7,
+        "printed_number": null
+    },
     "number": 7,
     "printed_number": null,
     "text": "येत आसी॒द्भूमिः॒ पूर्वा॒ याम॑द्धा॒तय॒ इद्वि॒दुः।\nयः वै तां॑ वि॒द्यान्ना॒मथा॒ स म॑न्येत पुराण॒वित् ।।",

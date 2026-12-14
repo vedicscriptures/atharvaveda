@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 11,
+        "sukta": 7,
+        "mantra": 24,
+        "printed_number": null
+    },
     "number": 24,
     "printed_number": null,
     "text": "ऋचः॒ सामा॑नि॒ छन्दां॑सि पुरा॒णं यजु॑षा स॒ह।\nउच्छि॑ष्टाज्जज्ञिरे॒ सर्वे॑ दि॒वि दे॒वा दि॑वि॒श्रितः॑ ।।",

@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 7,
+        "sukta": 1,
+        "mantra": 2,
+        "printed_number": 2
+    },
     "number": 2,
     "printed_number": 2,
     "text": "स वे॑द पु॒त्रः पि॒तरं॒ स मा॒तरं॒ स सू॒नुर्भु॑व॒त्स भु॑व॒त्पुन॑र्मघः।\nस द्यामौ॑र्णोद॒न्तरि॑क्षं॒ स्वः॒ स इ॒दं विश्व॑मभव॒त्स आभ॑रत् ।।",

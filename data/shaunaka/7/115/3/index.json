@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 7,
+        "sukta": 115,
+        "mantra": 3,
+        "printed_number": 3
+    },
     "number": 3,
     "printed_number": 3,
     "text": "एक॑शतं ल॒क्ष्म्यो॑३ मर्त्य॑स्य सा॒कं त॒न्वा॑ ज॒नुषो ऽधि॑ जा॒ताः।\nतासां॒ पापि॑ष्ठा॒ निरि॒तः प्र हि॑ण्मः शि॒वा अ॒स्मभ्यं॑ जातवेदो॒ निय॑छ ।।",

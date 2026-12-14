@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 5,
+        "sukta": 31,
+        "mantra": 8,
+        "printed_number": 8
+    },
     "number": 8,
     "printed_number": 8,
     "text": "यां ते॑ कृ॒त्याम्कूपे॑ ऽवद॒धुः श्म॑शा॒ने वा॑ निच॒ख्नुः।\nसद्म॑नि कृ॒त्याम्यां च॒क्रुः पुनः॒ प्रति॑ हरामि॒ ताम् ।।",

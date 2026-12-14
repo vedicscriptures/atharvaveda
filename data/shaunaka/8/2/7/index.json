@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 8,
+        "sukta": 2,
+        "mantra": 7,
+        "printed_number": 7
+    },
     "number": 7,
     "printed_number": 7,
     "text": "अधि॑ ब्रूहि॒ मा र॑भथाह्सृ॒जेमं तवै॒व सन्त्सर्व॑हायाः इ॒हास्तु॑।\nभवा॑शर्वौ मृ॒डतं॒ शर्म॑ यछतमप॒सिध्य॑ दुरि॒तं ध॑त्त॒मायुः॑ ।।",

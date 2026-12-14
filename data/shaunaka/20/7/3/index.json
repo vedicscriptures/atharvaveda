@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 20,
+        "sukta": 7,
+        "mantra": 3,
+        "printed_number": 3
+    },
     "number": 3,
     "printed_number": 3,
     "text": "स न॒ इन्द्रः॑ शि॒वः सखाश्वा॑व॒द्गोम॒द्यव॑मत्।\nउ॒रुधा॑रेव दोहते ।।",

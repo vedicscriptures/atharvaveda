@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 20,
+        "sukta": 136,
+        "mantra": 16,
+        "printed_number": 16
+    },
     "number": 16,
     "printed_number": 16,
     "text": "यः कु॑मा॒री पि॑ङ्गलि॒का वस॑न्तं पीव॒री ल॑भेत्।\nतैल॑कुण्द॒मिमा॑ङ्गु॒ष्ठं रोद॑न्तं शुद॒मुद्ध॑रेत् ।।",

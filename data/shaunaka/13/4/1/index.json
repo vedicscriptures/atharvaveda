@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 13,
+        "sukta": 4,
+        "mantra": 1,
+        "printed_number": 1
+    },
     "number": 1,
     "printed_number": 1,
     "text": "स ए॑ति सवि॒ता स्व॑र्दि॒वस्पृ॒ष्ठे ऽव॒चाक॑शत् ।।",

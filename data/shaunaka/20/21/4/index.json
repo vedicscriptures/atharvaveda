@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 20,
+        "sukta": 21,
+        "mantra": 4,
+        "printed_number": 4
+    },
     "number": 4,
     "printed_number": 4,
     "text": "ए॒भिर्द्युभि॑र्सु॒मना॑ ए॒भिरिन्दु॑भिर्निरुन्धा॒नो अम॑तिं॒ गोभि॑र॒श्विना॑।\nइन्द्रे॑ण॒ दस्युं॑ द॒रय॑न्त॒ इन्दु॑भिर्यु॒तद्वे॑षसः समि॒षा र॑भेमहि ।।",

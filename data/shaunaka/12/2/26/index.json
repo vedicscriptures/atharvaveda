@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 12,
+        "sukta": 2,
+        "mantra": 26,
+        "printed_number": 26
+    },
     "number": 26,
     "printed_number": 26,
     "text": "अश्म॑न्वती रीयते॒ सं र॑भध्वं वी॒रय॑ध्वं॒ प्र त॑रता सखायः।\nअत्रा॑ जहीत॒ ये अस॑न्दु॒रेवा॑ अनमी॒वानुत्त॑रेमाभि॒ वाजा॑न् ।।",

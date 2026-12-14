@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 6,
+        "sukta": 136,
+        "mantra": 2,
+        "printed_number": 2
+    },
     "number": 2,
     "printed_number": 2,
     "text": "दृंह॑ प्र॒त्नान्ज॒नयाजा॑तान्जा॒तानु॒ वर्षी॑यसस्कृधि ।।",

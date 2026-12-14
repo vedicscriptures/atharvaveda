@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 14,
+        "sukta": 2,
+        "mantra": 60,
+        "printed_number": 60
+    },
     "number": 60,
     "printed_number": 60,
     "text": "यदी॒यं दु॑हि॒ता तव॑ विके॒श्यरु॑दद्गृ॒हे रोदे॑न कृण्वत्य॒घम्।\nअ॒ग्निष्ट्वा॒ तस्मा॒देन॑सः सवि॒ता च॒ प्र मु॑ञ्चताम् ।।",

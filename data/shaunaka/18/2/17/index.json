@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 18,
+        "sukta": 2,
+        "mantra": 17,
+        "printed_number": 17
+    },
     "number": 17,
     "printed_number": 17,
     "text": "ये युध्य॑न्ते प्र॒धने॑षु॒ शूरा॑सो॒ ये स्व॑र्तनू॒त्यजः॑।\nये वा॑ स॒हस्र॑दक्षिणा॒स्तां चि॑दे॒वापि॑ गछतात् ।।",

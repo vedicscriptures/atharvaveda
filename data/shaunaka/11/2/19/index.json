@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 11,
+        "sukta": 2,
+        "mantra": 19,
+        "printed_number": null
+    },
     "number": 19,
     "printed_number": null,
     "text": "मा नो॒ ऽभि स्रा॑ म॒त्यं॑ देवहे॒तिं मा नः॑ क्रुधः पशुपते॒ नम॑स्ते।\nअ॒न्यत्रा॒स्मद्दि॒व्यां शाखां॒ वि धू॑नु ।।",

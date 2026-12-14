@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 12,
+        "sukta": 4,
+        "mantra": 32,
+        "printed_number": 32
+    },
     "number": 32,
     "printed_number": 32,
     "text": "स्व॑धाका॒रेण॑ पि॒तृभ्यो॑ य॒ज्ञेन॑ दे॒वता॑भ्यः।\nदाने॑न राज॒न्यो॑ व॒शाया॑ मा॒तुर्हेड॒म्न ग॑छति ।।",

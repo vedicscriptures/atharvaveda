@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 18,
+        "sukta": 1,
+        "mantra": 57,
+        "printed_number": 57
+    },
     "number": 57,
     "printed_number": 57,
     "text": "द्यु॒मन्त॑स्त्वेधीमहि द्यु॒मन्तः॒ समि॑धीमहि।\nद्यु॒मान्द्यु॑म॒त आ व॑ह पि॒तॄन्ह॒विषे॒ अत्त॑वे ।।",

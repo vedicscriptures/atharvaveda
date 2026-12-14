@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 20,
+        "sukta": 32,
+        "mantra": 2,
+        "printed_number": 2
+    },
     "number": 2,
     "printed_number": 2,
     "text": "आ त्वा॑ ह॒र्यन्तं॑ प्र॒युजो॒ जना॑नां॒ रथे॑ वहन्तु॒ हरि॑शिप्रमिन्द्र।\nपिबा॒ यथा॒ प्रति॑भृतस्य॒ मध्वो॒ हर्य॑न्य॒ज्ञं स॑ध॒मादे॒ दशो॑णिम् ।।",

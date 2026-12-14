@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 4,
+        "sukta": 2,
+        "mantra": 6,
+        "printed_number": 6
+    },
     "number": 6,
     "printed_number": 6,
     "text": "आपो॒ अग्रे॒ विश्व॑माव॒न्गर्भं॒ दधा॑ना अ॒मृता॑ ऋत॒ज्ञाः।\nयासु॑ दे॒वीष्वधि॑ दे॒व आसी॒त्कस्मै॑ दे॒वाय॑ ह॒विषा॑ विधेम ।।",

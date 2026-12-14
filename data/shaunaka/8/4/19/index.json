@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 8,
+        "sukta": 4,
+        "mantra": 19,
+        "printed_number": 19
+    },
     "number": 19,
     "printed_number": 19,
     "text": "प्र व॑र्तय दि॒वो ऽश्मा॑नमिन्द्र॒ सोम॑शितं मघव॒न्त्सं शि॑शाधि।\nप्रा॒क्तो अ॑पा॒क्तो अ॑ध॒रादु॑द॒क्तो ऽभि ज॑हि र॒क्षसः॒ पर्व॑तेन ।।",

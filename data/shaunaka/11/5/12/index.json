@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 11,
+        "sukta": 5,
+        "mantra": 12,
+        "printed_number": null
+    },
     "number": 12,
     "printed_number": null,
     "text": "अ॑भि॒क्रन्द॑न्स्त॒नय॑न्नरु॒णः शि॑ति॒ङ्गो बृ॒हच्छेपो ऽनु॒ भूमौ॑ जभार।\nब्र॑ह्मचा॒री सि॑ञ्चति॒ सानौ॒ रेतः॑ पृथि॒व्यां तेन॑ जीवन्ति प्र॒दिश॒श्चत॑स्रः ।।",

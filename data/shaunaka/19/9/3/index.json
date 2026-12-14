@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 19,
+        "sukta": 9,
+        "mantra": 3,
+        "printed_number": 3
+    },
     "number": 3,
     "printed_number": 3,
     "text": "इ॒यं या प॑रमे॒ष्ठिनी॒ वाग्दे॒वी ब्रह्म॑संशिता।\nययै॒व स॑सृ॒जे घो॒रं तयै॒व शान्ति॑रस्तु नः ।।",

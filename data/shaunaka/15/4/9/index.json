@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 15,
+        "sukta": 4,
+        "mantra": 9,
+        "printed_number": 9
+    },
     "number": 9,
     "printed_number": 9,
     "text": "वार्षि॑कावेनं॒ मासौ॑ प्र॒तीच्या॑ दि॒शो गो॑पायतो वैरू॒पं च॑ वैरा॒जं चानु॑ तिष्ठतो॒ य ए॒वं वेद॑ ।।",

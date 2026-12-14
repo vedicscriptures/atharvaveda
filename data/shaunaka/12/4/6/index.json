@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 12,
+        "sukta": 4,
+        "mantra": 6,
+        "printed_number": 6
+    },
     "number": 6,
     "printed_number": 6,
     "text": "यो अ॑स्याः॒ कर्णा॑वास्कु॒नोत्या स दे॒वेषु॑ वृश्चते।\nलक्ष्म॑ कुर्व॒ इति॒ मन्य॑ते॒ कनी॑यः कृणुते॒ स्वम् ।।",

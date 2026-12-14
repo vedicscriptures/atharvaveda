@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 15,
+        "sukta": 2,
+        "mantra": 4,
+        "printed_number": 4
+    },
     "number": 4,
     "printed_number": 4,
     "text": "बृ॑ह॒तश्च॒ वै स र॑थंत॒रस्य॑ चादि॒त्यानां॑ च॒ विश्वे॑षां च दे॒वानां॑ प्रि॒यं धाम॑ भवति॒ य ए॒वं वेद॑ ।।",

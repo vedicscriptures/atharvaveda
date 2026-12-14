@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 20,
+        "sukta": 91,
+        "mantra": 5,
+        "printed_number": 5
+    },
     "number": 5,
     "printed_number": 5,
     "text": "वि॒भिद्या॒ पुरं॑ श॒यथे॒मपा॑चीं॒ निस्त्रीणि॑ सा॒कमु॑द॒धेर॑कृन्तत्।\nबृह॒स्पति॑रु॒षसं॒ सूर्यं॒ गाम॒र्कं वि॑वेद स्त॒नय॑न्निव॒ द्यौः ।।",

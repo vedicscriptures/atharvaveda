@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 20,
+        "sukta": 104,
+        "mantra": 2,
+        "printed_number": 2
+    },
     "number": 2,
     "printed_number": 2,
     "text": "अ॒यं स॒हस्र॒मृषि॑भिः॒ सह॑स्कृतः समु॒द्र इ॑व पप्रथे।\nस॒त्यः सो अ॑स्य महि॒मा गृ॑ने॒ शवो॑ य॒ज्ञेषु॑ विप्र॒राज्ये॑ ।।",

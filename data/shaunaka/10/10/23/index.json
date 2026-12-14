@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 10,
+        "sukta": 10,
+        "mantra": 23,
+        "printed_number": 23
+    },
     "number": 23,
     "printed_number": 23,
     "text": "सर्वे॒ गर्भा॑दवेपन्त॒ जाय॑मानादसू॒स्वः॑।\nस॒सूव॒ हि तामा॒हु व॒शेति॒ ब्रह्म॑भिः॒ क्ळृप्तः स ह्य॑स्या॒ बन्धुः॑ ।।",

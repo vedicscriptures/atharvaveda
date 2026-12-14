@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 14,
+        "sukta": 2,
+        "mantra": 15,
+        "printed_number": 15
+    },
     "number": 15,
     "printed_number": 15,
     "text": "प्रति॑ तिष्ठ वि॒राड॑सि॒ विष्णु॑रिवे॒ह स॑रस्वति।\nसिनी॑वालि॒ प्र जा॑यतां॒ भग॑स्य सुम॒ताव॑सत् ।।",

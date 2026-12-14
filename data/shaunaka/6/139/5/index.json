@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 6,
+        "sukta": 139,
+        "mantra": 5,
+        "printed_number": 5
+    },
     "number": 5,
     "printed_number": 5,
     "text": "यथा॑ नकु॒लो वि॒छिद्य॑ सं॒दधा॒त्यहिं॒ पुनः॑।\nए॒वा काम॑स्य॒ विछि॑न्नं॒ सं धे॑हि वीर्यावति ।।",

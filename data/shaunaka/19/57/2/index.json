@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 19,
+        "sukta": 57,
+        "mantra": 2,
+        "printed_number": 2
+    },
     "number": 2,
     "printed_number": 2,
     "text": "सं राजा॑नो अगुः॒ समृ॒णाम्य॑गुः॒ सं कु॒ष्ठा अ॑गुः॒ सं क॒ला अ॑गुः।\nसम॒स्मासु॒ यद्दु॒ष्वप्न्यं॒ निर्द्वि॑ष॒ते दु॒ष्वप्न्यं॑ सुवाम ।।",

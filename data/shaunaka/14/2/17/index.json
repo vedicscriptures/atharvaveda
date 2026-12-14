@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 14,
+        "sukta": 2,
+        "mantra": 17,
+        "printed_number": 17
+    },
     "number": 17,
     "printed_number": 17,
     "text": "अघो॑रचक्षु॒रप॑तिघ्नी स्यो॒ना श॒ग्मा सु॒शेवा॑ सु॒यमा॑ गृ॒हेभ्यः॑।\nवी॑र॒सूर्दे॒वृका॑मा॒ सं त्वयै॑धिषीमहि सुम॒स्यमा॑ना ।।",

@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 6,
+        "sukta": 4,
+        "mantra": 2,
+        "printed_number": 2
+    },
     "number": 2,
     "printed_number": 2,
     "text": "अंशो॒ भगो॒ वरु॑णो मि॒त्रो अ॑र्य॒मादि॑तिः॒ पान्तु॑ म॒रुतः॑।\nअप॒ तस्य॒ द्वेषो॑ गमेदभि॒ह्रुतो॑ यावय॒च्छत्रु॒मन्ति॑तम् ।।",

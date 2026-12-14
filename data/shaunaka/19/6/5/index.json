@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 19,
+        "sukta": 6,
+        "mantra": 5,
+        "printed_number": 5
+    },
     "number": 5,
     "printed_number": 5,
     "text": "यत्पुरु॑षं॒ व्यद॑धुः कति॒धा व्य॑कल्पयन्।\nमुखं॒ किम॑स्य॒ किम्बा॒हू किमू॒रू पादा॑ उच्यते ।।",

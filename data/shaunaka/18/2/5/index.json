@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 18,
+        "sukta": 2,
+        "mantra": 5,
+        "printed_number": 5
+    },
     "number": 5,
     "printed_number": 5,
     "text": "य॒दा शृ॒तं कृ॒णवो॑ जातवे॒दो ऽथे॒ममे॑नं॒ परि॑ दत्तात्पि॒तृभ्यः॑।\nय॒दो गछा॒त्यसु॑नीतिमे॒तामथ॑ दे॒वानां॑ वश॒नीर्भ॑वाति ।।",

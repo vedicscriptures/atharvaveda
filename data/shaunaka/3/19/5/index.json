@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 3,
+        "sukta": 19,
+        "mantra": 5,
+        "printed_number": 5
+    },
     "number": 5,
     "printed_number": 5,
     "text": "ए॒षाम॒हमायु॑धा॒ सं स्या॑म्ये॒षां रा॒ष्ट्रं सु॒वीरं॑ वर्धयामि।\nए॒षाम्क्ष॒त्रम॒जर॑मस्तु जि॒ष्ण्वे॒षां चि॒त्तं विश्वे॑ ऽवन्तु दे॒वाः ।।",

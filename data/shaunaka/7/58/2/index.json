@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 7,
+        "sukta": 58,
+        "mantra": 2,
+        "printed_number": 2
+    },
     "number": 2,
     "printed_number": 2,
     "text": "इन्द्रा॑वरुणा मधुमत्तमस्य॒ वृष्णः॒ सोम॑स्य वृष॒णा वृ॑षेथाम्।\nइ॒दं वा॒मन्धः॒ परि॑षिक्तमा॒सद्या॒स्मिन्ब॒र्हिषि॑ मादयेथाम् ।।",

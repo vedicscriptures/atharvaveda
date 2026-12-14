@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 9,
+        "sukta": 6,
+        "mantra": 62,
+        "printed_number": 62
+    },
     "number": 62,
     "printed_number": 62,
     "text": "ज्योति॑ष्मतो लो॒कान्ज॑यति॒ य ए॒वं वेद॑ ।।",

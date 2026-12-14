@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 16,
+        "sukta": 2,
+        "mantra": 5,
+        "printed_number": 5
+    },
     "number": 5,
     "printed_number": 5,
     "text": "सुश्रु॑तिश्च॒ मोप॑श्रुतिश्च॒ मा हा॑सिष्टां॒ सौप॑र्णं॒ चक्षु॒रज॑स्रं॒ ज्योतिः॑ ।।",

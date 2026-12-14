@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 11,
+        "sukta": 1,
+        "mantra": 8,
+        "printed_number": null
+    },
     "number": 8,
     "printed_number": null,
     "text": "इ॒यं म॒ही प्रति॑ गृह्णातु॒ चर्म॑ पृथि॒वी दे॒वी सु॑मन॒स्यमा॑ना।\nअथ॑ गछेम सुकृ॒तस्य॑ लो॒कम् ।।",

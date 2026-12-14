@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 8,
+        "sukta": 1,
+        "mantra": 11,
+        "printed_number": 11
+    },
     "number": 11,
     "printed_number": 11,
     "text": "रक्ष॑न्तु त्वा॒ग्नयो॒ ये अ॒प्स्व॑१न्ता रक्ष॑तु त्वा मनु॒ष्या॑३ यमि॒न्धते॑।\nवै॑श्वान॒रो र॑क्षतु जा॒तवे॑दा दि॒व्यस्त्वा॒ मा प्र धा॑ग्वि॒द्युता॑ स॒ह ।।",

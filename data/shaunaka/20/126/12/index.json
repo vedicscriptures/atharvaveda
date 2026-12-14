@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 20,
+        "sukta": 126,
+        "mantra": 12,
+        "printed_number": 12
+    },
     "number": 12,
     "printed_number": 12,
     "text": "नाहमि॒न्द्राणि॑ रारण॒ सख्यु॑र्वृ॒षाक॑पेरृ॒ते।\nयस्ये॒दमप्यं॑ ह॒विः प्रि॒यं दे॒वेषु॒ गछ॑ति॒ विश्व॑स्मा॒दिन्द्र॒ उत्त॑रः ।।",

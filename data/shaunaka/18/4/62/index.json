@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 18,
+        "sukta": 4,
+        "mantra": 62,
+        "printed_number": 62
+    },
     "number": 62,
     "printed_number": 62,
     "text": "आ या॑त पितरः सो॒म्यासो॑ गम्भी॒रैः प॒थिभिः॑ पितृ॒याणैः॑।\nआयु॑र॒स्मभ्यं॒ दध॑तः प्र॒जां च॑ रा॒यश्च॒ पोषै॑र॒भि नः॑ सचध्वम् ।।",

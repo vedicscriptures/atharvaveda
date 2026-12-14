@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 5,
+        "sukta": 30,
+        "mantra": 9,
+        "printed_number": 9
+    },
     "number": 9,
     "printed_number": 9,
     "text": "अ॑ङ्गभे॒दो अ॑ङ्गज्व॒रो यश्च॑ ते हृदयाम॒यः।\nयक्ष्मः॑ श्ये॒न इ॑व॒ प्राप॑प्तद्व॒चा सा॒ढः प॑रस्त॒राम् ।।",

@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 12,
+        "sukta": 2,
+        "mantra": 18,
+        "printed_number": 18
+    },
     "number": 18,
     "printed_number": 18,
     "text": "समि॑द्धो अग्न आहुत॒ स नो॒ माभ्यप॑क्रमीः।\nअत्रै॒व दी॑दिहि॒ द्यवि॒ ज्योक्च॒ सूर्यं॑ दृ॒शे ।।",

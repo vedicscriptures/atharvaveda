@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 10,
+        "sukta": 2,
+        "mantra": 2,
+        "printed_number": 2
+    },
     "number": 2,
     "printed_number": 2,
     "text": "कस्मा॒न्नु गु॒ल्पावध॑रावकृण्वन्नष्ठी॒वन्ता॒वुत्त॑रौ॒ पुरु॑षस्य।\nजङ्घे॑ नि॒रृत्य॒ न्य॑दधुः॒ क्व॑ स्वि॒ज्जानु॑नोः सं॒धी क उ॒ तच्चि॑केत ।।",

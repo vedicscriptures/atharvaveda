@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 13,
+        "sukta": 2,
+        "mantra": 31,
+        "printed_number": 31
+    },
     "number": 31,
     "printed_number": 31,
     "text": "अ॒र्वाङ्प॒रस्ता॒त्प्रय॑तो व्य॒ध्व आ॒शुर्वि॑प॒श्चित्प॒तय॑न्पत॒ङ्गः।\nविष्णु॒र्विचि॑त्तः॒ शव॑साधि॒तिष्ठ॒न्प्र के॒तुना॑ सहते॒ विश्व॒मेज॑त् ।।",

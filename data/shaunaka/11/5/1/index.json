@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 11,
+        "sukta": 5,
+        "mantra": 1,
+        "printed_number": null
+    },
     "number": 1,
     "printed_number": null,
     "text": "ब्रह्मचा॒रीष्णंश्च॑रति॒ रोद॑सी उ॒भे तस्मि॑न्दे॒वाः संम॑नसो भवन्ति।\nस दा॑धार पृथि॒वीं दिवं॑ च॒ स आ॑चा॒र्यं॒ तप॑सा पिपर्ति ।।",

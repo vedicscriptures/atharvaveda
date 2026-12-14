@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 20,
+        "sukta": 87,
+        "mantra": 2,
+        "printed_number": 2
+    },
     "number": 2,
     "printed_number": 2,
     "text": "यद्द॑धि॒षे प्र॒दिवि॒ चार्वन्नं॑ दि॒वेदि॑वे पी॒तिमिद॑स्य वक्षि।\nउ॒त हृ॒दोत मन॑सा जुषा॒ण उ॒शन्नि॑न्द्र॒ प्रस्थि॑तान्पाहि॒ सोमा॑न् ।।",

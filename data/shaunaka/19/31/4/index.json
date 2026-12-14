@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 19,
+        "sukta": 31,
+        "mantra": 4,
+        "printed_number": 4
+    },
     "number": 4,
     "printed_number": 4,
     "text": "यद्द्वि॒पाच्च॒ चतु॑ष्पाच्च॒ यान्यन्ना॑नि॒ ये रसाः॑।\nगृ॒ह्णे॑३ ऽहं त्वे॑षां भू॒मानं॒ बिभ्र॒दौदु॑म्बरं म॒णिम् ।।",

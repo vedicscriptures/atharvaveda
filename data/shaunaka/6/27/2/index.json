@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 6,
+        "sukta": 27,
+        "mantra": 2,
+        "printed_number": 2
+    },
     "number": 2,
     "printed_number": 2,
     "text": "शि॒वः क॒पोत॑ इषि॒तो नो॑ अस्त्वना॒गा दे॒वाः श॑कु॒नो गृ॒हं नः॑।\nअ॒ग्निर्हि विप्रो॑ जु॒षता॑म्ह॒विर्नः॒ परि॑ हे॒तिः प॒क्षिणी॑ नो वृणक्तु ।।",

@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 8,
+        "sukta": 7,
+        "mantra": 24,
+        "printed_number": 24
+    },
     "number": 24,
     "printed_number": 24,
     "text": "याः सु॑प॒र्णा आ॑ङ्गिर॒सीर्दि॒व्या या र॒घतो॑ वि॒दुः।\nवयां॑सि हं॒सा या वि॒दुर्यास्च॒ सर्वे॑ पत॒त्रिणः॑।\nमृ॒गा या वि॒दुरोष॑धी॒स्ता अ॒स्मा अव॑से हुवे ।।",

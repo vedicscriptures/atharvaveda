@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 20,
+        "sukta": 79,
+        "mantra": 2,
+        "printed_number": 2
+    },
     "number": 2,
     "printed_number": 2,
     "text": "मा नो॒ अज्ञा॑ता वृ॒जना॑ दुरा॒ध्यो॑३ माशि॑वासो॒ अव॑ क्रमुः।\nत्वया॑ व॒यं प्र॒वतः॒ शश्व॑तीर॒पो ऽति॑ शूर तरामसि ।।",

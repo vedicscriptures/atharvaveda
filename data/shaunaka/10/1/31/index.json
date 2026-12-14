@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 10,
+        "sukta": 1,
+        "mantra": 31,
+        "printed_number": 31
+    },
     "number": 31,
     "printed_number": 31,
     "text": "कृ॑त्या॒कृतो॑ वल॒गिनो॑ ऽभिनिष्का॒रिणः॑ प्र॒जाम्।\nमृ॑णी॒हि कृ॑त्ये॒ मोच्छि॑षो॒ ऽमून्कृ॑त्या॒कृतो॑ जहि ।।",

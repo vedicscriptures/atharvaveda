@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 12,
+        "sukta": 5,
+        "mantra": 70,
+        "printed_number": 70
+    },
     "number": 70,
     "printed_number": 70,
     "text": "अस्थी॑न्यस्य पीडय म॒ज्जान॑मस्य॒ निर्ज॑हि ।।",

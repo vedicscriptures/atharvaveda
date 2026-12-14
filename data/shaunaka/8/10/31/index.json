@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 8,
+        "sukta": 10,
+        "mantra": 31,
+        "printed_number": 31
+    },
     "number": 31,
     "printed_number": 31,
     "text": "न च॑ प्रत्याह॒न्यान्मन॑सा॒ त्वा प्र॒त्याह॒न्मीति॑ प्र॒त्याह॑न्यात् ।।",

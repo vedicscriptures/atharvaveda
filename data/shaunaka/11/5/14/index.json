@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 11,
+        "sukta": 5,
+        "mantra": 14,
+        "printed_number": null
+    },
     "number": 14,
     "printed_number": null,
     "text": "आ॑चा॒र्यो॑ मृ॒त्युर्वरु॑णः॒ सोमो॒ ओष॑धयः॒ पयः॑।\nजी॒भूता॑ आस॒न्त्सत्वा॑न॒स्तैरि॒दं स्व॒राभृ॑तम् ।।",

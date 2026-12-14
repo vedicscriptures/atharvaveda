@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 20,
+        "sukta": 18,
+        "mantra": 5,
+        "printed_number": 5
+    },
     "number": 5,
     "printed_number": 5,
     "text": "मा नो॑ नि॒दे च॒ वक्त॑वे॒ ऽर्यो र॑न्धी॒ररा॑व्ने।\nत्वे अपि॒ क्रतु॒र्मम॑ ।।",

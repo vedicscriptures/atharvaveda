@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 20,
+        "sukta": 133,
+        "mantra": 2,
+        "printed_number": 2
+    },
     "number": 2,
     "printed_number": 2,
     "text": "मा॒तुष्टे कि॑रणौ॒ द्वौ निवृ॑त्तः॒ पुरु॑षानृते।\nन वै॑ कुमारि॒ तत्तथा॒ यथा॑ कुमारि॒ मन्य॑से ।।",

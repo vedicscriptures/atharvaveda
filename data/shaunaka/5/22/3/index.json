@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 5,
+        "sukta": 22,
+        "mantra": 3,
+        "printed_number": 3
+    },
     "number": 3,
     "printed_number": 3,
     "text": "यः प॑रु॒षः पा॑रुषे॒यो ऽव॑ध्वं॒स इ॑वारु॒णः।\nत॒क्मानं॑ विश्वधावीर्याध॒राञ्चं॒ परा॑ सुवा ।।",

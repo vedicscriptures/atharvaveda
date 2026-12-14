@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 7,
+        "sukta": 9,
+        "mantra": 3,
+        "printed_number": 3
+    },
     "number": 3,
     "printed_number": 3,
     "text": "पूष॒न्तव॑ व्र॒ते व॒यं न रि॑ष्येम क॒दा च॒न।\nस्तो॒तार॑स्त इ॒ह स्म॑सि ।।",

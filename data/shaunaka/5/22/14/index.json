@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 5,
+        "sukta": 22,
+        "mantra": 14,
+        "printed_number": 14
+    },
     "number": 14,
     "printed_number": 14,
     "text": "ग॒न्धारि॑भ्यो॒ मूज॑व॒द्भ्यो ऽङ्गे॑भ्यो म॒गधे॑भ्यः।\nप्रै॒ष्यन्जन॑मिव शेव॒धिं त॒क्मानं॒ परि॑ दद्मसि ।।",

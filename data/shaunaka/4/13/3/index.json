@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 4,
+        "sukta": 13,
+        "mantra": 3,
+        "printed_number": 3
+    },
     "number": 3,
     "printed_number": 3,
     "text": "आ वा॑त वाहि भेष॒जं वि वा॑त वाहि॒ यद्रपः॑।\nत्वं हि वि॑श्वभेषज दे॒वानां॑ दू॒त ईय॑से ।।",

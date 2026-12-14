@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 9,
+        "sukta": 8,
+        "mantra": 3,
+        "printed_number": 3
+    },
     "number": 3,
     "printed_number": 3,
     "text": "यस्य॑ हे॒तोः प्र॒च्यव॑ते॒ यक्ष्मः॑ कर्ण॒तो आ॑स्य॒तः।\nसर्वं॑ शीर्ष॒न्यं॑ ते॒ रोगं॑ ब॒हिर्निर्म॑न्त्रयामहे ।।",

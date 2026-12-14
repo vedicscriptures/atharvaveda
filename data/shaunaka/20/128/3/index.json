@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 20,
+        "sukta": 128,
+        "mantra": 3,
+        "printed_number": 3
+    },
     "number": 3,
     "printed_number": 3,
     "text": "यद्भ॒द्रस्य॒ पुरु॑षस्य पु॒त्रो भ॑वति दाधृ॒षिः।\nतद्वि॒प्रो अब्र॑वीदु॒ तद्ग॑न्ध॒र्वः काम्यं॒ वचः॑ ।।",

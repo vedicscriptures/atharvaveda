@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 20,
+        "sukta": 32,
+        "mantra": 3,
+        "printed_number": 3
+    },
     "number": 3,
     "printed_number": 3,
     "text": "अपाः॒ पूर्वे॑षां हरिवः सु॒ताना॒मथो॑ इ॒दं सव॑नं॒ केव॑लं ते।\nम॑म॒द्धि सोमं॒ मधु॑मन्तमिन्द्र स॒त्रा वृ॑षं ज॒थर॒ आ वृ॑षस्व ।।",

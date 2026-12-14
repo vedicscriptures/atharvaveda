@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 1,
+        "sukta": 11,
+        "mantra": 3,
+        "printed_number": 3
+    },
     "number": 3,
     "printed_number": 3,
     "text": "सू॒षा व्यू॑र्णोतु॒ वि योनिं॑ हापयामसि।\nश्र॒थया॑ सूषणे॒ त्वमव॒ त्वं बि॑ष्कले सृज ।।",

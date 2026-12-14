@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 18,
+        "sukta": 4,
+        "mantra": 57,
+        "printed_number": 57
+    },
     "number": 57,
     "printed_number": 57,
     "text": "ये च॑ जी॒वा ये च॑ मृ॒ता ये जा॒ता ये च॑ य॒ज्ञियाः॑।\nतेभ्यो॑ घृ॒तस्य॑ कु॒ल्यैतु॒ मधु॑धारा व्युन्द॒ती ।।",

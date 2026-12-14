@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 6,
+        "sukta": 122,
+        "mantra": 4,
+        "printed_number": 4
+    },
     "number": 4,
     "printed_number": 4,
     "text": "य॒ज्ञम्यन्तं॒ मन॑सा बृ॒हन्त॑म॒न्वारो॑हामि॒ तप॑सा॒ सयो॑निः।\nउप॑हूता अग्ने ज॒रसः॑ प॒रस्ता॑त्तृ॒तीये॒ नाके॑ सध॒मादं॑ मदेम ।।",

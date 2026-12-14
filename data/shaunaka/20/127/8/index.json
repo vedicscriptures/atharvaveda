@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 20,
+        "sukta": 127,
+        "mantra": 8,
+        "printed_number": 8
+    },
     "number": 8,
     "printed_number": 8,
     "text": "प॑रि॒छिन्नः॒ क्षेम॑मकरो॒त्तम॒ आस॑नमा॒चर॑न्।\nकुला॑यन्कृ॒ण्वन्कौर॑व्यः॒ पति॒र्वद॑ति जा॒यया॑ ।।",

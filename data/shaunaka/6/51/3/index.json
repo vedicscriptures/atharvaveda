@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 6,
+        "sukta": 51,
+        "mantra": 3,
+        "printed_number": 3
+    },
     "number": 3,
     "printed_number": 3,
     "text": "यत्किं चे॒दं व॑रुण॒ दैव्ये॒ जने॑ ऽभिद्रो॒हं म॑नु॒ष्या॑३श्चर॑न्ति।\nअचि॑त्त्या॒ चेत्तव॒ धर्म॑ युयोपि॒म मा न॒स्तस्मा॒देन॑सो देव रीरिषः ।।",

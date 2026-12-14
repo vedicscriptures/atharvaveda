@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 14,
+        "sukta": 2,
+        "mantra": 13,
+        "printed_number": 13
+    },
     "number": 13,
     "printed_number": 13,
     "text": "शि॒वा नारी॒यमस्त॒माग॑न्नि॒मं धा॒ता लो॒कम॒स्यै दि॑देश।\nताम॑र्य॒मा भगो॑ अ॒श्विनो॒भा प्र॒जाप॑तिः प्र॒जया॑ वर्धयन्तु ।।",

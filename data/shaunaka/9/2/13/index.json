@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 9,
+        "sukta": 2,
+        "mantra": 13,
+        "printed_number": 13
+    },
     "number": 13,
     "printed_number": 13,
     "text": "अ॒ग्निर्यव॒ इन्द्रो॒ यवः॒ सोमो॒ यवः॑।\nय॑व॒यावा॑नो दे॒वा य॑वयन्त्वेनम् ।।",

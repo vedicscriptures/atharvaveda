@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 20,
+        "sukta": 127,
+        "mantra": 10,
+        "printed_number": 10
+    },
     "number": 10,
     "printed_number": 10,
     "text": "अ॒भीवस्वः॒ प्र जि॑हीते॒ यवः॑ प॒क्वः प॒थो बिल॑म्।\nजनः॒ स भ॒द्रमेध॑ति रा॒ष्ट्रे राज्ञः॑ परि॒क्षित॑ह् ।।",

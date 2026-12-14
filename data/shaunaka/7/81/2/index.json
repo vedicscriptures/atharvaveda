@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 7,
+        "sukta": 81,
+        "mantra": 2,
+        "printed_number": 2
+    },
     "number": 2,
     "printed_number": 2,
     "text": "नवो॑नवो भवसि॒ जाय॑मा॒नो ऽह्नां॑ के॒तुरु॒षसा॑मे॒ष्यग्र॑म्।\nभा॒गं दे॒वेभ्यो॒ वि द॑धास्या॒यन्प्र च॑न्द्रमस्तिरसे धी॒र्घमायुः॑ ।।",

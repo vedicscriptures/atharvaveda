@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 19,
+        "sukta": 51,
+        "mantra": 1,
+        "printed_number": 1
+    },
     "number": 1,
     "printed_number": 1,
     "text": "अयु॑तो॒ ऽहमयु॑तो म आ॒त्मायु॑तं मे॒ चक्षु॒रयु॑तं मे॒ श्रोत्र॑म्।\nअयु॑तो मे प्रा॒णो ऽयु॑तो मे ऽपा॒नो ऽयु॑तो मे व्या॒नो ऽयु॑तो॒ ऽहं सर्वः॑ ।।",

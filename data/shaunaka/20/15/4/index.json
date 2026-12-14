@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 20,
+        "sukta": 15,
+        "mantra": 4,
+        "printed_number": 4
+    },
     "number": 4,
     "printed_number": 4,
     "text": "इ॒मे त॑ इन्द्र॒ ते व॒यं पु॑रुष्टुत॒ ये त्वा॒रभ्य॒ चरा॑मसि प्रभूवसो।\nन॒हि त्वद॒न्यो गि॑र्वणो॒ गिरः॒ सध॑त्क्षो॒णीरि॑व॒ प्रति॑ नो हर्य॒ तद्वचः॑ ।।",

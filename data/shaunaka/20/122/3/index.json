@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 20,
+        "sukta": 122,
+        "mantra": 3,
+        "printed_number": 3
+    },
     "number": 3,
     "printed_number": 3,
     "text": "आ यद्दुवः॑ शतक्रत॒वा कामं॑ जरितॄ॒णाम्।\nऋ॒णोरक्षं॒ न शची॑भिः ।।",

@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 10,
+        "sukta": 2,
+        "mantra": 4,
+        "printed_number": 4
+    },
     "number": 4,
     "printed_number": 4,
     "text": "कति॑ दे॒वाः क॑त॒मे त आ॑स॒न्य उरो॑ ग्री॒वाश्चि॒क्युः पुरु॑षस्य।\nकति॒ स्तनौ॒ व्य॑दधुः॒ कः क॑पो॒दौ कति॑ स्क॒न्धान्कति॑ पृ॒ष्टीर॑चिन्वन् ।।",

@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 18,
+        "sukta": 2,
+        "mantra": 15,
+        "printed_number": 15
+    },
     "number": 15,
     "printed_number": 15,
     "text": "ये चि॒त्पूर्व॑ ऋ॒तसा॑ता ऋ॒तजा॑ता ऋता॒वृधः॑।\nऋषी॒न्तप॑स्वतो यम तपो॒जाँ अपि॑ गछतात् ।।",

@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 20,
+        "sukta": 136,
+        "mantra": 9,
+        "printed_number": 9
+    },
     "number": 9,
     "printed_number": 9,
     "text": "म॑हान॒ग्न्युप॑ ब्रूते स्वसा॒वेशि॑तं॒ पसः॑।\nइ॒त्थं पल॑स्य॒ वृक्ष॑स्य॒ शूर्पे॑ शूर्पं॒ भजे॑महि ।।",

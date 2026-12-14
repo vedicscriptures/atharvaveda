@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 15,
+        "sukta": 6,
+        "mantra": 18,
+        "printed_number": 18
+    },
     "number": 18,
     "printed_number": 18,
     "text": "ऋ॑तू॒नां च॒ वै स आ॑र्त॒वानां॑ च लो॒कानां॑ च लौ॒क्यानां॑ च॒ मासा॑नां चार्धमा॒सानां॑ चाहोरा॒त्रयो॑श्च प्रि॒यं धाम॑ भवति॒ य ए॒वं वेद॑ ।।",

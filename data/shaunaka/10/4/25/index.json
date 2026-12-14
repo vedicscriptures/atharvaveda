@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 10,
+        "sukta": 4,
+        "mantra": 25,
+        "printed_number": 25
+    },
     "number": 25,
     "printed_number": 25,
     "text": "अङ्गा॑दङ्गा॒त्प्र च्या॑वय॒ हृद॑य॒म्परि॑ वर्जय।\nअधा॑ वि॒षस्य॒ यत्तेजो॑ ऽवा॒चीनं॒ तदे॑तु ते ।।",

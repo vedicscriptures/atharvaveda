@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 20,
+        "sukta": 23,
+        "mantra": 5,
+        "printed_number": 5
+    },
     "number": 5,
     "printed_number": 5,
     "text": "म॒तयः॑ सोम॒पामु॒रुं रि॒हन्ति॒ शव॑स॒स्पति॑म्।\nइन्द्रं॑ व॒त्सं न मा॒तरः॑ ।।",

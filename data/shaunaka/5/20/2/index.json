@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "atharvaveda",
+        "recension": "shaunaka",
+        "kanda": 5,
+        "sukta": 20,
+        "mantra": 2,
+        "printed_number": 2
+    },
     "number": 2,
     "printed_number": 2,
     "text": "सिं॒ह इ॑वास्तानीद्द्रु॒वयो॒ विब॑द्धो ऽभि॒क्रन्द॑न्नृष॒भो वा॑सि॒तामि॑व।\nवृषा॒ त्वं वध्र॑यस्ते स॒पत्ना॑ अै॒न्द्रस्ते॒ शुष्मो॑ अभिमातिषा॒हः ।।",
