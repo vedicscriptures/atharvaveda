@@ -36,7 +36,7 @@ Every numbered mantra in this collection has an `iast` transliteration of its ac
 
 For Book XX the English is based on Ralph T. H. Griffith, _The Hymns of the Atharva-Veda_, volume II, pp. 321–451 and 455–457 in the 1917 edition. Griffith’s abbreviated repetitions, Latin passages and differences in verse division are documented in the [kanda 20 table](#translation-pages-for-kanda-20).
 
-The Sanskrit text follows the accented _Śaunaka Saṃhitā_. [Dataset license](LICENSE)
+The Sanskrit text follows the accented _Śaunaka Saṃhitā_. [Dataset license](LICENSE) · [Transcription notice](NOTICE.md)
 
 ## Translation pages for kanda 1
 
